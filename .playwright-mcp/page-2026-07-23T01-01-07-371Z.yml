@@ -1,0 +1,290 @@
+- generic [ref=f15e2]:
+  - complementary [ref=f15e3]:
+    - generic [ref=f15e4]:
+      - button "🇨🇴 Mapa Nacional" [ref=f15e5] [cursor=pointer]:
+        - generic [ref=f15e6]: 🇨🇴
+        - generic [ref=f15e7]: Mapa Nacional
+      - button "🗺️ Mapa Departamental" [ref=f15e8] [cursor=pointer]:
+        - generic [ref=f15e9]: 🗺️
+        - generic [ref=f15e10]: Mapa Departamental
+      - button "📍 Mapa Municipal" [active] [ref=f15e11] [cursor=pointer]:
+        - generic [ref=f15e12]: 📍
+        - generic [ref=f15e13]: Mapa Municipal
+    - generic [ref=f15e14]:
+      - generic [ref=f15e15]:
+        - generic [ref=f15e16]: "118.368"
+        - text: Mesas totales
+      - generic [ref=f15e17]:
+        - generic [ref=f15e18]: "1122"
+        - text: Municipios
+    - generic [ref=f15e72]:
+      - generic [ref=f15e73]:
+        - generic [ref=f15e74]: "4079"
+        - text: Mesas totales
+      - generic [ref=f15e75]:
+        - generic [ref=f15e76]: "40"
+        - text: Municipios
+    - generic [ref=f15e77]:
+      - generic [ref=f15e78]:
+        - generic [ref=f15e79]: Departamento
+        - combobox "Departamento" [ref=f15e80]:
+          - option "AMAZONAS"
+          - option "ANTIOQUIA"
+          - option "ARAUCA"
+          - option "Archipielago de San Andres, Providencia y Santa Catalina"
+          - option "ATLANTICO"
+          - option "Bogota, D.C."
+          - option "BOLIVAR"
+          - option "BOYACA"
+          - option "CALDAS"
+          - option "CAQUETA"
+          - option "CASANARE"
+          - option "CAUCA"
+          - option "CESAR"
+          - option "CHOCO"
+          - option "CORDOBA"
+          - option "CUNDINAMARCA"
+          - option "GUAINIA"
+          - option "GUAVIARE"
+          - option "HUILA"
+          - option "LA GUAJIRA"
+          - option "MAGDALENA"
+          - option "META"
+          - option "NARIÑO"
+          - option "Norte de Santander" [selected]
+          - option "PUTUMAYO"
+          - option "QUINDIO"
+          - option "RISARALDA"
+          - option "SANTANDER"
+          - option "SUCRE"
+          - option "TOLIMA"
+          - option "Valle del Cauca"
+          - option "VAUPES"
+          - option "VICHADA"
+      - generic [ref=f15e81]:
+        - generic [ref=f15e82]: Municipio
+        - combobox "Municipio" [ref=f15e83]:
+          - option "CUCUTA (1862 mesas)" [selected]
+          - option "VILLA DEL ROSARIO (316 mesas)"
+          - option "OCAÑA (269 mesas)"
+          - option "LOS PATIOS (246 mesas)"
+          - option "PAMPLONA (145 mesas)"
+          - option "TIBU (138 mesas)"
+          - option "ABREGO (87 mesas)"
+          - option "EL ZULIA (77 mesas)"
+          - option "SARDINATA (72 mesas)"
+          - option "PUERTO SANTANDER (62 mesas)"
+          - option "CONVENCION (55 mesas)"
+          - option "EL TARRA (51 mesas)"
+          - option "CHINACOTA (48 mesas)"
+          - option "EL CARMEN (45 mesas)"
+          - option "TOLEDO (43 mesas)"
+          - option "TEORAMA (40 mesas)"
+          - option "LA ESPERANZA (36 mesas)"
+          - option "SALAZAR (34 mesas)"
+          - option "SAN CALIXTO (33 mesas)"
+          - option "SAN CAYETANO (31 mesas)"
+          - option "CHITAGA (30 mesas)"
+          - option "RAGONVALIA (30 mesas)"
+          - option "BOCHALEMA (28 mesas)"
+          - option "CACHIRA (28 mesas)"
+          - option "HACARI (27 mesas)"
+          - option "ARBOLEDAS (26 mesas)"
+          - option "CUCUTILLA (22 mesas)"
+          - option "DURANIA (22 mesas)"
+          - option "LA PLAYA (22 mesas)"
+          - option "GRAMALOTE (18 mesas)"
+          - option "LABATECA (17 mesas)"
+          - option "HERRAN (16 mesas)"
+          - option "SANTIAGO (16 mesas)"
+          - option "SILOS (16 mesas)"
+          - option "BUCARASICA (15 mesas)"
+          - option "PAMPLONITA (13 mesas)"
+          - option "VILLA CARO (13 mesas)"
+          - option "LOURDES (11 mesas)"
+          - option "MUTISCUA (10 mesas)"
+          - option "CACOTA (9 mesas)"
+    - generic [ref=f15e84]:
+      - heading "Norte de Santander" [level=3] [ref=f15e86]
+      - generic [ref=f15e87]:
+        - generic [ref=f15e89] [cursor=pointer]:
+          - generic [ref=f15e90]: ▶
+          - generic [ref=f15e91]: CUCUTA
+          - generic [ref=f15e92]: 1862 mesas
+        - generic [ref=f15e94] [cursor=pointer]:
+          - generic [ref=f15e95]: ▶
+          - generic [ref=f15e96]: VILLA DEL ROSARIO
+          - generic [ref=f15e97]: 316 mesas
+        - generic [ref=f15e99] [cursor=pointer]:
+          - generic [ref=f15e100]: ▶
+          - generic [ref=f15e101]: OCAÑA
+          - generic [ref=f15e102]: 269 mesas
+        - generic [ref=f15e104] [cursor=pointer]:
+          - generic [ref=f15e105]: ▶
+          - generic [ref=f15e106]: LOS PATIOS
+          - generic [ref=f15e107]: 246 mesas
+        - generic [ref=f15e109] [cursor=pointer]:
+          - generic [ref=f15e110]: ▶
+          - generic [ref=f15e111]: PAMPLONA
+          - generic [ref=f15e112]: 145 mesas
+        - generic [ref=f15e114] [cursor=pointer]:
+          - generic [ref=f15e115]: ▶
+          - generic [ref=f15e116]: TIBU
+          - generic [ref=f15e117]: 138 mesas
+        - generic [ref=f15e119] [cursor=pointer]:
+          - generic [ref=f15e120]: ▶
+          - generic [ref=f15e121]: ABREGO
+          - generic [ref=f15e122]: 87 mesas
+        - generic [ref=f15e124] [cursor=pointer]:
+          - generic [ref=f15e125]: ▶
+          - generic [ref=f15e126]: EL ZULIA
+          - generic [ref=f15e127]: 77 mesas
+        - generic [ref=f15e129] [cursor=pointer]:
+          - generic [ref=f15e130]: ▶
+          - generic [ref=f15e131]: SARDINATA
+          - generic [ref=f15e132]: 72 mesas
+        - generic [ref=f15e134] [cursor=pointer]:
+          - generic [ref=f15e135]: ▶
+          - generic [ref=f15e136]: PUERTO SANTANDER
+          - generic [ref=f15e137]: 62 mesas
+        - generic [ref=f15e139] [cursor=pointer]:
+          - generic [ref=f15e140]: ▶
+          - generic [ref=f15e141]: CONVENCION
+          - generic [ref=f15e142]: 55 mesas
+        - generic [ref=f15e144] [cursor=pointer]:
+          - generic [ref=f15e145]: ▶
+          - generic [ref=f15e146]: EL TARRA
+          - generic [ref=f15e147]: 51 mesas
+        - generic [ref=f15e149] [cursor=pointer]:
+          - generic [ref=f15e150]: ▶
+          - generic [ref=f15e151]: CHINACOTA
+          - generic [ref=f15e152]: 48 mesas
+        - generic [ref=f15e154] [cursor=pointer]:
+          - generic [ref=f15e155]: ▶
+          - generic [ref=f15e156]: EL CARMEN
+          - generic [ref=f15e157]: 45 mesas
+        - generic [ref=f15e159] [cursor=pointer]:
+          - generic [ref=f15e160]: ▶
+          - generic [ref=f15e161]: TOLEDO
+          - generic [ref=f15e162]: 43 mesas
+        - generic [ref=f15e164] [cursor=pointer]:
+          - generic [ref=f15e165]: ▶
+          - generic [ref=f15e166]: TEORAMA
+          - generic [ref=f15e167]: 40 mesas
+        - generic [ref=f15e169] [cursor=pointer]:
+          - generic [ref=f15e170]: ▶
+          - generic [ref=f15e171]: LA ESPERANZA
+          - generic [ref=f15e172]: 36 mesas
+        - generic [ref=f15e174] [cursor=pointer]:
+          - generic [ref=f15e175]: ▶
+          - generic [ref=f15e176]: SALAZAR
+          - generic [ref=f15e177]: 34 mesas
+        - generic [ref=f15e179] [cursor=pointer]:
+          - generic [ref=f15e180]: ▶
+          - generic [ref=f15e181]: SAN CALIXTO
+          - generic [ref=f15e182]: 33 mesas
+        - generic [ref=f15e184] [cursor=pointer]:
+          - generic [ref=f15e185]: ▶
+          - generic [ref=f15e186]: SAN CAYETANO
+          - generic [ref=f15e187]: 31 mesas
+        - generic [ref=f15e189] [cursor=pointer]:
+          - generic [ref=f15e190]: ▶
+          - generic [ref=f15e191]: CHITAGA
+          - generic [ref=f15e192]: 30 mesas
+        - generic [ref=f15e194] [cursor=pointer]:
+          - generic [ref=f15e195]: ▶
+          - generic [ref=f15e196]: RAGONVALIA
+          - generic [ref=f15e197]: 30 mesas
+        - generic [ref=f15e199] [cursor=pointer]:
+          - generic [ref=f15e200]: ▶
+          - generic [ref=f15e201]: BOCHALEMA
+          - generic [ref=f15e202]: 28 mesas
+        - generic [ref=f15e204] [cursor=pointer]:
+          - generic [ref=f15e205]: ▶
+          - generic [ref=f15e206]: CACHIRA
+          - generic [ref=f15e207]: 28 mesas
+        - generic [ref=f15e209] [cursor=pointer]:
+          - generic [ref=f15e210]: ▶
+          - generic [ref=f15e211]: HACARI
+          - generic [ref=f15e212]: 27 mesas
+        - generic [ref=f15e214] [cursor=pointer]:
+          - generic [ref=f15e215]: ▶
+          - generic [ref=f15e216]: ARBOLEDAS
+          - generic [ref=f15e217]: 26 mesas
+        - generic [ref=f15e219] [cursor=pointer]:
+          - generic [ref=f15e220]: ▶
+          - generic [ref=f15e221]: CUCUTILLA
+          - generic [ref=f15e222]: 22 mesas
+        - generic [ref=f15e224] [cursor=pointer]:
+          - generic [ref=f15e225]: ▶
+          - generic [ref=f15e226]: DURANIA
+          - generic [ref=f15e227]: 22 mesas
+        - generic [ref=f15e229] [cursor=pointer]:
+          - generic [ref=f15e230]: ▶
+          - generic [ref=f15e231]: LA PLAYA
+          - generic [ref=f15e232]: 22 mesas
+        - generic [ref=f15e234] [cursor=pointer]:
+          - generic [ref=f15e235]: ▶
+          - generic [ref=f15e236]: GRAMALOTE
+          - generic [ref=f15e237]: 18 mesas
+        - generic [ref=f15e239] [cursor=pointer]:
+          - generic [ref=f15e240]: ▶
+          - generic [ref=f15e241]: LABATECA
+          - generic [ref=f15e242]: 17 mesas
+        - generic [ref=f15e244] [cursor=pointer]:
+          - generic [ref=f15e245]: ▶
+          - generic [ref=f15e246]: HERRAN
+          - generic [ref=f15e247]: 16 mesas
+        - generic [ref=f15e249] [cursor=pointer]:
+          - generic [ref=f15e250]: ▶
+          - generic [ref=f15e251]: SANTIAGO
+          - generic [ref=f15e252]: 16 mesas
+        - generic [ref=f15e254] [cursor=pointer]:
+          - generic [ref=f15e255]: ▶
+          - generic [ref=f15e256]: SILOS
+          - generic [ref=f15e257]: 16 mesas
+        - generic [ref=f15e259] [cursor=pointer]:
+          - generic [ref=f15e260]: ▶
+          - generic [ref=f15e261]: BUCARASICA
+          - generic [ref=f15e262]: 15 mesas
+        - generic [ref=f15e264] [cursor=pointer]:
+          - generic [ref=f15e265]: ▶
+          - generic [ref=f15e266]: PAMPLONITA
+          - generic [ref=f15e267]: 13 mesas
+        - generic [ref=f15e269] [cursor=pointer]:
+          - generic [ref=f15e270]: ▶
+          - generic [ref=f15e271]: VILLA CARO
+          - generic [ref=f15e272]: 13 mesas
+        - generic [ref=f15e274] [cursor=pointer]:
+          - generic [ref=f15e275]: ▶
+          - generic [ref=f15e276]: LOURDES
+          - generic [ref=f15e277]: 11 mesas
+        - generic [ref=f15e279] [cursor=pointer]:
+          - generic [ref=f15e280]: ▶
+          - generic [ref=f15e281]: MUTISCUA
+          - generic [ref=f15e282]: 10 mesas
+        - generic [ref=f15e284] [cursor=pointer]:
+          - generic [ref=f15e285]: ▶
+          - generic [ref=f15e286]: CACOTA
+          - generic [ref=f15e287]: 9 mesas
+    - generic [ref=f15e19]: "Fuente: DANE / Registraduría Nacional"
+  - main [ref=f15e20]:
+    - generic [ref=f15e21]:
+      - generic:
+        - generic [ref=f15e22]:
+          - button "Zoom in" [ref=f15e23] [cursor=pointer]: +
+          - button "Zoom out" [ref=f15e24] [cursor=pointer]: −
+        - generic [ref=f15e25]:
+          - link "Leaflet" [ref=f15e26] [cursor=pointer]:
+            - /url: https://leafletjs.com
+          - text: "| ©"
+          - link "OSM" [ref=f15e31] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+          - text: ©
+          - link "CARTO" [ref=f15e32] [cursor=pointer]:
+            - /url: https://carto.com/
+    - generic [ref=f15e33]:
+      - generic [ref=f15e34]: Mesas
+      - generic [ref=f15e36]:
+        - generic [ref=f15e37]: "0"
+        - generic [ref=f15e38]: "1862"

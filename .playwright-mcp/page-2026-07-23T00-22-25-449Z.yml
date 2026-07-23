@@ -1,0 +1,225 @@
+- generic [ref=f7e2]:
+  - complementary [ref=f7e3]:
+    - generic [ref=f7e4]:
+      - button "🇨🇴 Mapa Nacional" [ref=f7e5] [cursor=pointer]:
+        - generic [ref=f7e6]: 🇨🇴
+        - generic [ref=f7e7]: Mapa Nacional
+      - button "🗺️ Mapa Departamental" [ref=f7e8] [cursor=pointer]:
+        - generic [ref=f7e9]: 🗺️
+        - generic [ref=f7e10]: Mapa Departamental
+      - button "📍 Mapa Municipal" [ref=f7e11] [cursor=pointer]:
+        - generic [ref=f7e12]: 📍
+        - generic [ref=f7e13]: Mapa Municipal
+    - generic [ref=f7e14]:
+      - generic [ref=f7e15]:
+        - generic [ref=f7e16]: "122.020"
+        - text: Mesas totales
+      - generic [ref=f7e17]:
+        - generic [ref=f7e18]: "1189"
+        - text: Municipios
+    - generic [ref=f7e72]:
+      - generic [ref=f7e73]:
+        - generic [ref=f7e74]: "3427"
+        - text: Mesas totales
+      - generic [ref=f7e75]:
+        - generic [ref=f7e76]: "42"
+        - text: Municipios
+    - generic [ref=f7e77]:
+      - generic [ref=f7e78]:
+        - heading "CAUCA" [level=3] [ref=f7e79]
+        - button "Volver al mapa nacional" [ref=f7e80] [cursor=pointer]
+      - generic [ref=f7e81]:
+        - generic [ref=f7e83] [cursor=pointer]:
+          - generic [ref=f7e84]: ▶
+          - generic [ref=f7e85]: POPAYAN
+          - generic [ref=f7e86]: 785 mesas
+        - generic [ref=f7e88] [cursor=pointer]:
+          - generic [ref=f7e89]: ▶
+          - generic [ref=f7e90]: SANTANDER DE QUILICHAO
+          - generic [ref=f7e91]: 250 mesas
+        - generic [ref=f7e93] [cursor=pointer]:
+          - generic [ref=f7e94]: ▶
+          - generic [ref=f7e95]: EL TAMBO
+          - generic [ref=f7e96]: 145 mesas
+        - generic [ref=f7e98] [cursor=pointer]:
+          - generic [ref=f7e99]: ▶
+          - generic [ref=f7e100]: BOLIVAR
+          - generic [ref=f7e101]: 122 mesas
+        - generic [ref=f7e103] [cursor=pointer]:
+          - generic [ref=f7e104]: ▶
+          - generic [ref=f7e105]: PUERTO TEJADA
+          - generic [ref=f7e106]: 104 mesas
+        - generic [ref=f7e108] [cursor=pointer]:
+          - generic [ref=f7e109]: ▶
+          - generic [ref=f7e110]: PIENDAMO
+          - generic [ref=f7e111]: 102 mesas
+        - generic [ref=f7e113] [cursor=pointer]:
+          - generic [ref=f7e114]: ▶
+          - generic [ref=f7e115]: PATIA (EL BORDO)
+          - generic [ref=f7e116]: 95 mesas
+        - generic [ref=f7e118] [cursor=pointer]:
+          - generic [ref=f7e119]: ▶
+          - generic [ref=f7e120]: TIMBIO
+          - generic [ref=f7e121]: 89 mesas
+        - generic [ref=f7e123] [cursor=pointer]:
+          - generic [ref=f7e124]: ▶
+          - generic [ref=f7e125]: CAJIBIO
+          - generic [ref=f7e126]: 83 mesas
+        - generic [ref=f7e128] [cursor=pointer]:
+          - generic [ref=f7e129]: ▶
+          - generic [ref=f7e130]: PAEZ (BELALCAZAR)
+          - generic [ref=f7e131]: 82 mesas
+        - generic [ref=f7e133] [cursor=pointer]:
+          - generic [ref=f7e134]: ▶
+          - generic [ref=f7e135]: CALDONO
+          - generic [ref=f7e136]: 81 mesas
+        - generic [ref=f7e138] [cursor=pointer]:
+          - generic [ref=f7e139]: ▶
+          - generic [ref=f7e140]: SILVIA
+          - generic [ref=f7e141]: 80 mesas
+        - generic [ref=f7e143] [cursor=pointer]:
+          - generic [ref=f7e144]: ▶
+          - generic [ref=f7e145]: MORALES
+          - generic [ref=f7e146]: 75 mesas
+        - generic [ref=f7e148] [cursor=pointer]:
+          - generic [ref=f7e149]: ▶
+          - generic [ref=f7e150]: ARGELIA
+          - generic [ref=f7e151]: 73 mesas
+        - generic [ref=f7e153] [cursor=pointer]:
+          - generic [ref=f7e154]: ▶
+          - generic [ref=f7e155]: GUAPI
+          - generic [ref=f7e156]: 71 mesas
+        - generic [ref=f7e158] [cursor=pointer]:
+          - generic [ref=f7e159]: ▶
+          - generic [ref=f7e160]: MIRANDA
+          - generic [ref=f7e161]: 70 mesas
+        - generic [ref=f7e163] [cursor=pointer]:
+          - generic [ref=f7e164]: ▶
+          - generic [ref=f7e165]: CALOTO
+          - generic [ref=f7e166]: 68 mesas
+        - generic [ref=f7e168] [cursor=pointer]:
+          - generic [ref=f7e169]: ▶
+          - generic [ref=f7e170]: TORIBIO
+          - generic [ref=f7e171]: 67 mesas
+        - generic [ref=f7e173] [cursor=pointer]:
+          - generic [ref=f7e174]: ▶
+          - generic [ref=f7e175]: INZA
+          - generic [ref=f7e176]: 65 mesas
+        - generic [ref=f7e178] [cursor=pointer]:
+          - generic [ref=f7e179]: ▶
+          - generic [ref=f7e180]: SUAREZ
+          - generic [ref=f7e181]: 62 mesas
+        - generic [ref=f7e183] [cursor=pointer]:
+          - generic [ref=f7e184]: ▶
+          - generic [ref=f7e185]: BUENOS AIRES
+          - generic [ref=f7e186]: 61 mesas
+        - generic [ref=f7e188] [cursor=pointer]:
+          - generic [ref=f7e189]: ▶
+          - generic [ref=f7e190]: LOPEZ (MICAY)
+          - generic [ref=f7e191]: 61 mesas
+        - generic [ref=f7e193] [cursor=pointer]:
+          - generic [ref=f7e194]: ▶
+          - generic [ref=f7e195]: TIMBIQUI
+          - generic [ref=f7e196]: 60 mesas
+        - generic [ref=f7e198] [cursor=pointer]:
+          - generic [ref=f7e199]: ▶
+          - generic [ref=f7e200]: CORINTO
+          - generic [ref=f7e201]: 59 mesas
+        - generic [ref=f7e203] [cursor=pointer]:
+          - generic [ref=f7e204]: ▶
+          - generic [ref=f7e205]: BALBOA
+          - generic [ref=f7e206]: 55 mesas
+        - generic [ref=f7e208] [cursor=pointer]:
+          - generic [ref=f7e209]: ▶
+          - generic [ref=f7e210]: LA VEGA
+          - generic [ref=f7e211]: 53 mesas
+        - generic [ref=f7e213] [cursor=pointer]:
+          - generic [ref=f7e214]: ▶
+          - generic [ref=f7e215]: MERCADERES
+          - generic [ref=f7e216]: 48 mesas
+        - generic [ref=f7e218] [cursor=pointer]:
+          - generic [ref=f7e219]: ▶
+          - generic [ref=f7e220]: GUACHENE
+          - generic [ref=f7e221]: 47 mesas
+        - generic [ref=f7e223] [cursor=pointer]:
+          - generic [ref=f7e224]: ▶
+          - generic [ref=f7e225]: VILLA RICA
+          - generic [ref=f7e226]: 46 mesas
+        - generic [ref=f7e228] [cursor=pointer]:
+          - generic [ref=f7e229]: ▶
+          - generic [ref=f7e230]: TOTORO
+          - generic [ref=f7e231]: 45 mesas
+        - generic [ref=f7e233] [cursor=pointer]:
+          - generic [ref=f7e234]: ▶
+          - generic [ref=f7e235]: ALMAGUER
+          - generic [ref=f7e236]: 43 mesas
+        - generic [ref=f7e238] [cursor=pointer]:
+          - generic [ref=f7e239]: ▶
+          - generic [ref=f7e240]: JAMBALO
+          - generic [ref=f7e241]: 33 mesas
+        - generic [ref=f7e243] [cursor=pointer]:
+          - generic [ref=f7e244]: ▶
+          - generic [ref=f7e245]: PURACE (COCONUCO)
+          - generic [ref=f7e246]: 31 mesas
+        - generic [ref=f7e248] [cursor=pointer]:
+          - generic [ref=f7e249]: ▶
+          - generic [ref=f7e250]: LA SIERRA
+          - generic [ref=f7e251]: 29 mesas
+        - generic [ref=f7e253] [cursor=pointer]:
+          - generic [ref=f7e254]: ▶
+          - generic [ref=f7e255]: SOTARA (PAISPAMBA)
+          - generic [ref=f7e256]: 29 mesas
+        - generic [ref=f7e258] [cursor=pointer]:
+          - generic [ref=f7e259]: ▶
+          - generic [ref=f7e260]: ROSAS
+          - generic [ref=f7e261]: 28 mesas
+        - generic [ref=f7e263] [cursor=pointer]:
+          - generic [ref=f7e264]: ▶
+          - generic [ref=f7e265]: PIAMONTE
+          - generic [ref=f7e266]: 26 mesas
+        - generic [ref=f7e268] [cursor=pointer]:
+          - generic [ref=f7e269]: ▶
+          - generic [ref=f7e270]: PADILLA
+          - generic [ref=f7e271]: 24 mesas
+        - generic [ref=f7e273] [cursor=pointer]:
+          - generic [ref=f7e274]: ▶
+          - generic [ref=f7e275]: SAN SEBASTIAN
+          - generic [ref=f7e276]: 24 mesas
+        - generic [ref=f7e278] [cursor=pointer]:
+          - generic [ref=f7e279]: ▶
+          - generic [ref=f7e280]: SUCRE
+          - generic [ref=f7e281]: 22 mesas
+        - generic [ref=f7e283] [cursor=pointer]:
+          - generic [ref=f7e284]: ▶
+          - generic [ref=f7e285]: SANTA ROSA
+          - generic [ref=f7e286]: 18 mesas
+        - generic [ref=f7e288] [cursor=pointer]:
+          - generic [ref=f7e289]: ▶
+          - generic [ref=f7e290]: FLORENCIA
+          - generic [ref=f7e291]: 16 mesas
+    - generic [ref=f7e19]: "Fuente: DANE / Registraduría Nacional"
+  - main [ref=f7e20]:
+    - generic [ref=f7e21]:
+      - generic:
+        - generic:
+          - tooltip "CUNDINAMARCA 6916 mesas":
+            - strong: CUNDINAMARCA
+            - text: 6916 mesas
+      - generic:
+        - generic [ref=f7e22]:
+          - button "Zoom in" [ref=f7e23] [cursor=pointer]: +
+          - button "Zoom out" [ref=f7e24] [cursor=pointer]: −
+        - generic [ref=f7e25]:
+          - link "Leaflet" [ref=f7e26] [cursor=pointer]:
+            - /url: https://leafletjs.com
+          - text: "| ©"
+          - link "OSM" [ref=f7e31] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+          - text: ©
+          - link "CARTO" [ref=f7e32] [cursor=pointer]:
+            - /url: https://carto.com/
+    - generic [ref=f7e33]:
+      - generic [ref=f7e34]: Mesas
+      - generic [ref=f7e36]:
+        - generic [ref=f7e37]: "0"
+        - generic [ref=f7e38]: "17.164"

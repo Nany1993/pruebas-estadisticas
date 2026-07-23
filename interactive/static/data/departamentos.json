@@ -1,0 +1,5850 @@
+[
+  {
+    "codigo": "01",
+    "nombre": "CONSULADOS",
+    "mesas": 27,
+    "municipios": [
+      {
+        "codigo": "0105055",
+        "nombre": "ARGELIA",
+        "mesas": 7
+      },
+      {
+        "codigo": "0118592",
+        "nombre": "PUERTO RICO",
+        "mesas": 11
+      },
+      {
+        "codigo": "0173411",
+        "nombre": "LIBANO",
+        "mesas": 9
+      }
+    ]
+  },
+  {
+    "codigo": "05",
+    "nombre": "ANTIOQUIA",
+    "mesas": 15801,
+    "municipios": [
+      {
+        "codigo": "0505001",
+        "nombre": "MEDELLIN",
+        "mesas": 5329
+      },
+      {
+        "codigo": "0505002",
+        "nombre": "ABEJORRAL",
+        "mesas": 48
+      },
+      {
+        "codigo": "0505004",
+        "nombre": "ABRIAQUI",
+        "mesas": 7
+      },
+      {
+        "codigo": "0505021",
+        "nombre": "ALEJANDRIA",
+        "mesas": 14
+      },
+      {
+        "codigo": "0505030",
+        "nombre": "AMAGA",
+        "mesas": 74
+      },
+      {
+        "codigo": "0505031",
+        "nombre": "AMALFI",
+        "mesas": 56
+      },
+      {
+        "codigo": "0505034",
+        "nombre": "ANDES",
+        "mesas": 111
+      },
+      {
+        "codigo": "0505036",
+        "nombre": "ANGELOPOLIS",
+        "mesas": 19
+      },
+      {
+        "codigo": "0505038",
+        "nombre": "ANGOSTURA",
+        "mesas": 28
+      },
+      {
+        "codigo": "0505040",
+        "nombre": "ANORI",
+        "mesas": 43
+      },
+      {
+        "codigo": "0505042",
+        "nombre": "SANTA FE DE ANTIOQUIA",
+        "mesas": 75
+      },
+      {
+        "codigo": "0505044",
+        "nombre": "ANZA",
+        "mesas": 20
+      },
+      {
+        "codigo": "0505045",
+        "nombre": "APARTADO",
+        "mesas": 323
+      },
+      {
+        "codigo": "0505051",
+        "nombre": "ARBOLETES",
+        "mesas": 72
+      },
+      {
+        "codigo": "0505055",
+        "nombre": "ARGELIA",
+        "mesas": 23
+      },
+      {
+        "codigo": "0505059",
+        "nombre": "ARMENIA",
+        "mesas": 14
+      },
+      {
+        "codigo": "0505079",
+        "nombre": "BARBOSA",
+        "mesas": 138
+      },
+      {
+        "codigo": "0505086",
+        "nombre": "BELMIRA",
+        "mesas": 19
+      },
+      {
+        "codigo": "0505088",
+        "nombre": "BELLO",
+        "mesas": 1043
+      },
+      {
+        "codigo": "0505091",
+        "nombre": "BETANIA",
+        "mesas": 25
+      },
+      {
+        "codigo": "0505093",
+        "nombre": "BETULIA",
+        "mesas": 42
+      },
+      {
+        "codigo": "0505107",
+        "nombre": "BRICEÑO",
+        "mesas": 23
+      },
+      {
+        "codigo": "0505113",
+        "nombre": "BURITICA",
+        "mesas": 27
+      },
+      {
+        "codigo": "0505120",
+        "nombre": "CACERES",
+        "mesas": 64
+      },
+      {
+        "codigo": "0505125",
+        "nombre": "CAICEDO",
+        "mesas": 21
+      },
+      {
+        "codigo": "0505129",
+        "nombre": "CALDAS",
+        "mesas": 213
+      },
+      {
+        "codigo": "0505134",
+        "nombre": "CAMPAMENTO",
+        "mesas": 22
+      },
+      {
+        "codigo": "0505138",
+        "nombre": "CAÑASGORDAS",
+        "mesas": 43
+      },
+      {
+        "codigo": "0505142",
+        "nombre": "CARACOLI",
+        "mesas": 16
+      },
+      {
+        "codigo": "0505145",
+        "nombre": "CARAMANTA",
+        "mesas": 16
+      },
+      {
+        "codigo": "0505147",
+        "nombre": "CAREPA",
+        "mesas": 149
+      },
+      {
+        "codigo": "0505148",
+        "nombre": "EL CARMEN DE VIBORAL",
+        "mesas": 141
+      },
+      {
+        "codigo": "0505150",
+        "nombre": "CAROLINA",
+        "mesas": 13
+      },
+      {
+        "codigo": "0505154",
+        "nombre": "CAUCASIA",
+        "mesas": 232
+      },
+      {
+        "codigo": "0505172",
+        "nombre": "CHIGORODO",
+        "mesas": 155
+      },
+      {
+        "codigo": "0505190",
+        "nombre": "CISNEROS",
+        "mesas": 37
+      },
+      {
+        "codigo": "0505197",
+        "nombre": "COCORNA",
+        "mesas": 46
+      },
+      {
+        "codigo": "0505206",
+        "nombre": "CONCEPCION",
+        "mesas": 13
+      },
+      {
+        "codigo": "0505209",
+        "nombre": "CONCORDIA",
+        "mesas": 49
+      },
+      {
+        "codigo": "0505212",
+        "nombre": "COPACABANA",
+        "mesas": 227
+      },
+      {
+        "codigo": "0505234",
+        "nombre": "DABEIBA",
+        "mesas": 64
+      },
+      {
+        "codigo": "0505237",
+        "nombre": "DONMATIAS",
+        "mesas": 55
+      },
+      {
+        "codigo": "0505240",
+        "nombre": "EBEJICO",
+        "mesas": 35
+      },
+      {
+        "codigo": "0505250",
+        "nombre": "EL BAGRE",
+        "mesas": 124
+      },
+      {
+        "codigo": "0505264",
+        "nombre": "ENTRERRIOS",
+        "mesas": 28
+      },
+      {
+        "codigo": "0505266",
+        "nombre": "ENVIGADO",
+        "mesas": 711
+      },
+      {
+        "codigo": "0505282",
+        "nombre": "FREDONIA",
+        "mesas": 57
+      },
+      {
+        "codigo": "0505284",
+        "nombre": "FRONTINO",
+        "mesas": 58
+      },
+      {
+        "codigo": "0505306",
+        "nombre": "GIRALDO",
+        "mesas": 17
+      },
+      {
+        "codigo": "0505308",
+        "nombre": "GIRARDOTA",
+        "mesas": 165
+      },
+      {
+        "codigo": "0505310",
+        "nombre": "GOMEZ PLATA",
+        "mesas": 27
+      },
+      {
+        "codigo": "0505313",
+        "nombre": "GRANADA",
+        "mesas": 30
+      },
+      {
+        "codigo": "0505315",
+        "nombre": "GUADALUPE",
+        "mesas": 19
+      },
+      {
+        "codigo": "0505318",
+        "nombre": "GUARNE",
+        "mesas": 135
+      },
+      {
+        "codigo": "0505321",
+        "nombre": "GUATAPE",
+        "mesas": 24
+      },
+      {
+        "codigo": "0505347",
+        "nombre": "HELICONIA",
+        "mesas": 19
+      },
+      {
+        "codigo": "0505353",
+        "nombre": "HISPANIA",
+        "mesas": 16
+      },
+      {
+        "codigo": "0505360",
+        "nombre": "ITAGUI",
+        "mesas": 737
+      },
+      {
+        "codigo": "0505361",
+        "nombre": "ITUANGO",
+        "mesas": 59
+      },
+      {
+        "codigo": "0505364",
+        "nombre": "JARDIN",
+        "mesas": 39
+      },
+      {
+        "codigo": "0505368",
+        "nombre": "JERICO",
+        "mesas": 34
+      },
+      {
+        "codigo": "0505376",
+        "nombre": "LA CEJA",
+        "mesas": 181
+      },
+      {
+        "codigo": "0505380",
+        "nombre": "LA ESTRELLA",
+        "mesas": 197
+      },
+      {
+        "codigo": "0505390",
+        "nombre": "LA PINTADA",
+        "mesas": 22
+      },
+      {
+        "codigo": "0505400",
+        "nombre": "LA UNION",
+        "mesas": 60
+      },
+      {
+        "codigo": "0505411",
+        "nombre": "LIBORINA",
+        "mesas": 30
+      },
+      {
+        "codigo": "0505425",
+        "nombre": "MACEO",
+        "mesas": 27
+      },
+      {
+        "codigo": "0505440",
+        "nombre": "MARINILLA",
+        "mesas": 156
+      },
+      {
+        "codigo": "0505467",
+        "nombre": "MONTEBELLO",
+        "mesas": 20
+      },
+      {
+        "codigo": "0505475",
+        "nombre": "MURINDO",
+        "mesas": 13
+      },
+      {
+        "codigo": "0505480",
+        "nombre": "MUTATA",
+        "mesas": 48
+      },
+      {
+        "codigo": "0505483",
+        "nombre": "NARIÑO",
+        "mesas": 29
+      },
+      {
+        "codigo": "0505490",
+        "nombre": "NECOCLI",
+        "mesas": 119
+      },
+      {
+        "codigo": "0505495",
+        "nombre": "NECHI",
+        "mesas": 66
+      },
+      {
+        "codigo": "0505501",
+        "nombre": "OLAYA",
+        "mesas": 10
+      },
+      {
+        "codigo": "0505541",
+        "nombre": "PEÑOL",
+        "mesas": 54
+      },
+      {
+        "codigo": "0505543",
+        "nombre": "PEQUE",
+        "mesas": 22
+      },
+      {
+        "codigo": "0505576",
+        "nombre": "PUEBLORRICO",
+        "mesas": 21
+      },
+      {
+        "codigo": "0505579",
+        "nombre": "PUERTO BERRIO",
+        "mesas": 107
+      },
+      {
+        "codigo": "0505585",
+        "nombre": "PUERTO NARE-LA MAGDALENA",
+        "mesas": 38
+      },
+      {
+        "codigo": "0505591",
+        "nombre": "PUERTO TRIUNFO",
+        "mesas": 47
+      },
+      {
+        "codigo": "0505604",
+        "nombre": "REMEDIOS",
+        "mesas": 72
+      },
+      {
+        "codigo": "0505607",
+        "nombre": "RETIRO",
+        "mesas": 67
+      },
+      {
+        "codigo": "0505615",
+        "nombre": "RIONEGRO",
+        "mesas": 392
+      },
+      {
+        "codigo": "0505628",
+        "nombre": "SABANALARGA",
+        "mesas": 24
+      },
+      {
+        "codigo": "0505631",
+        "nombre": "SABANETA",
+        "mesas": 289
+      },
+      {
+        "codigo": "0505642",
+        "nombre": "SALGAR",
+        "mesas": 43
+      },
+      {
+        "codigo": "0505649",
+        "nombre": "SAN CARLOS",
+        "mesas": 48
+      },
+      {
+        "codigo": "0505652",
+        "nombre": "SAN FRANCISCO",
+        "mesas": 19
+      },
+      {
+        "codigo": "0505656",
+        "nombre": "SAN JERONIMO",
+        "mesas": 42
+      },
+      {
+        "codigo": "0505658",
+        "nombre": "SAN JOSE DE LA MONTAÑA",
+        "mesas": 10
+      },
+      {
+        "codigo": "0505659",
+        "nombre": "SAN JUAN DE URABA",
+        "mesas": 64
+      },
+      {
+        "codigo": "0505660",
+        "nombre": "SAN LUIS",
+        "mesas": 38
+      },
+      {
+        "codigo": "0505665",
+        "nombre": "SAN PEDRO DE URABA",
+        "mesas": 90
+      },
+      {
+        "codigo": "0505667",
+        "nombre": "SAN RAFAEL",
+        "mesas": 41
+      },
+      {
+        "codigo": "0505670",
+        "nombre": "SAN ROQUE",
+        "mesas": 50
+      },
+      {
+        "codigo": "0505674",
+        "nombre": "SAN VICENTE FERRER",
+        "mesas": 54
+      },
+      {
+        "codigo": "0505679",
+        "nombre": "SANTA BARBARA",
+        "mesas": 69
+      },
+      {
+        "codigo": "0505686",
+        "nombre": "SANTA ROSA DE OSOS",
+        "mesas": 91
+      },
+      {
+        "codigo": "0505690",
+        "nombre": "SANTO DOMINGO",
+        "mesas": 32
+      },
+      {
+        "codigo": "0505736",
+        "nombre": "SEGOVIA",
+        "mesas": 99
+      },
+      {
+        "codigo": "0505756",
+        "nombre": "SONSON",
+        "mesas": 95
+      },
+      {
+        "codigo": "0505761",
+        "nombre": "SOPETRAN",
+        "mesas": 43
+      },
+      {
+        "codigo": "0505789",
+        "nombre": "TAMESIS",
+        "mesas": 45
+      },
+      {
+        "codigo": "0505790",
+        "nombre": "TARAZA",
+        "mesas": 75
+      },
+      {
+        "codigo": "0505792",
+        "nombre": "TARSO",
+        "mesas": 18
+      },
+      {
+        "codigo": "0505809",
+        "nombre": "TITIRIBI",
+        "mesas": 27
+      },
+      {
+        "codigo": "0505819",
+        "nombre": "TOLEDO",
+        "mesas": 14
+      },
+      {
+        "codigo": "0505837",
+        "nombre": "TURBO",
+        "mesas": 299
+      },
+      {
+        "codigo": "0505842",
+        "nombre": "URAMITA",
+        "mesas": 21
+      },
+      {
+        "codigo": "0505847",
+        "nombre": "URRAO",
+        "mesas": 78
+      },
+      {
+        "codigo": "0505854",
+        "nombre": "VALDIVIA",
+        "mesas": 37
+      },
+      {
+        "codigo": "0505856",
+        "nombre": "VALPARAISO",
+        "mesas": 17
+      },
+      {
+        "codigo": "0505858",
+        "nombre": "VEGACHI",
+        "mesas": 37
+      },
+      {
+        "codigo": "0505861",
+        "nombre": "VENECIA",
+        "mesas": 35
+      },
+      {
+        "codigo": "0505873",
+        "nombre": "VIGIA DEL FUERTE",
+        "mesas": 25
+      },
+      {
+        "codigo": "0505885",
+        "nombre": "YALI",
+        "mesas": 20
+      },
+      {
+        "codigo": "0505887",
+        "nombre": "YARUMAL",
+        "mesas": 108
+      },
+      {
+        "codigo": "0505890",
+        "nombre": "YOLOMBO",
+        "mesas": 53
+      },
+      {
+        "codigo": "0505893",
+        "nombre": "YONDO-CASABE",
+        "mesas": 50
+      },
+      {
+        "codigo": "0505895",
+        "nombre": "ZARAGOZA",
+        "mesas": 66
+      },
+      {
+        "codigo": "0519100",
+        "nombre": "BOLIVAR",
+        "mesas": 71
+      },
+      {
+        "codigo": "0566687",
+        "nombre": "SANTUARIO",
+        "mesas": 91
+      },
+      {
+        "codigo": "0568669",
+        "nombre": "SAN ANDRES",
+        "mesas": 21
+      },
+      {
+        "codigo": "0570717",
+        "nombre": "SAN PEDRO",
+        "mesas": 71
+      }
+    ]
+  },
+  {
+    "codigo": "08",
+    "nombre": "ATLANTICO",
+    "mesas": 6190,
+    "municipios": [
+      {
+        "codigo": "0805628",
+        "nombre": "SABANALARGA",
+        "mesas": 224
+      },
+      {
+        "codigo": "0808001",
+        "nombre": "BARRANQUILLA",
+        "mesas": 3434
+      },
+      {
+        "codigo": "0808078",
+        "nombre": "BARANOA",
+        "mesas": 158
+      },
+      {
+        "codigo": "0808137",
+        "nombre": "CAMPO DE LA CRUZ",
+        "mesas": 70
+      },
+      {
+        "codigo": "0808141",
+        "nombre": "CANDELARIA",
+        "mesas": 44
+      },
+      {
+        "codigo": "0808296",
+        "nombre": "GALAPA",
+        "mesas": 134
+      },
+      {
+        "codigo": "0808372",
+        "nombre": "JUAN DE ACOSTA",
+        "mesas": 58
+      },
+      {
+        "codigo": "0808421",
+        "nombre": "LURUACO",
+        "mesas": 77
+      },
+      {
+        "codigo": "0808433",
+        "nombre": "MALAMBO",
+        "mesas": 274
+      },
+      {
+        "codigo": "0808436",
+        "nombre": "MANATI",
+        "mesas": 49
+      },
+      {
+        "codigo": "0808520",
+        "nombre": "PALMAR DE VARELA",
+        "mesas": 68
+      },
+      {
+        "codigo": "0808549",
+        "nombre": "PIOJO",
+        "mesas": 19
+      },
+      {
+        "codigo": "0808558",
+        "nombre": "POLONUEVO",
+        "mesas": 44
+      },
+      {
+        "codigo": "0808560",
+        "nombre": "PONEDERA",
+        "mesas": 63
+      },
+      {
+        "codigo": "0808573",
+        "nombre": "PUERTO COLOMBIA",
+        "mesas": 117
+      },
+      {
+        "codigo": "0808606",
+        "nombre": "REPELON",
+        "mesas": 67
+      },
+      {
+        "codigo": "0808634",
+        "nombre": "SABANAGRANDE",
+        "mesas": 77
+      },
+      {
+        "codigo": "0808675",
+        "nombre": "SANTA LUCIA",
+        "mesas": 39
+      },
+      {
+        "codigo": "0808685",
+        "nombre": "SANTO TOMAS",
+        "mesas": 80
+      },
+      {
+        "codigo": "0808758",
+        "nombre": "SOLEDAD",
+        "mesas": 1000
+      },
+      {
+        "codigo": "0808770",
+        "nombre": "SUAN",
+        "mesas": 34
+      },
+      {
+        "codigo": "0808832",
+        "nombre": "TUBARA",
+        "mesas": 34
+      },
+      {
+        "codigo": "0808849",
+        "nombre": "USIACURI",
+        "mesas": 26
+      }
+    ]
+  },
+  {
+    "codigo": "11",
+    "nombre": "BOGOTA, D.C.",
+    "mesas": 17164,
+    "municipios": [
+      {
+        "codigo": "1111001",
+        "nombre": "BOGOTA. D.C.",
+        "mesas": 17164
+      }
+    ]
+  },
+  {
+    "codigo": "13",
+    "nombre": "BOLIVAR",
+    "mesas": 5355,
+    "municipios": [
+      {
+        "codigo": "1313001",
+        "nombre": "CARTAGENA DE INDIAS",
+        "mesas": 2518
+      },
+      {
+        "codigo": "1313006",
+        "nombre": "ACHI",
+        "mesas": 63
+      },
+      {
+        "codigo": "1313030",
+        "nombre": "ALTOS DEL ROSARIO",
+        "mesas": 26
+      },
+      {
+        "codigo": "1313042",
+        "nombre": "ARENAL",
+        "mesas": 24
+      },
+      {
+        "codigo": "1313052",
+        "nombre": "ARJONA",
+        "mesas": 171
+      },
+      {
+        "codigo": "1313062",
+        "nombre": "ARROYO HONDO",
+        "mesas": 33
+      },
+      {
+        "codigo": "1313074",
+        "nombre": "BARRANCO DE LOBA",
+        "mesas": 40
+      },
+      {
+        "codigo": "1313140",
+        "nombre": "CALAMAR",
+        "mesas": 62
+      },
+      {
+        "codigo": "1313160",
+        "nombre": "CANTAGALLO",
+        "mesas": 26
+      },
+      {
+        "codigo": "1313188",
+        "nombre": "CICUCO",
+        "mesas": 36
+      },
+      {
+        "codigo": "1313212",
+        "nombre": "CORDOBA",
+        "mesas": 49
+      },
+      {
+        "codigo": "1313222",
+        "nombre": "CLEMENCIA",
+        "mesas": 39
+      },
+      {
+        "codigo": "1313244",
+        "nombre": "EL CARMEN DE BOLIVAR",
+        "mesas": 190
+      },
+      {
+        "codigo": "1313248",
+        "nombre": "EL GUAMO",
+        "mesas": 27
+      },
+      {
+        "codigo": "1313268",
+        "nombre": "EL PEÑON",
+        "mesas": 24
+      },
+      {
+        "codigo": "1313300",
+        "nombre": "HATILLO DE LOBA",
+        "mesas": 39
+      },
+      {
+        "codigo": "1313430",
+        "nombre": "MAGANGUE",
+        "mesas": 315
+      },
+      {
+        "codigo": "1313433",
+        "nombre": "MAHATES",
+        "mesas": 68
+      },
+      {
+        "codigo": "1313440",
+        "nombre": "MARGARITA",
+        "mesas": 35
+      },
+      {
+        "codigo": "1313442",
+        "nombre": "MARIA LA BAJA",
+        "mesas": 138
+      },
+      {
+        "codigo": "1313458",
+        "nombre": "MONTECRISTO",
+        "mesas": 37
+      },
+      {
+        "codigo": "1313468",
+        "nombre": "SANTA CRUZ DE MOMPOX",
+        "mesas": 127
+      },
+      {
+        "codigo": "1313473",
+        "nombre": "MORALES",
+        "mesas": 43
+      },
+      {
+        "codigo": "1313490",
+        "nombre": "NOROSI",
+        "mesas": 21
+      },
+      {
+        "codigo": "1313549",
+        "nombre": "PINILLOS",
+        "mesas": 66
+      },
+      {
+        "codigo": "1313580",
+        "nombre": "REGIDOR",
+        "mesas": 20
+      },
+      {
+        "codigo": "1313600",
+        "nombre": "RIOVIEJO",
+        "mesas": 24
+      },
+      {
+        "codigo": "1313620",
+        "nombre": "SAN CRISTOBAL",
+        "mesas": 24
+      },
+      {
+        "codigo": "1313647",
+        "nombre": "SAN ESTANISLAO",
+        "mesas": 48
+      },
+      {
+        "codigo": "1313650",
+        "nombre": "SAN FERNANDO",
+        "mesas": 35
+      },
+      {
+        "codigo": "1313654",
+        "nombre": "SAN JACINTO",
+        "mesas": 68
+      },
+      {
+        "codigo": "1313655",
+        "nombre": "SAN JACINTO DEL CAUCA",
+        "mesas": 24
+      },
+      {
+        "codigo": "1313657",
+        "nombre": "SAN JUAN NEPOMUCENO",
+        "mesas": 98
+      },
+      {
+        "codigo": "1313667",
+        "nombre": "SAN MARTIN DE LOBA",
+        "mesas": 40
+      },
+      {
+        "codigo": "1313670",
+        "nombre": "SAN PABLO",
+        "mesas": 65
+      },
+      {
+        "codigo": "1313673",
+        "nombre": "SANTA CATALINA",
+        "mesas": 43
+      },
+      {
+        "codigo": "1313683",
+        "nombre": "SANTA ROSA",
+        "mesas": 50
+      },
+      {
+        "codigo": "1313688",
+        "nombre": "SANTA ROSA DEL SUR",
+        "mesas": 87
+      },
+      {
+        "codigo": "1313744",
+        "nombre": "SIMITI",
+        "mesas": 50
+      },
+      {
+        "codigo": "1313760",
+        "nombre": "SOPLAVIENTO",
+        "mesas": 26
+      },
+      {
+        "codigo": "1313780",
+        "nombre": "TALAIGUA NUEVO",
+        "mesas": 34
+      },
+      {
+        "codigo": "1313810",
+        "nombre": "TIQUISIO (PTO. RICO)",
+        "mesas": 51
+      },
+      {
+        "codigo": "1313836",
+        "nombre": "TURBACO",
+        "mesas": 220
+      },
+      {
+        "codigo": "1313838",
+        "nombre": "TURBANA",
+        "mesas": 50
+      },
+      {
+        "codigo": "1313873",
+        "nombre": "VILLANUEVA",
+        "mesas": 52
+      },
+      {
+        "codigo": "1313894",
+        "nombre": "ZAMBRANO",
+        "mesas": 29
+      }
+    ]
+  },
+  {
+    "codigo": "15",
+    "nombre": "BOYACA",
+    "mesas": 3126,
+    "municipios": [
+      {
+        "codigo": "1505107",
+        "nombre": "BRICEÑO",
+        "mesas": 7
+      },
+      {
+        "codigo": "1505129",
+        "nombre": "CALDAS",
+        "mesas": 12
+      },
+      {
+        "codigo": "1505368",
+        "nombre": "JERICO",
+        "mesas": 12
+      },
+      {
+        "codigo": "1515001",
+        "nombre": "TUNJA",
+        "mesas": 404
+      },
+      {
+        "codigo": "1515022",
+        "nombre": "ALMEIDA",
+        "mesas": 6
+      },
+      {
+        "codigo": "1515047",
+        "nombre": "AQUITANIA (PUEBLOVIEJO)",
+        "mesas": 45
+      },
+      {
+        "codigo": "1515051",
+        "nombre": "ARCABUCO",
+        "mesas": 15
+      },
+      {
+        "codigo": "1515087",
+        "nombre": "BELEN",
+        "mesas": 21
+      },
+      {
+        "codigo": "1515090",
+        "nombre": "BERBEO",
+        "mesas": 5
+      },
+      {
+        "codigo": "1515092",
+        "nombre": "BETEITIVA",
+        "mesas": 7
+      },
+      {
+        "codigo": "1515097",
+        "nombre": "BOAVITA",
+        "mesas": 15
+      },
+      {
+        "codigo": "1515104",
+        "nombre": "BOYACA",
+        "mesas": 13
+      },
+      {
+        "codigo": "1515109",
+        "nombre": "BUENAVISTA",
+        "mesas": 16
+      },
+      {
+        "codigo": "1515114",
+        "nombre": "BUSBANZA",
+        "mesas": 3
+      },
+      {
+        "codigo": "1515135",
+        "nombre": "CAMPOHERMOSO",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515162",
+        "nombre": "CERINZA",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515172",
+        "nombre": "CHINAVITA",
+        "mesas": 10
+      },
+      {
+        "codigo": "1515176",
+        "nombre": "CHIQUINQUIRA",
+        "mesas": 132
+      },
+      {
+        "codigo": "1515180",
+        "nombre": "CHISCAS",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515183",
+        "nombre": "CHITA",
+        "mesas": 23
+      },
+      {
+        "codigo": "1515185",
+        "nombre": "CHITARAQUE",
+        "mesas": 18
+      },
+      {
+        "codigo": "1515187",
+        "nombre": "CHIVATA",
+        "mesas": 10
+      },
+      {
+        "codigo": "1515189",
+        "nombre": "CIENEGA",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515204",
+        "nombre": "COMBITA",
+        "mesas": 30
+      },
+      {
+        "codigo": "1515212",
+        "nombre": "COPER",
+        "mesas": 12
+      },
+      {
+        "codigo": "1515215",
+        "nombre": "CORRALES",
+        "mesas": 7
+      },
+      {
+        "codigo": "1515218",
+        "nombre": "COVARACHIA",
+        "mesas": 12
+      },
+      {
+        "codigo": "1515223",
+        "nombre": "CUBARA",
+        "mesas": 22
+      },
+      {
+        "codigo": "1515224",
+        "nombre": "CUCAITA",
+        "mesas": 10
+      },
+      {
+        "codigo": "1515226",
+        "nombre": "CUITIVA",
+        "mesas": 6
+      },
+      {
+        "codigo": "1515232",
+        "nombre": "CHIQUIZA",
+        "mesas": 15
+      },
+      {
+        "codigo": "1515236",
+        "nombre": "CHIVOR",
+        "mesas": 7
+      },
+      {
+        "codigo": "1515238",
+        "nombre": "DUITAMA",
+        "mesas": 283
+      },
+      {
+        "codigo": "1515244",
+        "nombre": "EL COCUY",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515248",
+        "nombre": "EL ESPINO",
+        "mesas": 8
+      },
+      {
+        "codigo": "1515272",
+        "nombre": "FIRAVITOBA",
+        "mesas": 19
+      },
+      {
+        "codigo": "1515276",
+        "nombre": "FLORESTA",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515293",
+        "nombre": "GACHANTIVA",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515296",
+        "nombre": "GAMEZA",
+        "mesas": 13
+      },
+      {
+        "codigo": "1515299",
+        "nombre": "GARAGOA",
+        "mesas": 38
+      },
+      {
+        "codigo": "1515317",
+        "nombre": "GUACAMAYAS",
+        "mesas": 5
+      },
+      {
+        "codigo": "1515322",
+        "nombre": "GUATEQUE",
+        "mesas": 27
+      },
+      {
+        "codigo": "1515325",
+        "nombre": "GUAYATA",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515332",
+        "nombre": "GUICAN",
+        "mesas": 12
+      },
+      {
+        "codigo": "1515362",
+        "nombre": "IZA",
+        "mesas": 7
+      },
+      {
+        "codigo": "1515367",
+        "nombre": "JENESANO",
+        "mesas": 19
+      },
+      {
+        "codigo": "1515377",
+        "nombre": "LABRANZAGRANDE",
+        "mesas": 10
+      },
+      {
+        "codigo": "1515380",
+        "nombre": "LA CAPILLA",
+        "mesas": 7
+      },
+      {
+        "codigo": "1515401",
+        "nombre": "LA VICTORIA",
+        "mesas": 6
+      },
+      {
+        "codigo": "1515403",
+        "nombre": "LA UVITA",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515407",
+        "nombre": "VILLA DE LEIVA",
+        "mesas": 41
+      },
+      {
+        "codigo": "1515425",
+        "nombre": "MACANAL",
+        "mesas": 13
+      },
+      {
+        "codigo": "1515442",
+        "nombre": "MARIPI",
+        "mesas": 19
+      },
+      {
+        "codigo": "1515455",
+        "nombre": "MIRAFLORES",
+        "mesas": 23
+      },
+      {
+        "codigo": "1515464",
+        "nombre": "MONGUA",
+        "mesas": 13
+      },
+      {
+        "codigo": "1515466",
+        "nombre": "MONGUI",
+        "mesas": 12
+      },
+      {
+        "codigo": "1515469",
+        "nombre": "MONIQUIRA",
+        "mesas": 58
+      },
+      {
+        "codigo": "1515476",
+        "nombre": "MOTAVITA",
+        "mesas": 18
+      },
+      {
+        "codigo": "1515480",
+        "nombre": "MUZO",
+        "mesas": 24
+      },
+      {
+        "codigo": "1515491",
+        "nombre": "NOBSA",
+        "mesas": 40
+      },
+      {
+        "codigo": "1515494",
+        "nombre": "NUEVO COLON",
+        "mesas": 14
+      },
+      {
+        "codigo": "1515500",
+        "nombre": "OICATA",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515507",
+        "nombre": "OTANCHE",
+        "mesas": 27
+      },
+      {
+        "codigo": "1515511",
+        "nombre": "PACHAVITA",
+        "mesas": 6
+      },
+      {
+        "codigo": "1515514",
+        "nombre": "PAEZ",
+        "mesas": 8
+      },
+      {
+        "codigo": "1515516",
+        "nombre": "PAIPA",
+        "mesas": 90
+      },
+      {
+        "codigo": "1515518",
+        "nombre": "PAJARITO",
+        "mesas": 6
+      },
+      {
+        "codigo": "1515522",
+        "nombre": "PANQUEBA",
+        "mesas": 5
+      },
+      {
+        "codigo": "1515531",
+        "nombre": "PAUNA",
+        "mesas": 22
+      },
+      {
+        "codigo": "1515533",
+        "nombre": "PAYA",
+        "mesas": 6
+      },
+      {
+        "codigo": "1515537",
+        "nombre": "PAZ DE RIO",
+        "mesas": 13
+      },
+      {
+        "codigo": "1515542",
+        "nombre": "PESCA",
+        "mesas": 20
+      },
+      {
+        "codigo": "1515550",
+        "nombre": "PISBA",
+        "mesas": 4
+      },
+      {
+        "codigo": "1515572",
+        "nombre": "PUERTO BOYACA",
+        "mesas": 119
+      },
+      {
+        "codigo": "1515580",
+        "nombre": "QUIPAMA",
+        "mesas": 17
+      },
+      {
+        "codigo": "1515599",
+        "nombre": "RAMIRIQUI",
+        "mesas": 29
+      },
+      {
+        "codigo": "1515600",
+        "nombre": "RAQUIRA",
+        "mesas": 17
+      },
+      {
+        "codigo": "1515621",
+        "nombre": "RONDON",
+        "mesas": 7
+      },
+      {
+        "codigo": "1515632",
+        "nombre": "SABOYA",
+        "mesas": 35
+      },
+      {
+        "codigo": "1515638",
+        "nombre": "SACHICA",
+        "mesas": 13
+      },
+      {
+        "codigo": "1515646",
+        "nombre": "SAMACA",
+        "mesas": 47
+      },
+      {
+        "codigo": "1515660",
+        "nombre": "SAN EDUARDO",
+        "mesas": 5
+      },
+      {
+        "codigo": "1515664",
+        "nombre": "SAN JOSE DE PARE",
+        "mesas": 18
+      },
+      {
+        "codigo": "1515667",
+        "nombre": "SAN LUIS DE GACENO",
+        "mesas": 15
+      },
+      {
+        "codigo": "1515673",
+        "nombre": "SAN MATEO",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515676",
+        "nombre": "SAN MIGUEL DE SEMA",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515681",
+        "nombre": "SAN PABLO DE BORBUR",
+        "mesas": 20
+      },
+      {
+        "codigo": "1515686",
+        "nombre": "SANTANA",
+        "mesas": 21
+      },
+      {
+        "codigo": "1515690",
+        "nombre": "SANTA MARIA",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515693",
+        "nombre": "SANTA ROSA DE VITERBO",
+        "mesas": 27
+      },
+      {
+        "codigo": "1515696",
+        "nombre": "SANTA SOFIA",
+        "mesas": 10
+      },
+      {
+        "codigo": "1515720",
+        "nombre": "SATIVANORTE",
+        "mesas": 8
+      },
+      {
+        "codigo": "1515723",
+        "nombre": "SATIVASUR",
+        "mesas": 4
+      },
+      {
+        "codigo": "1515740",
+        "nombre": "SIACHOQUE",
+        "mesas": 18
+      },
+      {
+        "codigo": "1515753",
+        "nombre": "SOATA",
+        "mesas": 22
+      },
+      {
+        "codigo": "1515755",
+        "nombre": "SOCOTA",
+        "mesas": 20
+      },
+      {
+        "codigo": "1515757",
+        "nombre": "SOCHA",
+        "mesas": 22
+      },
+      {
+        "codigo": "1515759",
+        "nombre": "SOGAMOSO",
+        "mesas": 286
+      },
+      {
+        "codigo": "1515761",
+        "nombre": "SOMONDOCO",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515762",
+        "nombre": "SORA",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515763",
+        "nombre": "SOTAQUIRA",
+        "mesas": 19
+      },
+      {
+        "codigo": "1515764",
+        "nombre": "SORACA",
+        "mesas": 19
+      },
+      {
+        "codigo": "1515774",
+        "nombre": "SUSACON",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515776",
+        "nombre": "SUTAMARCHAN",
+        "mesas": 18
+      },
+      {
+        "codigo": "1515778",
+        "nombre": "SUTATENZA",
+        "mesas": 12
+      },
+      {
+        "codigo": "1515790",
+        "nombre": "TASCO",
+        "mesas": 14
+      },
+      {
+        "codigo": "1515798",
+        "nombre": "TENZA",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515804",
+        "nombre": "TIBANA",
+        "mesas": 23
+      },
+      {
+        "codigo": "1515806",
+        "nombre": "TIBASOSA",
+        "mesas": 30
+      },
+      {
+        "codigo": "1515808",
+        "nombre": "TINJACA",
+        "mesas": 9
+      },
+      {
+        "codigo": "1515810",
+        "nombre": "TIPACOQUE",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515814",
+        "nombre": "TOCA",
+        "mesas": 23
+      },
+      {
+        "codigo": "1515816",
+        "nombre": "TOGUI",
+        "mesas": 13
+      },
+      {
+        "codigo": "1515820",
+        "nombre": "TOPAGA",
+        "mesas": 11
+      },
+      {
+        "codigo": "1515822",
+        "nombre": "TOTA",
+        "mesas": 14
+      },
+      {
+        "codigo": "1515832",
+        "nombre": "TUNUNGUA",
+        "mesas": 5
+      },
+      {
+        "codigo": "1515835",
+        "nombre": "TURMEQUE",
+        "mesas": 17
+      },
+      {
+        "codigo": "1515837",
+        "nombre": "TUTA",
+        "mesas": 25
+      },
+      {
+        "codigo": "1515839",
+        "nombre": "TUTAZA",
+        "mesas": 7
+      },
+      {
+        "codigo": "1515842",
+        "nombre": "UMBITA",
+        "mesas": 17
+      },
+      {
+        "codigo": "1515861",
+        "nombre": "VENTAQUEMADA",
+        "mesas": 35
+      },
+      {
+        "codigo": "1515879",
+        "nombre": "VIRACACHA",
+        "mesas": 8
+      },
+      {
+        "codigo": "1515897",
+        "nombre": "ZETAQUIRA",
+        "mesas": 14
+      }
+    ]
+  },
+  {
+    "codigo": "17",
+    "nombre": "CALDAS",
+    "mesas": 2492,
+    "municipios": [
+      {
+        "codigo": "1717001",
+        "nombre": "MANIZALES",
+        "mesas": 1013
+      },
+      {
+        "codigo": "1717013",
+        "nombre": "AGUADAS",
+        "mesas": 59
+      },
+      {
+        "codigo": "1717042",
+        "nombre": "ANSERMA",
+        "mesas": 92
+      },
+      {
+        "codigo": "1717050",
+        "nombre": "ARANZAZU",
+        "mesas": 37
+      },
+      {
+        "codigo": "1717088",
+        "nombre": "BELALCAZAR",
+        "mesas": 31
+      },
+      {
+        "codigo": "1717174",
+        "nombre": "CHINCHINA",
+        "mesas": 140
+      },
+      {
+        "codigo": "1717272",
+        "nombre": "FILADELFIA",
+        "mesas": 30
+      },
+      {
+        "codigo": "1717380",
+        "nombre": "LA DORADA",
+        "mesas": 170
+      },
+      {
+        "codigo": "1717388",
+        "nombre": "LA MERCED",
+        "mesas": 19
+      },
+      {
+        "codigo": "1717433",
+        "nombre": "MANZANARES",
+        "mesas": 48
+      },
+      {
+        "codigo": "1717442",
+        "nombre": "MARMATO",
+        "mesas": 26
+      },
+      {
+        "codigo": "1717444",
+        "nombre": "MARQUETALIA",
+        "mesas": 37
+      },
+      {
+        "codigo": "1717446",
+        "nombre": "MARULANDA",
+        "mesas": 9
+      },
+      {
+        "codigo": "1717486",
+        "nombre": "NEIRA",
+        "mesas": 60
+      },
+      {
+        "codigo": "1717495",
+        "nombre": "NORCASIA",
+        "mesas": 21
+      },
+      {
+        "codigo": "1717513",
+        "nombre": "PACORA",
+        "mesas": 40
+      },
+      {
+        "codigo": "1717524",
+        "nombre": "PALESTINA",
+        "mesas": 44
+      },
+      {
+        "codigo": "1717541",
+        "nombre": "PENSILVANIA",
+        "mesas": 53
+      },
+      {
+        "codigo": "1717614",
+        "nombre": "RIOSUCIO",
+        "mesas": 125
+      },
+      {
+        "codigo": "1717616",
+        "nombre": "RISARALDA",
+        "mesas": 32
+      },
+      {
+        "codigo": "1717653",
+        "nombre": "SALAMINA",
+        "mesas": 45
+      },
+      {
+        "codigo": "1717662",
+        "nombre": "SAMANA",
+        "mesas": 54
+      },
+      {
+        "codigo": "1717665",
+        "nombre": "SAN JOSE",
+        "mesas": 16
+      },
+      {
+        "codigo": "1717777",
+        "nombre": "SUPIA",
+        "mesas": 74
+      },
+      {
+        "codigo": "1717867",
+        "nombre": "VICTORIA",
+        "mesas": 26
+      },
+      {
+        "codigo": "1717873",
+        "nombre": "VILLAMARIA",
+        "mesas": 147
+      },
+      {
+        "codigo": "1717877",
+        "nombre": "VITERBO",
+        "mesas": 44
+      }
+    ]
+  },
+  {
+    "codigo": "18",
+    "nombre": "CAQUETA",
+    "mesas": 983,
+    "municipios": [
+      {
+        "codigo": "1805856",
+        "nombre": "VALPARAISO",
+        "mesas": 18
+      },
+      {
+        "codigo": "1818001",
+        "nombre": "FLORENCIA",
+        "mesas": 400
+      },
+      {
+        "codigo": "1818029",
+        "nombre": "ALBANIA",
+        "mesas": 14
+      },
+      {
+        "codigo": "1818094",
+        "nombre": "BELEN DE LOS ANDAQUIES",
+        "mesas": 26
+      },
+      {
+        "codigo": "1818150",
+        "nombre": "CARTAGENA DEL CHAIRA",
+        "mesas": 73
+      },
+      {
+        "codigo": "1818205",
+        "nombre": "CURILLO",
+        "mesas": 23
+      },
+      {
+        "codigo": "1818247",
+        "nombre": "EL DONCELLO",
+        "mesas": 49
+      },
+      {
+        "codigo": "1818256",
+        "nombre": "EL PAUJIL",
+        "mesas": 34
+      },
+      {
+        "codigo": "1818410",
+        "nombre": "LA MONTAÑITA",
+        "mesas": 38
+      },
+      {
+        "codigo": "1818460",
+        "nombre": "MILAN",
+        "mesas": 22
+      },
+      {
+        "codigo": "1818479",
+        "nombre": "MORELIA",
+        "mesas": 14
+      },
+      {
+        "codigo": "1818592",
+        "nombre": "PUERTO RICO",
+        "mesas": 60
+      },
+      {
+        "codigo": "1818610",
+        "nombre": "SAN JOSE DEL FRAGUA",
+        "mesas": 34
+      },
+      {
+        "codigo": "1818753",
+        "nombre": "SAN VICENTE DEL CAGUAN",
+        "mesas": 129
+      },
+      {
+        "codigo": "1818756",
+        "nombre": "SOLANO",
+        "mesas": 31
+      },
+      {
+        "codigo": "1818785",
+        "nombre": "SOLITA",
+        "mesas": 18
+      }
+    ]
+  },
+  {
+    "codigo": "19",
+    "nombre": "CAUCA",
+    "mesas": 3427,
+    "municipios": [
+      {
+        "codigo": "1905055",
+        "nombre": "ARGELIA",
+        "mesas": 73
+      },
+      {
+        "codigo": "1913473",
+        "nombre": "MORALES",
+        "mesas": 75
+      },
+      {
+        "codigo": "1913683",
+        "nombre": "SANTA ROSA",
+        "mesas": 18
+      },
+      {
+        "codigo": "1918001",
+        "nombre": "FLORENCIA",
+        "mesas": 16
+      },
+      {
+        "codigo": "1919001",
+        "nombre": "POPAYAN",
+        "mesas": 785
+      },
+      {
+        "codigo": "1919022",
+        "nombre": "ALMAGUER",
+        "mesas": 43
+      },
+      {
+        "codigo": "1919075",
+        "nombre": "BALBOA",
+        "mesas": 55
+      },
+      {
+        "codigo": "1919100",
+        "nombre": "BOLIVAR",
+        "mesas": 122
+      },
+      {
+        "codigo": "1919110",
+        "nombre": "BUENOS AIRES",
+        "mesas": 61
+      },
+      {
+        "codigo": "1919130",
+        "nombre": "CAJIBIO",
+        "mesas": 83
+      },
+      {
+        "codigo": "1919137",
+        "nombre": "CALDONO",
+        "mesas": 81
+      },
+      {
+        "codigo": "1919142",
+        "nombre": "CALOTO",
+        "mesas": 68
+      },
+      {
+        "codigo": "1919212",
+        "nombre": "CORINTO",
+        "mesas": 59
+      },
+      {
+        "codigo": "1919256",
+        "nombre": "EL TAMBO",
+        "mesas": 145
+      },
+      {
+        "codigo": "1919300",
+        "nombre": "GUACHENE",
+        "mesas": 47
+      },
+      {
+        "codigo": "1919318",
+        "nombre": "GUAPI",
+        "mesas": 71
+      },
+      {
+        "codigo": "1919355",
+        "nombre": "INZA",
+        "mesas": 65
+      },
+      {
+        "codigo": "1919364",
+        "nombre": "JAMBALO",
+        "mesas": 33
+      },
+      {
+        "codigo": "1919392",
+        "nombre": "LA SIERRA",
+        "mesas": 29
+      },
+      {
+        "codigo": "1919397",
+        "nombre": "LA VEGA",
+        "mesas": 53
+      },
+      {
+        "codigo": "1919418",
+        "nombre": "LOPEZ (MICAY)",
+        "mesas": 61
+      },
+      {
+        "codigo": "1919450",
+        "nombre": "MERCADERES",
+        "mesas": 48
+      },
+      {
+        "codigo": "1919455",
+        "nombre": "MIRANDA",
+        "mesas": 70
+      },
+      {
+        "codigo": "1919513",
+        "nombre": "PADILLA",
+        "mesas": 24
+      },
+      {
+        "codigo": "1919517",
+        "nombre": "PAEZ (BELALCAZAR)",
+        "mesas": 82
+      },
+      {
+        "codigo": "1919532",
+        "nombre": "PATIA (EL BORDO)",
+        "mesas": 95
+      },
+      {
+        "codigo": "1919533",
+        "nombre": "PIAMONTE",
+        "mesas": 26
+      },
+      {
+        "codigo": "1919548",
+        "nombre": "PIENDAMO",
+        "mesas": 102
+      },
+      {
+        "codigo": "1919573",
+        "nombre": "PUERTO TEJADA",
+        "mesas": 104
+      },
+      {
+        "codigo": "1919585",
+        "nombre": "PURACE (COCONUCO)",
+        "mesas": 31
+      },
+      {
+        "codigo": "1919622",
+        "nombre": "ROSAS",
+        "mesas": 28
+      },
+      {
+        "codigo": "1919693",
+        "nombre": "SAN SEBASTIAN",
+        "mesas": 24
+      },
+      {
+        "codigo": "1919698",
+        "nombre": "SANTANDER DE QUILICHAO",
+        "mesas": 250
+      },
+      {
+        "codigo": "1919743",
+        "nombre": "SILVIA",
+        "mesas": 80
+      },
+      {
+        "codigo": "1919760",
+        "nombre": "SOTARA (PAISPAMBA)",
+        "mesas": 29
+      },
+      {
+        "codigo": "1919780",
+        "nombre": "SUAREZ",
+        "mesas": 62
+      },
+      {
+        "codigo": "1919785",
+        "nombre": "SUCRE",
+        "mesas": 22
+      },
+      {
+        "codigo": "1919807",
+        "nombre": "TIMBIO",
+        "mesas": 89
+      },
+      {
+        "codigo": "1919809",
+        "nombre": "TIMBIQUI",
+        "mesas": 60
+      },
+      {
+        "codigo": "1919821",
+        "nombre": "TORIBIO",
+        "mesas": 67
+      },
+      {
+        "codigo": "1919824",
+        "nombre": "TOTORO",
+        "mesas": 45
+      },
+      {
+        "codigo": "1919845",
+        "nombre": "VILLA RICA",
+        "mesas": 46
+      }
+    ]
+  },
+  {
+    "codigo": "20",
+    "nombre": "CESAR",
+    "mesas": 2754,
+    "municipios": [
+      {
+        "codigo": "2020001",
+        "nombre": "VALLEDUPAR",
+        "mesas": 996
+      },
+      {
+        "codigo": "2020011",
+        "nombre": "AGUACHICA",
+        "mesas": 237
+      },
+      {
+        "codigo": "2020013",
+        "nombre": "AGUSTIN CODAZZI",
+        "mesas": 155
+      },
+      {
+        "codigo": "2020032",
+        "nombre": "ASTREA",
+        "mesas": 51
+      },
+      {
+        "codigo": "2020045",
+        "nombre": "BECERRIL",
+        "mesas": 60
+      },
+      {
+        "codigo": "2020060",
+        "nombre": "BOSCONIA",
+        "mesas": 97
+      },
+      {
+        "codigo": "2020175",
+        "nombre": "CHIMICHAGUA",
+        "mesas": 84
+      },
+      {
+        "codigo": "2020178",
+        "nombre": "CHIRIGUANA",
+        "mesas": 73
+      },
+      {
+        "codigo": "2020228",
+        "nombre": "CURUMANI",
+        "mesas": 96
+      },
+      {
+        "codigo": "2020238",
+        "nombre": "EL COPEY",
+        "mesas": 78
+      },
+      {
+        "codigo": "2020250",
+        "nombre": "EL PASO",
+        "mesas": 87
+      },
+      {
+        "codigo": "2020295",
+        "nombre": "GAMARRA",
+        "mesas": 38
+      },
+      {
+        "codigo": "2020310",
+        "nombre": "GONZALEZ",
+        "mesas": 20
+      },
+      {
+        "codigo": "2020383",
+        "nombre": "LA GLORIA",
+        "mesas": 39
+      },
+      {
+        "codigo": "2020400",
+        "nombre": "LA JAGUA DE IBIRICO",
+        "mesas": 97
+      },
+      {
+        "codigo": "2020443",
+        "nombre": "MANAURE BALCON DEL CESAR (MANA",
+        "mesas": 30
+      },
+      {
+        "codigo": "2020517",
+        "nombre": "PAILITAS",
+        "mesas": 50
+      },
+      {
+        "codigo": "2020550",
+        "nombre": "PELAYA",
+        "mesas": 51
+      },
+      {
+        "codigo": "2020570",
+        "nombre": "PUEBLO BELLO",
+        "mesas": 72
+      },
+      {
+        "codigo": "2020614",
+        "nombre": "RIO DE ORO",
+        "mesas": 55
+      },
+      {
+        "codigo": "2020621",
+        "nombre": "LA PAZ",
+        "mesas": 71
+      },
+      {
+        "codigo": "2020710",
+        "nombre": "SAN ALBERTO",
+        "mesas": 63
+      },
+      {
+        "codigo": "2020750",
+        "nombre": "SAN DIEGO",
+        "mesas": 55
+      },
+      {
+        "codigo": "2020770",
+        "nombre": "SAN MARTIN",
+        "mesas": 62
+      },
+      {
+        "codigo": "2020787",
+        "nombre": "TAMALAMEQUE",
+        "mesas": 37
+      }
+    ]
+  },
+  {
+    "codigo": "23",
+    "nombre": "CORDOBA",
+    "mesas": 4180,
+    "municipios": [
+      {
+        "codigo": "2305649",
+        "nombre": "SAN CARLOS",
+        "mesas": 67
+      },
+      {
+        "codigo": "2315109",
+        "nombre": "BUENAVISTA",
+        "mesas": 63
+      },
+      {
+        "codigo": "2323001",
+        "nombre": "MONTERIA",
+        "mesas": 1090
+      },
+      {
+        "codigo": "2323068",
+        "nombre": "AYAPEL",
+        "mesas": 113
+      },
+      {
+        "codigo": "2323090",
+        "nombre": "CANALETE",
+        "mesas": 59
+      },
+      {
+        "codigo": "2323162",
+        "nombre": "CERETE",
+        "mesas": 230
+      },
+      {
+        "codigo": "2323168",
+        "nombre": "CHIMA",
+        "mesas": 43
+      },
+      {
+        "codigo": "2323182",
+        "nombre": "CHINU",
+        "mesas": 132
+      },
+      {
+        "codigo": "2323189",
+        "nombre": "CIENAGA DE ORO",
+        "mesas": 147
+      },
+      {
+        "codigo": "2323300",
+        "nombre": "COTORRA (BONGO)",
+        "mesas": 51
+      },
+      {
+        "codigo": "2323350",
+        "nombre": "LA APARTADA (FRONTERA)",
+        "mesas": 39
+      },
+      {
+        "codigo": "2323417",
+        "nombre": "LORICA",
+        "mesas": 279
+      },
+      {
+        "codigo": "2323419",
+        "nombre": "LOS CORDOBAS",
+        "mesas": 56
+      },
+      {
+        "codigo": "2323464",
+        "nombre": "MOMIL",
+        "mesas": 44
+      },
+      {
+        "codigo": "2323466",
+        "nombre": "MONTELIBANO",
+        "mesas": 178
+      },
+      {
+        "codigo": "2323500",
+        "nombre": "MOÑITOS",
+        "mesas": 68
+      },
+      {
+        "codigo": "2323555",
+        "nombre": "PLANETA RICA",
+        "mesas": 155
+      },
+      {
+        "codigo": "2323570",
+        "nombre": "PUEBLO NUEVO",
+        "mesas": 89
+      },
+      {
+        "codigo": "2323574",
+        "nombre": "PUERTO ESCONDIDO",
+        "mesas": 63
+      },
+      {
+        "codigo": "2323580",
+        "nombre": "PUERTO LIBERTADOR",
+        "mesas": 99
+      },
+      {
+        "codigo": "2323586",
+        "nombre": "PURISIMA",
+        "mesas": 45
+      },
+      {
+        "codigo": "2323660",
+        "nombre": "SAHAGUN",
+        "mesas": 261
+      },
+      {
+        "codigo": "2323670",
+        "nombre": "SAN ANDRES DE SOTAVENTO",
+        "mesas": 97
+      },
+      {
+        "codigo": "2323672",
+        "nombre": "SAN ANTERO",
+        "mesas": 75
+      },
+      {
+        "codigo": "2323675",
+        "nombre": "SAN BERNARDO DEL VIENTO",
+        "mesas": 92
+      },
+      {
+        "codigo": "2323682",
+        "nombre": "SAN JOSE DE URE",
+        "mesas": 30
+      },
+      {
+        "codigo": "2323686",
+        "nombre": "SAN PELAYO",
+        "mesas": 116
+      },
+      {
+        "codigo": "2323807",
+        "nombre": "TIERRALTA",
+        "mesas": 223
+      },
+      {
+        "codigo": "2323815",
+        "nombre": "TUCHIN",
+        "mesas": 86
+      },
+      {
+        "codigo": "2323855",
+        "nombre": "VALENCIA",
+        "mesas": 90
+      }
+    ]
+  },
+  {
+    "codigo": "25",
+    "nombre": "CUNDINAMARCA",
+    "mesas": 6916,
+    "municipios": [
+      {
+        "codigo": "2505313",
+        "nombre": "GRANADA",
+        "mesas": 20
+      },
+      {
+        "codigo": "2505483",
+        "nombre": "NARIÑO",
+        "mesas": 9
+      },
+      {
+        "codigo": "2505652",
+        "nombre": "SAN FRANCISCO",
+        "mesas": 31
+      },
+      {
+        "codigo": "2505861",
+        "nombre": "VENECIA",
+        "mesas": 13
+      },
+      {
+        "codigo": "2513268",
+        "nombre": "EL PEÑON",
+        "mesas": 15
+      },
+      {
+        "codigo": "2519397",
+        "nombre": "LA VEGA",
+        "mesas": 42
+      },
+      {
+        "codigo": "2525001",
+        "nombre": "AGUA DE DIOS",
+        "mesas": 28
+      },
+      {
+        "codigo": "2525019",
+        "nombre": "ALBAN",
+        "mesas": 17
+      },
+      {
+        "codigo": "2525035",
+        "nombre": "ANAPOIMA",
+        "mesas": 39
+      },
+      {
+        "codigo": "2525040",
+        "nombre": "ANOLAIMA",
+        "mesas": 36
+      },
+      {
+        "codigo": "2525053",
+        "nombre": "ARBELAEZ",
+        "mesas": 29
+      },
+      {
+        "codigo": "2525086",
+        "nombre": "BELTRAN",
+        "mesas": 7
+      },
+      {
+        "codigo": "2525095",
+        "nombre": "BITUIMA",
+        "mesas": 10
+      },
+      {
+        "codigo": "2525099",
+        "nombre": "BOJACA",
+        "mesas": 22
+      },
+      {
+        "codigo": "2525120",
+        "nombre": "CABRERA",
+        "mesas": 11
+      },
+      {
+        "codigo": "2525123",
+        "nombre": "CACHIPAY",
+        "mesas": 29
+      },
+      {
+        "codigo": "2525126",
+        "nombre": "CAJICA",
+        "mesas": 199
+      },
+      {
+        "codigo": "2525148",
+        "nombre": "CAPARRAPI",
+        "mesas": 35
+      },
+      {
+        "codigo": "2525151",
+        "nombre": "CAQUEZA",
+        "mesas": 44
+      },
+      {
+        "codigo": "2525154",
+        "nombre": "CARMEN DE CARUPA",
+        "mesas": 19
+      },
+      {
+        "codigo": "2525168",
+        "nombre": "CHAGUANI",
+        "mesas": 12
+      },
+      {
+        "codigo": "2525175",
+        "nombre": "CHIA",
+        "mesas": 355
+      },
+      {
+        "codigo": "2525178",
+        "nombre": "CHIPAQUE",
+        "mesas": 25
+      },
+      {
+        "codigo": "2525181",
+        "nombre": "CHOACHI",
+        "mesas": 36
+      },
+      {
+        "codigo": "2525183",
+        "nombre": "CHOCONTA",
+        "mesas": 50
+      },
+      {
+        "codigo": "2525200",
+        "nombre": "COGUA",
+        "mesas": 50
+      },
+      {
+        "codigo": "2525214",
+        "nombre": "COTA",
+        "mesas": 90
+      },
+      {
+        "codigo": "2525224",
+        "nombre": "CUCUNUBA",
+        "mesas": 16
+      },
+      {
+        "codigo": "2525245",
+        "nombre": "EL COLEGIO",
+        "mesas": 71
+      },
+      {
+        "codigo": "2525260",
+        "nombre": "EL ROSAL",
+        "mesas": 62
+      },
+      {
+        "codigo": "2525269",
+        "nombre": "FACATATIVA",
+        "mesas": 306
+      },
+      {
+        "codigo": "2525279",
+        "nombre": "FOMEQUE",
+        "mesas": 30
+      },
+      {
+        "codigo": "2525281",
+        "nombre": "FOSCA",
+        "mesas": 17
+      },
+      {
+        "codigo": "2525286",
+        "nombre": "FUNZA",
+        "mesas": 242
+      },
+      {
+        "codigo": "2525288",
+        "nombre": "FUQUENE",
+        "mesas": 13
+      },
+      {
+        "codigo": "2525290",
+        "nombre": "FUSAGASUGA",
+        "mesas": 367
+      },
+      {
+        "codigo": "2525293",
+        "nombre": "GACHALA",
+        "mesas": 18
+      },
+      {
+        "codigo": "2525295",
+        "nombre": "GACHANCIPA",
+        "mesas": 38
+      },
+      {
+        "codigo": "2525297",
+        "nombre": "GACHETA",
+        "mesas": 26
+      },
+      {
+        "codigo": "2525299",
+        "nombre": "GAMA",
+        "mesas": 9
+      },
+      {
+        "codigo": "2525307",
+        "nombre": "GIRARDOT",
+        "mesas": 256
+      },
+      {
+        "codigo": "2525317",
+        "nombre": "GUACHETA",
+        "mesas": 28
+      },
+      {
+        "codigo": "2525320",
+        "nombre": "GUADUAS",
+        "mesas": 73
+      },
+      {
+        "codigo": "2525322",
+        "nombre": "GUASCA",
+        "mesas": 37
+      },
+      {
+        "codigo": "2525324",
+        "nombre": "GUATAQUI",
+        "mesas": 8
+      },
+      {
+        "codigo": "2525326",
+        "nombre": "GUATAVITA",
+        "mesas": 16
+      },
+      {
+        "codigo": "2525328",
+        "nombre": "GUAYABAL DE SIQUIMA",
+        "mesas": 15
+      },
+      {
+        "codigo": "2525335",
+        "nombre": "GUAYABETAL",
+        "mesas": 14
+      },
+      {
+        "codigo": "2525339",
+        "nombre": "GUTIERREZ",
+        "mesas": 9
+      },
+      {
+        "codigo": "2525368",
+        "nombre": "JERUSALEN",
+        "mesas": 9
+      },
+      {
+        "codigo": "2525372",
+        "nombre": "JUNIN",
+        "mesas": 17
+      },
+      {
+        "codigo": "2525377",
+        "nombre": "LA CALERA",
+        "mesas": 77
+      },
+      {
+        "codigo": "2525386",
+        "nombre": "LA MESA",
+        "mesas": 86
+      },
+      {
+        "codigo": "2525394",
+        "nombre": "LA PALMA",
+        "mesas": 26
+      },
+      {
+        "codigo": "2525398",
+        "nombre": "LA PEÑA",
+        "mesas": 19
+      },
+      {
+        "codigo": "2525407",
+        "nombre": "LENGUAZAQUE",
+        "mesas": 23
+      },
+      {
+        "codigo": "2525426",
+        "nombre": "MACHETA",
+        "mesas": 19
+      },
+      {
+        "codigo": "2525430",
+        "nombre": "MADRID",
+        "mesas": 274
+      },
+      {
+        "codigo": "2525436",
+        "nombre": "MANTA",
+        "mesas": 12
+      },
+      {
+        "codigo": "2525438",
+        "nombre": "MEDINA",
+        "mesas": 25
+      },
+      {
+        "codigo": "2525473",
+        "nombre": "MOSQUERA",
+        "mesas": 289
+      },
+      {
+        "codigo": "2525486",
+        "nombre": "NEMOCON",
+        "mesas": 34
+      },
+      {
+        "codigo": "2525488",
+        "nombre": "NILO",
+        "mesas": 19
+      },
+      {
+        "codigo": "2525489",
+        "nombre": "NIMAIMA",
+        "mesas": 11
+      },
+      {
+        "codigo": "2525491",
+        "nombre": "NOCAIMA",
+        "mesas": 16
+      },
+      {
+        "codigo": "2525513",
+        "nombre": "PACHO",
+        "mesas": 71
+      },
+      {
+        "codigo": "2525518",
+        "nombre": "PAIME",
+        "mesas": 17
+      },
+      {
+        "codigo": "2525524",
+        "nombre": "PANDI",
+        "mesas": 13
+      },
+      {
+        "codigo": "2525530",
+        "nombre": "PARATEBUENO (LA NAGUAYA)",
+        "mesas": 26
+      },
+      {
+        "codigo": "2525535",
+        "nombre": "PASCA",
+        "mesas": 25
+      },
+      {
+        "codigo": "2525572",
+        "nombre": "PUERTO SALGAR",
+        "mesas": 40
+      },
+      {
+        "codigo": "2525580",
+        "nombre": "PULI",
+        "mesas": 11
+      },
+      {
+        "codigo": "2525592",
+        "nombre": "QUEBRADANEGRA",
+        "mesas": 14
+      },
+      {
+        "codigo": "2525594",
+        "nombre": "QUETAME",
+        "mesas": 18
+      },
+      {
+        "codigo": "2525596",
+        "nombre": "QUIPILE",
+        "mesas": 20
+      },
+      {
+        "codigo": "2525599",
+        "nombre": "APULO",
+        "mesas": 22
+      },
+      {
+        "codigo": "2525612",
+        "nombre": "RICAURTE",
+        "mesas": 40
+      },
+      {
+        "codigo": "2525645",
+        "nombre": "SAN ANTONIO DEL TEQUENDAMA",
+        "mesas": 28
+      },
+      {
+        "codigo": "2525649",
+        "nombre": "SAN BERNARDO",
+        "mesas": 24
+      },
+      {
+        "codigo": "2525653",
+        "nombre": "SAN CAYETANO",
+        "mesas": 16
+      },
+      {
+        "codigo": "2525662",
+        "nombre": "SAN JUAN DE RIOSECO",
+        "mesas": 29
+      },
+      {
+        "codigo": "2525718",
+        "nombre": "SASAIMA",
+        "mesas": 29
+      },
+      {
+        "codigo": "2525736",
+        "nombre": "SESQUILE",
+        "mesas": 29
+      },
+      {
+        "codigo": "2525740",
+        "nombre": "SIBATE",
+        "mesas": 83
+      },
+      {
+        "codigo": "2525743",
+        "nombre": "SILVANIA",
+        "mesas": 61
+      },
+      {
+        "codigo": "2525745",
+        "nombre": "SIMIJACA",
+        "mesas": 31
+      },
+      {
+        "codigo": "2525754",
+        "nombre": "SOACHA",
+        "mesas": 1046
+      },
+      {
+        "codigo": "2525758",
+        "nombre": "SOPO",
+        "mesas": 64
+      },
+      {
+        "codigo": "2525769",
+        "nombre": "SUBACHOQUE",
+        "mesas": 40
+      },
+      {
+        "codigo": "2525772",
+        "nombre": "SUESCA",
+        "mesas": 36
+      },
+      {
+        "codigo": "2525777",
+        "nombre": "SUPATA",
+        "mesas": 14
+      },
+      {
+        "codigo": "2525779",
+        "nombre": "SUSA",
+        "mesas": 16
+      },
+      {
+        "codigo": "2525781",
+        "nombre": "SUTATAUSA",
+        "mesas": 13
+      },
+      {
+        "codigo": "2525785",
+        "nombre": "TABIO",
+        "mesas": 57
+      },
+      {
+        "codigo": "2525793",
+        "nombre": "TAUSA",
+        "mesas": 20
+      },
+      {
+        "codigo": "2525797",
+        "nombre": "TENA",
+        "mesas": 24
+      },
+      {
+        "codigo": "2525799",
+        "nombre": "TENJO",
+        "mesas": 56
+      },
+      {
+        "codigo": "2525805",
+        "nombre": "TIBACUY",
+        "mesas": 14
+      },
+      {
+        "codigo": "2525807",
+        "nombre": "TIBIRITA",
+        "mesas": 9
+      },
+      {
+        "codigo": "2525815",
+        "nombre": "TOCAIMA",
+        "mesas": 38
+      },
+      {
+        "codigo": "2525817",
+        "nombre": "TOCANCIPA",
+        "mesas": 127
+      },
+      {
+        "codigo": "2525823",
+        "nombre": "TOPAIPI",
+        "mesas": 13
+      },
+      {
+        "codigo": "2525839",
+        "nombre": "UBALA",
+        "mesas": 33
+      },
+      {
+        "codigo": "2525841",
+        "nombre": "UBAQUE",
+        "mesas": 132
+      },
+      {
+        "codigo": "2525845",
+        "nombre": "UNE",
+        "mesas": 21
+      },
+      {
+        "codigo": "2525851",
+        "nombre": "UTICA",
+        "mesas": 15
+      },
+      {
+        "codigo": "2525862",
+        "nombre": "VERGARA",
+        "mesas": 23
+      },
+      {
+        "codigo": "2525867",
+        "nombre": "VIANI",
+        "mesas": 13
+      },
+      {
+        "codigo": "2525871",
+        "nombre": "VILLAGOMEZ",
+        "mesas": 7
+      },
+      {
+        "codigo": "2525873",
+        "nombre": "VILLAPINZON",
+        "mesas": 42
+      },
+      {
+        "codigo": "2525875",
+        "nombre": "VILLETA",
+        "mesas": 77
+      },
+      {
+        "codigo": "2525878",
+        "nombre": "VIOTA",
+        "mesas": 37
+      },
+      {
+        "codigo": "2525885",
+        "nombre": "YACOPI",
+        "mesas": 37
+      },
+      {
+        "codigo": "2525898",
+        "nombre": "ZIPACON",
+        "mesas": 13
+      },
+      {
+        "codigo": "2525899",
+        "nombre": "ZIPAQUIRA",
+        "mesas": 332
+      }
+    ]
+  },
+  {
+    "codigo": "27",
+    "nombre": "CHOCO",
+    "mesas": 1252,
+    "municipios": [
+      {
+        "codigo": "2717614",
+        "nombre": "RIOSUCIO",
+        "mesas": 52
+      },
+      {
+        "codigo": "2727001",
+        "nombre": "QUIBDO",
+        "mesas": 271
+      },
+      {
+        "codigo": "2727006",
+        "nombre": "ACANDI",
+        "mesas": 36
+      },
+      {
+        "codigo": "2727025",
+        "nombre": "ALTO BAUDO (PIE DE PATO)",
+        "mesas": 53
+      },
+      {
+        "codigo": "2727050",
+        "nombre": "ATRATO (YUTO)",
+        "mesas": 28
+      },
+      {
+        "codigo": "2727073",
+        "nombre": "BAGADO",
+        "mesas": 30
+      },
+      {
+        "codigo": "2727075",
+        "nombre": "BAHIA SOLANO (MUTIS)",
+        "mesas": 29
+      },
+      {
+        "codigo": "2727077",
+        "nombre": "BAJO BAUDO (PIZARRO)",
+        "mesas": 45
+      },
+      {
+        "codigo": "2727099",
+        "nombre": "BOJAYA (BELLAVISTA)",
+        "mesas": 36
+      },
+      {
+        "codigo": "2727135",
+        "nombre": "EL CANTON DEL SAN PABLO (MAN.",
+        "mesas": 19
+      },
+      {
+        "codigo": "2727150",
+        "nombre": "CARMEN DEL DARIEN",
+        "mesas": 39
+      },
+      {
+        "codigo": "2727160",
+        "nombre": "CERTEGUI",
+        "mesas": 18
+      },
+      {
+        "codigo": "2727205",
+        "nombre": "CONDOTO",
+        "mesas": 42
+      },
+      {
+        "codigo": "2727250",
+        "nombre": "EL LITORAL DEL SAN JUAN",
+        "mesas": 43
+      },
+      {
+        "codigo": "2727361",
+        "nombre": "ISTMINA",
+        "mesas": 80
+      },
+      {
+        "codigo": "2727372",
+        "nombre": "JURADO",
+        "mesas": 13
+      },
+      {
+        "codigo": "2727413",
+        "nombre": "LLORO",
+        "mesas": 31
+      },
+      {
+        "codigo": "2727425",
+        "nombre": "MEDIO ATRATO (BETE)",
+        "mesas": 26
+      },
+      {
+        "codigo": "2727430",
+        "nombre": "MEDIO BAUDO (PUERTO MELUK)",
+        "mesas": 37
+      },
+      {
+        "codigo": "2727450",
+        "nombre": "MEDIO SAN JUAN",
+        "mesas": 29
+      },
+      {
+        "codigo": "2727491",
+        "nombre": "NOVITA",
+        "mesas": 26
+      },
+      {
+        "codigo": "2727493",
+        "nombre": "NUEVO BELEN DE BAJIRA",
+        "mesas": 41
+      },
+      {
+        "codigo": "2727495",
+        "nombre": "NUQUI",
+        "mesas": 24
+      },
+      {
+        "codigo": "2727580",
+        "nombre": "RIO IRO",
+        "mesas": 19
+      },
+      {
+        "codigo": "2727600",
+        "nombre": "RIO QUITO (PAIMADO)",
+        "mesas": 25
+      },
+      {
+        "codigo": "2727660",
+        "nombre": "SAN JOSE DEL PALMAR",
+        "mesas": 21
+      },
+      {
+        "codigo": "2727745",
+        "nombre": "SIPI",
+        "mesas": 12
+      },
+      {
+        "codigo": "2727787",
+        "nombre": "TADO",
+        "mesas": 49
+      },
+      {
+        "codigo": "2727800",
+        "nombre": "UNGUIA",
+        "mesas": 33
+      },
+      {
+        "codigo": "2727810",
+        "nombre": "UNION PANAMERICANA (LAS ANIMAS",
+        "mesas": 22
+      },
+      {
+        "codigo": "2754245",
+        "nombre": "EL CARMEN",
+        "mesas": 23
+      }
+    ]
+  },
+  {
+    "codigo": "41",
+    "nombre": "HUILA",
+    "mesas": 2746,
+    "municipios": [
+      {
+        "codigo": "4105315",
+        "nombre": "GUADALUPE",
+        "mesas": 44
+      },
+      {
+        "codigo": "4115690",
+        "nombre": "SANTA MARIA",
+        "mesas": 27
+      },
+      {
+        "codigo": "4117524",
+        "nombre": "PALESTINA",
+        "mesas": 31
+      },
+      {
+        "codigo": "4141001",
+        "nombre": "NEIVA",
+        "mesas": 847
+      },
+      {
+        "codigo": "4141006",
+        "nombre": "ACEVEDO",
+        "mesas": 69
+      },
+      {
+        "codigo": "4141013",
+        "nombre": "AGRADO",
+        "mesas": 24
+      },
+      {
+        "codigo": "4141016",
+        "nombre": "AIPE",
+        "mesas": 50
+      },
+      {
+        "codigo": "4141020",
+        "nombre": "ALGECIRAS",
+        "mesas": 55
+      },
+      {
+        "codigo": "4141026",
+        "nombre": "ALTAMIRA",
+        "mesas": 11
+      },
+      {
+        "codigo": "4141078",
+        "nombre": "BARAYA",
+        "mesas": 20
+      },
+      {
+        "codigo": "4141132",
+        "nombre": "CAMPOALEGRE",
+        "mesas": 78
+      },
+      {
+        "codigo": "4141206",
+        "nombre": "COLOMBIA",
+        "mesas": 22
+      },
+      {
+        "codigo": "4141244",
+        "nombre": "ELIAS",
+        "mesas": 13
+      },
+      {
+        "codigo": "4141298",
+        "nombre": "GARZON",
+        "mesas": 179
+      },
+      {
+        "codigo": "4141306",
+        "nombre": "GIGANTE",
+        "mesas": 63
+      },
+      {
+        "codigo": "4141349",
+        "nombre": "HOBO",
+        "mesas": 20
+      },
+      {
+        "codigo": "4141357",
+        "nombre": "IQUIRA",
+        "mesas": 25
+      },
+      {
+        "codigo": "4141359",
+        "nombre": "ISNOS",
+        "mesas": 68
+      },
+      {
+        "codigo": "4141378",
+        "nombre": "LA ARGENTINA (PLATA VIEJA)",
+        "mesas": 38
+      },
+      {
+        "codigo": "4141396",
+        "nombre": "LA PLATA",
+        "mesas": 137
+      },
+      {
+        "codigo": "4141483",
+        "nombre": "NATAGA",
+        "mesas": 16
+      },
+      {
+        "codigo": "4141503",
+        "nombre": "OPORAPA",
+        "mesas": 28
+      },
+      {
+        "codigo": "4141518",
+        "nombre": "PAICOL",
+        "mesas": 17
+      },
+      {
+        "codigo": "4141524",
+        "nombre": "PALERMO",
+        "mesas": 67
+      },
+      {
+        "codigo": "4141548",
+        "nombre": "PITAL",
+        "mesas": 31
+      },
+      {
+        "codigo": "4141551",
+        "nombre": "PITALITO",
+        "mesas": 326
+      },
+      {
+        "codigo": "4141615",
+        "nombre": "RIVERA",
+        "mesas": 60
+      },
+      {
+        "codigo": "4141660",
+        "nombre": "SALADOBLANCO",
+        "mesas": 33
+      },
+      {
+        "codigo": "4141668",
+        "nombre": "SAN AGUSTIN",
+        "mesas": 84
+      },
+      {
+        "codigo": "4141770",
+        "nombre": "SUAZA",
+        "mesas": 48
+      },
+      {
+        "codigo": "4141791",
+        "nombre": "TARQUI",
+        "mesas": 41
+      },
+      {
+        "codigo": "4141797",
+        "nombre": "TESALIA (CARNICERIAS)",
+        "mesas": 26
+      },
+      {
+        "codigo": "4141799",
+        "nombre": "TELLO",
+        "mesas": 34
+      },
+      {
+        "codigo": "4141801",
+        "nombre": "TERUEL",
+        "mesas": 20
+      },
+      {
+        "codigo": "4141807",
+        "nombre": "TIMANA",
+        "mesas": 51
+      },
+      {
+        "codigo": "4141872",
+        "nombre": "VILLAVIEJA",
+        "mesas": 22
+      },
+      {
+        "codigo": "4141885",
+        "nombre": "YAGUARA",
+        "mesas": 21
+      }
+    ]
+  },
+  {
+    "codigo": "44",
+    "nombre": "LA GUAJIRA",
+    "mesas": 2095,
+    "municipios": [
+      {
+        "codigo": "4413873",
+        "nombre": "VILLANUEVA",
+        "mesas": 59
+      },
+      {
+        "codigo": "4418029",
+        "nombre": "ALBANIA",
+        "mesas": 65
+      },
+      {
+        "codigo": "4444001",
+        "nombre": "RIOHACHA",
+        "mesas": 471
+      },
+      {
+        "codigo": "4444078",
+        "nombre": "BARRANCAS",
+        "mesas": 82
+      },
+      {
+        "codigo": "4444090",
+        "nombre": "DIBULLA",
+        "mesas": 74
+      },
+      {
+        "codigo": "4444098",
+        "nombre": "DISTRACCION",
+        "mesas": 36
+      },
+      {
+        "codigo": "4444110",
+        "nombre": "EL MOLINO",
+        "mesas": 27
+      },
+      {
+        "codigo": "4444279",
+        "nombre": "FONSECA",
+        "mesas": 99
+      },
+      {
+        "codigo": "4444378",
+        "nombre": "HATONUEVO",
+        "mesas": 48
+      },
+      {
+        "codigo": "4444420",
+        "nombre": "LA JAGUA DEL PILAR",
+        "mesas": 16
+      },
+      {
+        "codigo": "4444430",
+        "nombre": "MAICAO",
+        "mesas": 401
+      },
+      {
+        "codigo": "4444560",
+        "nombre": "MANAURE",
+        "mesas": 190
+      },
+      {
+        "codigo": "4444650",
+        "nombre": "SAN JUAN DEL CESAR",
+        "mesas": 114
+      },
+      {
+        "codigo": "4444847",
+        "nombre": "URIBIA",
+        "mesas": 385
+      },
+      {
+        "codigo": "4444855",
+        "nombre": "URUMITA",
+        "mesas": 28
+      }
+    ]
+  },
+  {
+    "codigo": "47",
+    "nombre": "MAGDALENA",
+    "mesas": 3228,
+    "municipios": [
+      {
+        "codigo": "4705209",
+        "nombre": "CONCORDIA",
+        "mesas": 37
+      },
+      {
+        "codigo": "4717653",
+        "nombre": "SALAMINA",
+        "mesas": 25
+      },
+      {
+        "codigo": "4747001",
+        "nombre": "SANTA MARTA",
+        "mesas": 1176
+      },
+      {
+        "codigo": "4747030",
+        "nombre": "ALGARROBO",
+        "mesas": 35
+      },
+      {
+        "codigo": "4747053",
+        "nombre": "ARACATACA",
+        "mesas": 93
+      },
+      {
+        "codigo": "4747058",
+        "nombre": "ARIGUANI (EL DIFICIL)",
+        "mesas": 73
+      },
+      {
+        "codigo": "4747161",
+        "nombre": "CERRO DE SAN ANTONIO",
+        "mesas": 28
+      },
+      {
+        "codigo": "4747170",
+        "nombre": "CHIVOLO",
+        "mesas": 47
+      },
+      {
+        "codigo": "4747189",
+        "nombre": "CIENAGA",
+        "mesas": 271
+      },
+      {
+        "codigo": "4747245",
+        "nombre": "EL BANCO",
+        "mesas": 159
+      },
+      {
+        "codigo": "4747258",
+        "nombre": "EL PIÑON",
+        "mesas": 44
+      },
+      {
+        "codigo": "4747268",
+        "nombre": "EL RETEN",
+        "mesas": 49
+      },
+      {
+        "codigo": "4747288",
+        "nombre": "FUNDACION",
+        "mesas": 167
+      },
+      {
+        "codigo": "4747318",
+        "nombre": "GUAMAL",
+        "mesas": 79
+      },
+      {
+        "codigo": "4747460",
+        "nombre": "NUEVA GRANADA",
+        "mesas": 52
+      },
+      {
+        "codigo": "4747541",
+        "nombre": "PEDRAZA",
+        "mesas": 33
+      },
+      {
+        "codigo": "4747545",
+        "nombre": "PIJIÑO DEL CARMEN",
+        "mesas": 35
+      },
+      {
+        "codigo": "4747551",
+        "nombre": "PIVIJAY",
+        "mesas": 94
+      },
+      {
+        "codigo": "4747555",
+        "nombre": "PLATO",
+        "mesas": 131
+      },
+      {
+        "codigo": "4747570",
+        "nombre": "PUEBLOVIEJO",
+        "mesas": 69
+      },
+      {
+        "codigo": "4747605",
+        "nombre": "REMOLINO",
+        "mesas": 26
+      },
+      {
+        "codigo": "4747660",
+        "nombre": "SABANAS DE SAN ANGEL",
+        "mesas": 42
+      },
+      {
+        "codigo": "4747692",
+        "nombre": "SAN SEBASTIAN DE BUENAVISTA",
+        "mesas": 58
+      },
+      {
+        "codigo": "4747703",
+        "nombre": "SAN ZENON",
+        "mesas": 32
+      },
+      {
+        "codigo": "4747707",
+        "nombre": "SANTA ANA",
+        "mesas": 55
+      },
+      {
+        "codigo": "4747720",
+        "nombre": "SANTA BARBARA DE PINTO",
+        "mesas": 29
+      },
+      {
+        "codigo": "4747745",
+        "nombre": "SITIONUEVO",
+        "mesas": 65
+      },
+      {
+        "codigo": "4747798",
+        "nombre": "TENERIFE",
+        "mesas": 40
+      },
+      {
+        "codigo": "4747960",
+        "nombre": "ZAPAYAN",
+        "mesas": 31
+      },
+      {
+        "codigo": "4747980",
+        "nombre": "ZONA BANANERA (SEVILLA)",
+        "mesas": 153
+      }
+    ]
+  },
+  {
+    "codigo": "50",
+    "nombre": "META",
+    "mesas": 2543,
+    "municipios": [
+      {
+        "codigo": "5005313",
+        "nombre": "GRANADA",
+        "mesas": 175
+      },
+      {
+        "codigo": "5018592",
+        "nombre": "PUERTO RICO",
+        "mesas": 30
+      },
+      {
+        "codigo": "5047318",
+        "nombre": "GUAMAL",
+        "mesas": 40
+      },
+      {
+        "codigo": "5050001",
+        "nombre": "VILLAVICENCIO",
+        "mesas": 1182
+      },
+      {
+        "codigo": "5050006",
+        "nombre": "ACACIAS",
+        "mesas": 229
+      },
+      {
+        "codigo": "5050110",
+        "nombre": "BARRANCA DE UPIA",
+        "mesas": 19
+      },
+      {
+        "codigo": "5050124",
+        "nombre": "CABUYARO",
+        "mesas": 20
+      },
+      {
+        "codigo": "5050150",
+        "nombre": "CASTILLA LA NUEVA",
+        "mesas": 40
+      },
+      {
+        "codigo": "5050223",
+        "nombre": "CUBARRAL",
+        "mesas": 17
+      },
+      {
+        "codigo": "5050226",
+        "nombre": "CUMARAL",
+        "mesas": 63
+      },
+      {
+        "codigo": "5050245",
+        "nombre": "EL CALVARIO",
+        "mesas": 7
+      },
+      {
+        "codigo": "5050251",
+        "nombre": "EL CASTILLO",
+        "mesas": 20
+      },
+      {
+        "codigo": "5050270",
+        "nombre": "EL DORADO",
+        "mesas": 13
+      },
+      {
+        "codigo": "5050287",
+        "nombre": "FUENTE DE ORO",
+        "mesas": 31
+      },
+      {
+        "codigo": "5050325",
+        "nombre": "MAPIRIPAN",
+        "mesas": 22
+      },
+      {
+        "codigo": "5050330",
+        "nombre": "MESETAS",
+        "mesas": 28
+      },
+      {
+        "codigo": "5050350",
+        "nombre": "LA MACARENA",
+        "mesas": 37
+      },
+      {
+        "codigo": "5050370",
+        "nombre": "URIBE",
+        "mesas": 23
+      },
+      {
+        "codigo": "5050400",
+        "nombre": "LEJANIAS",
+        "mesas": 28
+      },
+      {
+        "codigo": "5050450",
+        "nombre": "PUERTO CONCORDIA",
+        "mesas": 22
+      },
+      {
+        "codigo": "5050568",
+        "nombre": "PUERTO GAITAN",
+        "mesas": 174
+      },
+      {
+        "codigo": "5050573",
+        "nombre": "PUERTO LOPEZ",
+        "mesas": 81
+      },
+      {
+        "codigo": "5050577",
+        "nombre": "PUERTO LLERAS",
+        "mesas": 24
+      },
+      {
+        "codigo": "5050606",
+        "nombre": "RESTREPO",
+        "mesas": 53
+      },
+      {
+        "codigo": "5050680",
+        "nombre": "SAN CARLOS DE GUAROA",
+        "mesas": 31
+      },
+      {
+        "codigo": "5050683",
+        "nombre": "SAN JUAN DE ARAMA",
+        "mesas": 21
+      },
+      {
+        "codigo": "5050686",
+        "nombre": "SAN JUANITO",
+        "mesas": 7
+      },
+      {
+        "codigo": "5050689",
+        "nombre": "SAN MARTIN DE LOS LLANOS",
+        "mesas": 59
+      },
+      {
+        "codigo": "5050711",
+        "nombre": "VISTA HERMOSA",
+        "mesas": 47
+      }
+    ]
+  },
+  {
+    "codigo": "52",
+    "nombre": "NARIÑO",
+    "mesas": 3900,
+    "municipios": [
+      {
+        "codigo": "5205400",
+        "nombre": "LA UNION",
+        "mesas": 81
+      },
+      {
+        "codigo": "5205483",
+        "nombre": "NARIÑO",
+        "mesas": 16
+      },
+      {
+        "codigo": "5213212",
+        "nombre": "CORDOBA",
+        "mesas": 35
+      },
+      {
+        "codigo": "5213670",
+        "nombre": "SAN PABLO",
+        "mesas": 40
+      },
+      {
+        "codigo": "5215087",
+        "nombre": "BELEN",
+        "mesas": 16
+      },
+      {
+        "codigo": "5219256",
+        "nombre": "EL TAMBO",
+        "mesas": 36
+      },
+      {
+        "codigo": "5225473",
+        "nombre": "MOSQUERA",
+        "mesas": 27
+      },
+      {
+        "codigo": "5225612",
+        "nombre": "RICAURTE",
+        "mesas": 62
+      },
+      {
+        "codigo": "5225649",
+        "nombre": "SAN BERNARDO",
+        "mesas": 20
+      },
+      {
+        "codigo": "5252001",
+        "nombre": "PASTO",
+        "mesas": 907
+      },
+      {
+        "codigo": "5252019",
+        "nombre": "ALBAN",
+        "mesas": 25
+      },
+      {
+        "codigo": "5252022",
+        "nombre": "ALDANA",
+        "mesas": 20
+      },
+      {
+        "codigo": "5252036",
+        "nombre": "ANCUYA",
+        "mesas": 25
+      },
+      {
+        "codigo": "5252051",
+        "nombre": "ARBOLEDA (BERRUECOS)",
+        "mesas": 19
+      },
+      {
+        "codigo": "5252079",
+        "nombre": "BARBACOAS",
+        "mesas": 92
+      },
+      {
+        "codigo": "5252110",
+        "nombre": "BUESACO",
+        "mesas": 60
+      },
+      {
+        "codigo": "5252203",
+        "nombre": "COLON (GENOVA)",
+        "mesas": 25
+      },
+      {
+        "codigo": "5252207",
+        "nombre": "CONSACA",
+        "mesas": 35
+      },
+      {
+        "codigo": "5252210",
+        "nombre": "CONTADERO",
+        "mesas": 21
+      },
+      {
+        "codigo": "5252224",
+        "nombre": "CUASPUD (CARLOSAMA)",
+        "mesas": 24
+      },
+      {
+        "codigo": "5252227",
+        "nombre": "CUMBAL",
+        "mesas": 80
+      },
+      {
+        "codigo": "5252233",
+        "nombre": "CUMBITARA",
+        "mesas": 27
+      },
+      {
+        "codigo": "5252240",
+        "nombre": "CHACHAGUI",
+        "mesas": 37
+      },
+      {
+        "codigo": "5252250",
+        "nombre": "EL CHARCO",
+        "mesas": 60
+      },
+      {
+        "codigo": "5252254",
+        "nombre": "EL PEÑOL",
+        "mesas": 20
+      },
+      {
+        "codigo": "5252256",
+        "nombre": "EL ROSARIO",
+        "mesas": 25
+      },
+      {
+        "codigo": "5252258",
+        "nombre": "EL TABLON",
+        "mesas": 37
+      },
+      {
+        "codigo": "5252287",
+        "nombre": "FUNES",
+        "mesas": 20
+      },
+      {
+        "codigo": "5252317",
+        "nombre": "GUACHUCAL",
+        "mesas": 45
+      },
+      {
+        "codigo": "5252320",
+        "nombre": "GUAITARILLA",
+        "mesas": 36
+      },
+      {
+        "codigo": "5252323",
+        "nombre": "GUALMATAN",
+        "mesas": 16
+      },
+      {
+        "codigo": "5252352",
+        "nombre": "ILES",
+        "mesas": 24
+      },
+      {
+        "codigo": "5252354",
+        "nombre": "IMUES",
+        "mesas": 25
+      },
+      {
+        "codigo": "5252356",
+        "nombre": "IPIALES",
+        "mesas": 300
+      },
+      {
+        "codigo": "5252378",
+        "nombre": "LA CRUZ",
+        "mesas": 46
+      },
+      {
+        "codigo": "5252381",
+        "nombre": "LA FLORIDA",
+        "mesas": 31
+      },
+      {
+        "codigo": "5252385",
+        "nombre": "LA LLANADA",
+        "mesas": 13
+      },
+      {
+        "codigo": "5252390",
+        "nombre": "LA TOLA",
+        "mesas": 19
+      },
+      {
+        "codigo": "5252405",
+        "nombre": "LEIVA",
+        "mesas": 30
+      },
+      {
+        "codigo": "5252411",
+        "nombre": "LINARES",
+        "mesas": 30
+      },
+      {
+        "codigo": "5252418",
+        "nombre": "LOS ANDES (SOTOMAYOR)",
+        "mesas": 26
+      },
+      {
+        "codigo": "5252427",
+        "nombre": "MAGUI (PAYAN)",
+        "mesas": 31
+      },
+      {
+        "codigo": "5252435",
+        "nombre": "MALLAMA (PIEDRANCHA)",
+        "mesas": 22
+      },
+      {
+        "codigo": "5252490",
+        "nombre": "OLAYA HERRERA",
+        "mesas": 53
+      },
+      {
+        "codigo": "5252506",
+        "nombre": "OSPINA",
+        "mesas": 19
+      },
+      {
+        "codigo": "5252520",
+        "nombre": "FRANCISCO PIZARRO (SALAHONDA)",
+        "mesas": 26
+      },
+      {
+        "codigo": "5252540",
+        "nombre": "POLICARPA",
+        "mesas": 42
+      },
+      {
+        "codigo": "5252560",
+        "nombre": "POTOSI",
+        "mesas": 36
+      },
+      {
+        "codigo": "5252565",
+        "nombre": "PROVIDENCIA",
+        "mesas": 15
+      },
+      {
+        "codigo": "5252573",
+        "nombre": "PUERRES",
+        "mesas": 24
+      },
+      {
+        "codigo": "5252585",
+        "nombre": "PUPIALES",
+        "mesas": 46
+      },
+      {
+        "codigo": "5252621",
+        "nombre": "ROBERTO PAYAN (SAN JOSE)",
+        "mesas": 38
+      },
+      {
+        "codigo": "5252678",
+        "nombre": "SAMANIEGO",
+        "mesas": 81
+      },
+      {
+        "codigo": "5252683",
+        "nombre": "SANDONA",
+        "mesas": 54
+      },
+      {
+        "codigo": "5252687",
+        "nombre": "SAN LORENZO",
+        "mesas": 41
+      },
+      {
+        "codigo": "5252694",
+        "nombre": "SAN PEDRO DE CARTAGO",
+        "mesas": 19
+      },
+      {
+        "codigo": "5252696",
+        "nombre": "SANTA BARBARA (ISCUANDE)",
+        "mesas": 29
+      },
+      {
+        "codigo": "5252699",
+        "nombre": "SANTACRUZ (GUACHAVES)",
+        "mesas": 29
+      },
+      {
+        "codigo": "5252720",
+        "nombre": "SAPUYES",
+        "mesas": 19
+      },
+      {
+        "codigo": "5252786",
+        "nombre": "TAMINANGO",
+        "mesas": 44
+      },
+      {
+        "codigo": "5252788",
+        "nombre": "TANGUA",
+        "mesas": 36
+      },
+      {
+        "codigo": "5252835",
+        "nombre": "TUMACO",
+        "mesas": 520
+      },
+      {
+        "codigo": "5252838",
+        "nombre": "TUQUERRES",
+        "mesas": 115
+      },
+      {
+        "codigo": "5252885",
+        "nombre": "YACUANQUER",
+        "mesas": 28
+      }
+    ]
+  },
+  {
+    "codigo": "54",
+    "nombre": "NORTE DE SANTANDER",
+    "mesas": 4079,
+    "municipios": [
+      {
+        "codigo": "5405819",
+        "nombre": "TOLEDO",
+        "mesas": 43
+      },
+      {
+        "codigo": "5425653",
+        "nombre": "SAN CAYETANO",
+        "mesas": 31
+      },
+      {
+        "codigo": "5454001",
+        "nombre": "CUCUTA",
+        "mesas": 1862
+      },
+      {
+        "codigo": "5454003",
+        "nombre": "ABREGO",
+        "mesas": 87
+      },
+      {
+        "codigo": "5454051",
+        "nombre": "ARBOLEDAS",
+        "mesas": 26
+      },
+      {
+        "codigo": "5454099",
+        "nombre": "BOCHALEMA",
+        "mesas": 28
+      },
+      {
+        "codigo": "5454109",
+        "nombre": "BUCARASICA",
+        "mesas": 15
+      },
+      {
+        "codigo": "5454125",
+        "nombre": "CACOTA",
+        "mesas": 9
+      },
+      {
+        "codigo": "5454128",
+        "nombre": "CACHIRA",
+        "mesas": 28
+      },
+      {
+        "codigo": "5454172",
+        "nombre": "CHINACOTA",
+        "mesas": 48
+      },
+      {
+        "codigo": "5454174",
+        "nombre": "CHITAGA",
+        "mesas": 30
+      },
+      {
+        "codigo": "5454206",
+        "nombre": "CONVENCION",
+        "mesas": 55
+      },
+      {
+        "codigo": "5454223",
+        "nombre": "CUCUTILLA",
+        "mesas": 22
+      },
+      {
+        "codigo": "5454239",
+        "nombre": "DURANIA",
+        "mesas": 22
+      },
+      {
+        "codigo": "5454245",
+        "nombre": "EL CARMEN",
+        "mesas": 45
+      },
+      {
+        "codigo": "5454250",
+        "nombre": "EL TARRA",
+        "mesas": 51
+      },
+      {
+        "codigo": "5454261",
+        "nombre": "EL ZULIA",
+        "mesas": 77
+      },
+      {
+        "codigo": "5454313",
+        "nombre": "GRAMALOTE",
+        "mesas": 18
+      },
+      {
+        "codigo": "5454344",
+        "nombre": "HACARI",
+        "mesas": 27
+      },
+      {
+        "codigo": "5454347",
+        "nombre": "HERRAN",
+        "mesas": 16
+      },
+      {
+        "codigo": "5454377",
+        "nombre": "LABATECA",
+        "mesas": 17
+      },
+      {
+        "codigo": "5454385",
+        "nombre": "LA ESPERANZA",
+        "mesas": 36
+      },
+      {
+        "codigo": "5454398",
+        "nombre": "LA PLAYA",
+        "mesas": 22
+      },
+      {
+        "codigo": "5454405",
+        "nombre": "LOS PATIOS",
+        "mesas": 246
+      },
+      {
+        "codigo": "5454418",
+        "nombre": "LOURDES",
+        "mesas": 11
+      },
+      {
+        "codigo": "5454480",
+        "nombre": "MUTISCUA",
+        "mesas": 10
+      },
+      {
+        "codigo": "5454498",
+        "nombre": "OCAÑA",
+        "mesas": 269
+      },
+      {
+        "codigo": "5454518",
+        "nombre": "PAMPLONA",
+        "mesas": 145
+      },
+      {
+        "codigo": "5454520",
+        "nombre": "PAMPLONITA",
+        "mesas": 13
+      },
+      {
+        "codigo": "5454553",
+        "nombre": "PUERTO SANTANDER",
+        "mesas": 62
+      },
+      {
+        "codigo": "5454599",
+        "nombre": "RAGONVALIA",
+        "mesas": 30
+      },
+      {
+        "codigo": "5454660",
+        "nombre": "SALAZAR",
+        "mesas": 34
+      },
+      {
+        "codigo": "5454670",
+        "nombre": "SAN CALIXTO",
+        "mesas": 33
+      },
+      {
+        "codigo": "5454680",
+        "nombre": "SANTIAGO",
+        "mesas": 16
+      },
+      {
+        "codigo": "5454720",
+        "nombre": "SARDINATA",
+        "mesas": 72
+      },
+      {
+        "codigo": "5454743",
+        "nombre": "SILOS",
+        "mesas": 16
+      },
+      {
+        "codigo": "5454800",
+        "nombre": "TEORAMA",
+        "mesas": 40
+      },
+      {
+        "codigo": "5454810",
+        "nombre": "TIBU",
+        "mesas": 138
+      },
+      {
+        "codigo": "5454871",
+        "nombre": "VILLA CARO",
+        "mesas": 13
+      },
+      {
+        "codigo": "5454874",
+        "nombre": "VILLA DEL ROSARIO",
+        "mesas": 316
+      }
+    ]
+  },
+  {
+    "codigo": "63",
+    "nombre": "QUINDIO",
+    "mesas": 1471,
+    "municipios": [
+      {
+        "codigo": "6305059",
+        "nombre": "ARMENIA",
+        "mesas": 806
+      },
+      {
+        "codigo": "6313212",
+        "nombre": "CORDOBA",
+        "mesas": 16
+      },
+      {
+        "codigo": "6315109",
+        "nombre": "BUENAVISTA",
+        "mesas": 8
+      },
+      {
+        "codigo": "6363130",
+        "nombre": "CALARCA",
+        "mesas": 183
+      },
+      {
+        "codigo": "6363190",
+        "nombre": "CIRCASIA",
+        "mesas": 75
+      },
+      {
+        "codigo": "6363272",
+        "nombre": "FILANDIA",
+        "mesas": 34
+      },
+      {
+        "codigo": "6363302",
+        "nombre": "GENOVA",
+        "mesas": 22
+      },
+      {
+        "codigo": "6363401",
+        "nombre": "LA TEBAIDA",
+        "mesas": 91
+      },
+      {
+        "codigo": "6363470",
+        "nombre": "MONTENEGRO",
+        "mesas": 105
+      },
+      {
+        "codigo": "6363548",
+        "nombre": "PIJAO",
+        "mesas": 18
+      },
+      {
+        "codigo": "6363594",
+        "nombre": "QUIMBAYA",
+        "mesas": 92
+      },
+      {
+        "codigo": "6363690",
+        "nombre": "SALENTO",
+        "mesas": 21
+      }
+    ]
+  },
+  {
+    "codigo": "66",
+    "nombre": "RISARALDA",
+    "mesas": 2551,
+    "municipios": [
+      {
+        "codigo": "6619075",
+        "nombre": "BALBOA",
+        "mesas": 19
+      },
+      {
+        "codigo": "6666001",
+        "nombre": "PEREIRA",
+        "mesas": 1324
+      },
+      {
+        "codigo": "6666045",
+        "nombre": "APIA",
+        "mesas": 35
+      },
+      {
+        "codigo": "6666088",
+        "nombre": "BELEN DE UMBRIA",
+        "mesas": 69
+      },
+      {
+        "codigo": "6666170",
+        "nombre": "DOSQUEBRADAS",
+        "mesas": 527
+      },
+      {
+        "codigo": "6666318",
+        "nombre": "GUATICA",
+        "mesas": 32
+      },
+      {
+        "codigo": "6666383",
+        "nombre": "LA CELIA",
+        "mesas": 20
+      },
+      {
+        "codigo": "6666400",
+        "nombre": "LA VIRGINIA",
+        "mesas": 97
+      },
+      {
+        "codigo": "6666440",
+        "nombre": "MARSELLA",
+        "mesas": 48
+      },
+      {
+        "codigo": "6666456",
+        "nombre": "MISTRATO",
+        "mesas": 40
+      },
+      {
+        "codigo": "6666572",
+        "nombre": "PUEBLO RICO",
+        "mesas": 37
+      },
+      {
+        "codigo": "6666594",
+        "nombre": "QUINCHIA",
+        "mesas": 65
+      },
+      {
+        "codigo": "6666682",
+        "nombre": "SANTA ROSA DE CABAL",
+        "mesas": 201
+      },
+      {
+        "codigo": "6666687",
+        "nombre": "SANTUARIO",
+        "mesas": 37
+      }
+    ]
+  },
+  {
+    "codigo": "68",
+    "nombre": "SANTANDER",
+    "mesas": 5690,
+    "municipios": [
+      {
+        "codigo": "6805079",
+        "nombre": "BARBOSA",
+        "mesas": 80
+      },
+      {
+        "codigo": "6805093",
+        "nombre": "BETULIA",
+        "mesas": 16
+      },
+      {
+        "codigo": "6805206",
+        "nombre": "CONCEPCION",
+        "mesas": 19
+      },
+      {
+        "codigo": "6805315",
+        "nombre": "GUADALUPE",
+        "mesas": 15
+      },
+      {
+        "codigo": "6805615",
+        "nombre": "RIONEGRO",
+        "mesas": 85
+      },
+      {
+        "codigo": "6805679",
+        "nombre": "SANTA BARBARA",
+        "mesas": 9
+      },
+      {
+        "codigo": "6813268",
+        "nombre": "EL PEÑON",
+        "mesas": 18
+      },
+      {
+        "codigo": "6813873",
+        "nombre": "VILLANUEVA",
+        "mesas": 21
+      },
+      {
+        "codigo": "6818029",
+        "nombre": "ALBANIA",
+        "mesas": 15
+      },
+      {
+        "codigo": "6819100",
+        "nombre": "BOLIVAR",
+        "mesas": 34
+      },
+      {
+        "codigo": "6819785",
+        "nombre": "SUCRE",
+        "mesas": 22
+      },
+      {
+        "codigo": "6820621",
+        "nombre": "LA PAZ",
+        "mesas": 14
+      },
+      {
+        "codigo": "6823168",
+        "nombre": "CHIMA",
+        "mesas": 8
+      },
+      {
+        "codigo": "6825120",
+        "nombre": "CABRERA",
+        "mesas": 6
+      },
+      {
+        "codigo": "6854245",
+        "nombre": "EL CARMEN",
+        "mesas": 43
+      },
+      {
+        "codigo": "6868001",
+        "nombre": "BUCARAMANGA",
+        "mesas": 1523
+      },
+      {
+        "codigo": "6868013",
+        "nombre": "AGUADA",
+        "mesas": 5
+      },
+      {
+        "codigo": "6868051",
+        "nombre": "ARATOCA",
+        "mesas": 21
+      },
+      {
+        "codigo": "6868079",
+        "nombre": "BARICHARA",
+        "mesas": 23
+      },
+      {
+        "codigo": "6868081",
+        "nombre": "BARRANCABERMEJA",
+        "mesas": 566
+      },
+      {
+        "codigo": "6868132",
+        "nombre": "CALIFORNIA",
+        "mesas": 6
+      },
+      {
+        "codigo": "6868147",
+        "nombre": "CAPITANEJO",
+        "mesas": 15
+      },
+      {
+        "codigo": "6868152",
+        "nombre": "CARCASI",
+        "mesas": 16
+      },
+      {
+        "codigo": "6868160",
+        "nombre": "CEPITA",
+        "mesas": 11
+      },
+      {
+        "codigo": "6868162",
+        "nombre": "CERRITO",
+        "mesas": 19
+      },
+      {
+        "codigo": "6868167",
+        "nombre": "CHARALA",
+        "mesas": 32
+      },
+      {
+        "codigo": "6868169",
+        "nombre": "CHARTA",
+        "mesas": 12
+      },
+      {
+        "codigo": "6868179",
+        "nombre": "CHIPATA",
+        "mesas": 13
+      },
+      {
+        "codigo": "6868190",
+        "nombre": "CIMITARRA",
+        "mesas": 94
+      },
+      {
+        "codigo": "6868209",
+        "nombre": "CONFINES",
+        "mesas": 10
+      },
+      {
+        "codigo": "6868211",
+        "nombre": "CONTRATACION",
+        "mesas": 10
+      },
+      {
+        "codigo": "6868217",
+        "nombre": "COROMORO",
+        "mesas": 14
+      },
+      {
+        "codigo": "6868229",
+        "nombre": "CURITI",
+        "mesas": 37
+      },
+      {
+        "codigo": "6868245",
+        "nombre": "EL GUACAMAYO",
+        "mesas": 6
+      },
+      {
+        "codigo": "6868255",
+        "nombre": "EL PLAYON",
+        "mesas": 44
+      },
+      {
+        "codigo": "6868264",
+        "nombre": "ENCINO",
+        "mesas": 7
+      },
+      {
+        "codigo": "6868266",
+        "nombre": "ENCISO",
+        "mesas": 15
+      },
+      {
+        "codigo": "6868271",
+        "nombre": "FLORIAN",
+        "mesas": 21
+      },
+      {
+        "codigo": "6868276",
+        "nombre": "FLORIDABLANCA",
+        "mesas": 655
+      },
+      {
+        "codigo": "6868296",
+        "nombre": "GALAN",
+        "mesas": 14
+      },
+      {
+        "codigo": "6868298",
+        "nombre": "GAMBITA",
+        "mesas": 13
+      },
+      {
+        "codigo": "6868307",
+        "nombre": "GIRON",
+        "mesas": 397
+      },
+      {
+        "codigo": "6868318",
+        "nombre": "GUACA",
+        "mesas": 22
+      },
+      {
+        "codigo": "6868322",
+        "nombre": "GUAPOTA",
+        "mesas": 7
+      },
+      {
+        "codigo": "6868324",
+        "nombre": "GUAVATA",
+        "mesas": 13
+      },
+      {
+        "codigo": "6868327",
+        "nombre": "GUEPSA",
+        "mesas": 13
+      },
+      {
+        "codigo": "6868344",
+        "nombre": "HATO",
+        "mesas": 8
+      },
+      {
+        "codigo": "6868368",
+        "nombre": "JESUS MARIA",
+        "mesas": 11
+      },
+      {
+        "codigo": "6868370",
+        "nombre": "JORDAN",
+        "mesas": 6
+      },
+      {
+        "codigo": "6868377",
+        "nombre": "LA BELLEZA",
+        "mesas": 18
+      },
+      {
+        "codigo": "6868385",
+        "nombre": "LANDAZURI",
+        "mesas": 35
+      },
+      {
+        "codigo": "6868406",
+        "nombre": "LEBRIJA",
+        "mesas": 114
+      },
+      {
+        "codigo": "6868418",
+        "nombre": "LOS SANTOS",
+        "mesas": 33
+      },
+      {
+        "codigo": "6868425",
+        "nombre": "MACARAVITA",
+        "mesas": 7
+      },
+      {
+        "codigo": "6868432",
+        "nombre": "MALAGA",
+        "mesas": 52
+      },
+      {
+        "codigo": "6868444",
+        "nombre": "MATANZA",
+        "mesas": 18
+      },
+      {
+        "codigo": "6868464",
+        "nombre": "MOGOTES",
+        "mesas": 28
+      },
+      {
+        "codigo": "6868468",
+        "nombre": "MOLAGAVITA",
+        "mesas": 17
+      },
+      {
+        "codigo": "6868498",
+        "nombre": "OCAMONTE",
+        "mesas": 12
+      },
+      {
+        "codigo": "6868500",
+        "nombre": "OIBA",
+        "mesas": 31
+      },
+      {
+        "codigo": "6868502",
+        "nombre": "ONZAGA",
+        "mesas": 14
+      },
+      {
+        "codigo": "6868522",
+        "nombre": "PALMAR",
+        "mesas": 6
+      },
+      {
+        "codigo": "6868524",
+        "nombre": "PALMAS DEL SOCORRO",
+        "mesas": 8
+      },
+      {
+        "codigo": "6868533",
+        "nombre": "PARAMO",
+        "mesas": 12
+      },
+      {
+        "codigo": "6868547",
+        "nombre": "PIEDECUESTA",
+        "mesas": 408
+      },
+      {
+        "codigo": "6868549",
+        "nombre": "PINCHOTE",
+        "mesas": 12
+      },
+      {
+        "codigo": "6868572",
+        "nombre": "PUENTE NACIONAL",
+        "mesas": 44
+      },
+      {
+        "codigo": "6868573",
+        "nombre": "PUERTO PARRA",
+        "mesas": 22
+      },
+      {
+        "codigo": "6868575",
+        "nombre": "PUERTO WILCHES",
+        "mesas": 84
+      },
+      {
+        "codigo": "6868655",
+        "nombre": "SABANA DE TORRES",
+        "mesas": 74
+      },
+      {
+        "codigo": "6868669",
+        "nombre": "SAN ANDRES",
+        "mesas": 26
+      },
+      {
+        "codigo": "6868673",
+        "nombre": "SAN BENITO",
+        "mesas": 9
+      },
+      {
+        "codigo": "6868679",
+        "nombre": "SAN GIL",
+        "mesas": 144
+      },
+      {
+        "codigo": "6868682",
+        "nombre": "SAN JOAQUIN",
+        "mesas": 7
+      },
+      {
+        "codigo": "6868684",
+        "nombre": "SAN JOSE DE MIRANDA",
+        "mesas": 16
+      },
+      {
+        "codigo": "6868686",
+        "nombre": "SAN MIGUEL",
+        "mesas": 10
+      },
+      {
+        "codigo": "6868689",
+        "nombre": "SAN VICENTE DE CHUCURI",
+        "mesas": 80
+      },
+      {
+        "codigo": "6868720",
+        "nombre": "SANTA HELENA DEL OPON",
+        "mesas": 12
+      },
+      {
+        "codigo": "6868745",
+        "nombre": "SIMACOTA",
+        "mesas": 22
+      },
+      {
+        "codigo": "6868755",
+        "nombre": "SOCORRO",
+        "mesas": 74
+      },
+      {
+        "codigo": "6868770",
+        "nombre": "SUAITA",
+        "mesas": 27
+      },
+      {
+        "codigo": "6868780",
+        "nombre": "SURATA",
+        "mesas": 13
+      },
+      {
+        "codigo": "6868820",
+        "nombre": "TONA",
+        "mesas": 18
+      },
+      {
+        "codigo": "6868855",
+        "nombre": "VALLE DE SAN JOSE",
+        "mesas": 17
+      },
+      {
+        "codigo": "6868861",
+        "nombre": "VELEZ",
+        "mesas": 52
+      },
+      {
+        "codigo": "6868867",
+        "nombre": "VETAS",
+        "mesas": 5
+      },
+      {
+        "codigo": "6868895",
+        "nombre": "ZAPATOCA",
+        "mesas": 25
+      }
+    ]
+  },
+  {
+    "codigo": "70",
+    "nombre": "SUCRE",
+    "mesas": 2347,
+    "municipios": [
+      {
+        "codigo": "7005400",
+        "nombre": "LA UNION",
+        "mesas": 34
+      },
+      {
+        "codigo": "7015109",
+        "nombre": "BUENAVISTA",
+        "mesas": 31
+      },
+      {
+        "codigo": "7019785",
+        "nombre": "SUCRE",
+        "mesas": 78
+      },
+      {
+        "codigo": "7070001",
+        "nombre": "SINCELEJO",
+        "mesas": 631
+      },
+      {
+        "codigo": "7070124",
+        "nombre": "CAIMITO",
+        "mesas": 37
+      },
+      {
+        "codigo": "7070204",
+        "nombre": "COLOSO (RICAURTE)",
+        "mesas": 27
+      },
+      {
+        "codigo": "7070215",
+        "nombre": "COROZAL",
+        "mesas": 154
+      },
+      {
+        "codigo": "7070221",
+        "nombre": "COVEÑAS",
+        "mesas": 47
+      },
+      {
+        "codigo": "7070230",
+        "nombre": "CHALAN",
+        "mesas": 17
+      },
+      {
+        "codigo": "7070233",
+        "nombre": "EL ROBLE",
+        "mesas": 36
+      },
+      {
+        "codigo": "7070235",
+        "nombre": "GALERAS (NUEVA GRANADA)",
+        "mesas": 57
+      },
+      {
+        "codigo": "7070265",
+        "nombre": "GUARANDA",
+        "mesas": 51
+      },
+      {
+        "codigo": "7070418",
+        "nombre": "LOS PALMITOS",
+        "mesas": 62
+      },
+      {
+        "codigo": "7070429",
+        "nombre": "MAJAGUAL",
+        "mesas": 101
+      },
+      {
+        "codigo": "7070473",
+        "nombre": "MORROA",
+        "mesas": 50
+      },
+      {
+        "codigo": "7070508",
+        "nombre": "OVEJAS",
+        "mesas": 74
+      },
+      {
+        "codigo": "7070523",
+        "nombre": "PALMITO",
+        "mesas": 43
+      },
+      {
+        "codigo": "7070670",
+        "nombre": "SAMPUES",
+        "mesas": 117
+      },
+      {
+        "codigo": "7070678",
+        "nombre": "SAN BENITO ABAD",
+        "mesas": 73
+      },
+      {
+        "codigo": "7070702",
+        "nombre": "SAN JUAN DE BETULIA (BETULIA)",
+        "mesas": 39
+      },
+      {
+        "codigo": "7070708",
+        "nombre": "SAN MARCOS",
+        "mesas": 146
+      },
+      {
+        "codigo": "7070713",
+        "nombre": "SAN ONOFRE",
+        "mesas": 154
+      },
+      {
+        "codigo": "7070717",
+        "nombre": "SAN PEDRO",
+        "mesas": 52
+      },
+      {
+        "codigo": "7070742",
+        "nombre": "SINCE",
+        "mesas": 88
+      },
+      {
+        "codigo": "7070820",
+        "nombre": "TOLU",
+        "mesas": 80
+      },
+      {
+        "codigo": "7070823",
+        "nombre": "TOLUVIEJO",
+        "mesas": 68
+      }
+    ]
+  },
+  {
+    "codigo": "73",
+    "nombre": "TOLIMA",
+    "mesas": 3526,
+    "municipios": [
+      {
+        "codigo": "7305660",
+        "nombre": "SAN LUIS",
+        "mesas": 42
+      },
+      {
+        "codigo": "7319780",
+        "nombre": "SUAREZ",
+        "mesas": 17
+      },
+      {
+        "codigo": "7373001",
+        "nombre": "IBAGUE",
+        "mesas": 1366
+      },
+      {
+        "codigo": "7373024",
+        "nombre": "ALPUJARRA",
+        "mesas": 15
+      },
+      {
+        "codigo": "7373026",
+        "nombre": "ALVARADO",
+        "mesas": 30
+      },
+      {
+        "codigo": "7373030",
+        "nombre": "AMBALEMA",
+        "mesas": 22
+      },
+      {
+        "codigo": "7373043",
+        "nombre": "ANZOATEGUI",
+        "mesas": 27
+      },
+      {
+        "codigo": "7373055",
+        "nombre": "ARMERO (GUAYABAL)",
+        "mesas": 33
+      },
+      {
+        "codigo": "7373067",
+        "nombre": "ATACO",
+        "mesas": 54
+      },
+      {
+        "codigo": "7373124",
+        "nombre": "CAJAMARCA",
+        "mesas": 51
+      },
+      {
+        "codigo": "7373148",
+        "nombre": "CARMEN DE APICALA",
+        "mesas": 33
+      },
+      {
+        "codigo": "7373152",
+        "nombre": "CASABIANCA",
+        "mesas": 18
+      },
+      {
+        "codigo": "7373168",
+        "nombre": "CHAPARRAL",
+        "mesas": 122
+      },
+      {
+        "codigo": "7373200",
+        "nombre": "COELLO",
+        "mesas": 29
+      },
+      {
+        "codigo": "7373217",
+        "nombre": "COYAIMA",
+        "mesas": 59
+      },
+      {
+        "codigo": "7373226",
+        "nombre": "CUNDAY",
+        "mesas": 24
+      },
+      {
+        "codigo": "7373236",
+        "nombre": "DOLORES",
+        "mesas": 24
+      },
+      {
+        "codigo": "7373268",
+        "nombre": "ESPINAL",
+        "mesas": 181
+      },
+      {
+        "codigo": "7373270",
+        "nombre": "FALAN",
+        "mesas": 20
+      },
+      {
+        "codigo": "7373275",
+        "nombre": "FLANDES",
+        "mesas": 59
+      },
+      {
+        "codigo": "7373283",
+        "nombre": "FRESNO",
+        "mesas": 90
+      },
+      {
+        "codigo": "7373319",
+        "nombre": "GUAMO",
+        "mesas": 83
+      },
+      {
+        "codigo": "7373347",
+        "nombre": "HERVEO",
+        "mesas": 20
+      },
+      {
+        "codigo": "7373349",
+        "nombre": "HONDA",
+        "mesas": 64
+      },
+      {
+        "codigo": "7373352",
+        "nombre": "ICONONZO",
+        "mesas": 29
+      },
+      {
+        "codigo": "7373408",
+        "nombre": "LERIDA",
+        "mesas": 47
+      },
+      {
+        "codigo": "7373411",
+        "nombre": "LIBANO",
+        "mesas": 102
+      },
+      {
+        "codigo": "7373443",
+        "nombre": "MARIQUITA",
+        "mesas": 91
+      },
+      {
+        "codigo": "7373449",
+        "nombre": "MELGAR",
+        "mesas": 99
+      },
+      {
+        "codigo": "7373461",
+        "nombre": "MURILLO",
+        "mesas": 12
+      },
+      {
+        "codigo": "7373483",
+        "nombre": "NATAGAIMA",
+        "mesas": 45
+      },
+      {
+        "codigo": "7373504",
+        "nombre": "ORTEGA",
+        "mesas": 80
+      },
+      {
+        "codigo": "7373520",
+        "nombre": "PALOCABILDO",
+        "mesas": 25
+      },
+      {
+        "codigo": "7373547",
+        "nombre": "PIEDRAS",
+        "mesas": 18
+      },
+      {
+        "codigo": "7373555",
+        "nombre": "PLANADAS",
+        "mesas": 75
+      },
+      {
+        "codigo": "7373563",
+        "nombre": "PRADO",
+        "mesas": 26
+      },
+      {
+        "codigo": "7373585",
+        "nombre": "PURIFICACION",
+        "mesas": 61
+      },
+      {
+        "codigo": "7373616",
+        "nombre": "RIOBLANCO",
+        "mesas": 58
+      },
+      {
+        "codigo": "7373622",
+        "nombre": "RONCESVALLES",
+        "mesas": 14
+      },
+      {
+        "codigo": "7373624",
+        "nombre": "ROVIRA",
+        "mesas": 70
+      },
+      {
+        "codigo": "7373671",
+        "nombre": "SALDAÑA",
+        "mesas": 38
+      },
+      {
+        "codigo": "7373675",
+        "nombre": "SAN ANTONIO",
+        "mesas": 32
+      },
+      {
+        "codigo": "7373686",
+        "nombre": "SANTA ISABEL",
+        "mesas": 24
+      },
+      {
+        "codigo": "7373854",
+        "nombre": "VALLE DE SAN JUAN",
+        "mesas": 17
+      },
+      {
+        "codigo": "7373861",
+        "nombre": "VENADILLO",
+        "mesas": 38
+      },
+      {
+        "codigo": "7373870",
+        "nombre": "VILLAHERMOSA",
+        "mesas": 25
+      },
+      {
+        "codigo": "7373873",
+        "nombre": "VILLARRICA",
+        "mesas": 17
+      }
+    ]
+  },
+  {
+    "codigo": "76",
+    "nombre": "VALLE DEL CAUCA",
+    "mesas": 11087,
+    "municipios": [
+      {
+        "codigo": "7605055",
+        "nombre": "ARGELIA",
+        "mesas": 20
+      },
+      {
+        "codigo": "7605400",
+        "nombre": "LA UNION",
+        "mesas": 86
+      },
+      {
+        "codigo": "7608141",
+        "nombre": "CANDELARIA",
+        "mesas": 262
+      },
+      {
+        "codigo": "7615401",
+        "nombre": "LA VICTORIA",
+        "mesas": 37
+      },
+      {
+        "codigo": "7619100",
+        "nombre": "BOLIVAR",
+        "mesas": 47
+      },
+      {
+        "codigo": "7650606",
+        "nombre": "RESTREPO",
+        "mesas": 53
+      },
+      {
+        "codigo": "7670717",
+        "nombre": "SAN PEDRO",
+        "mesas": 53
+      },
+      {
+        "codigo": "7676001",
+        "nombre": "CALI",
+        "mesas": 5158
+      },
+      {
+        "codigo": "7676020",
+        "nombre": "ALCALA",
+        "mesas": 38
+      },
+      {
+        "codigo": "7676036",
+        "nombre": "ANDALUCIA",
+        "mesas": 59
+      },
+      {
+        "codigo": "7676041",
+        "nombre": "ANSERMANUEVO",
+        "mesas": 64
+      },
+      {
+        "codigo": "7676109",
+        "nombre": "BUENAVENTURA",
+        "mesas": 690
+      },
+      {
+        "codigo": "7676111",
+        "nombre": "BUGA",
+        "mesas": 339
+      },
+      {
+        "codigo": "7676113",
+        "nombre": "BUGALAGRANDE",
+        "mesas": 67
+      },
+      {
+        "codigo": "7676122",
+        "nombre": "CAICEDONIA",
+        "mesas": 88
+      },
+      {
+        "codigo": "7676126",
+        "nombre": "CALIMA (DARIEN)",
+        "mesas": 54
+      },
+      {
+        "codigo": "7676147",
+        "nombre": "CARTAGO",
+        "mesas": 353
+      },
+      {
+        "codigo": "7676233",
+        "nombre": "DAGUA",
+        "mesas": 122
+      },
+      {
+        "codigo": "7676243",
+        "nombre": "EL AGUILA",
+        "mesas": 31
+      },
+      {
+        "codigo": "7676246",
+        "nombre": "EL CAIRO",
+        "mesas": 24
+      },
+      {
+        "codigo": "7676248",
+        "nombre": "EL CERRITO",
+        "mesas": 167
+      },
+      {
+        "codigo": "7676250",
+        "nombre": "EL DOVIO",
+        "mesas": 38
+      },
+      {
+        "codigo": "7676275",
+        "nombre": "FLORIDA",
+        "mesas": 164
+      },
+      {
+        "codigo": "7676306",
+        "nombre": "GINEBRA",
+        "mesas": 59
+      },
+      {
+        "codigo": "7676318",
+        "nombre": "GUACARI",
+        "mesas": 92
+      },
+      {
+        "codigo": "7676364",
+        "nombre": "JAMUNDI",
+        "mesas": 382
+      },
+      {
+        "codigo": "7676377",
+        "nombre": "LA CUMBRE",
+        "mesas": 45
+      },
+      {
+        "codigo": "7676497",
+        "nombre": "OBANDO",
+        "mesas": 35
+      },
+      {
+        "codigo": "7676520",
+        "nombre": "PALMIRA",
+        "mesas": 850
+      },
+      {
+        "codigo": "7676563",
+        "nombre": "PRADERA",
+        "mesas": 132
+      },
+      {
+        "codigo": "7676616",
+        "nombre": "RIOFRIO",
+        "mesas": 49
+      },
+      {
+        "codigo": "7676622",
+        "nombre": "ROLDANILLO",
+        "mesas": 106
+      },
+      {
+        "codigo": "7676736",
+        "nombre": "SEVILLA",
+        "mesas": 119
+      },
+      {
+        "codigo": "7676823",
+        "nombre": "TORO",
+        "mesas": 43
+      },
+      {
+        "codigo": "7676828",
+        "nombre": "TRUJILLO",
+        "mesas": 56
+      },
+      {
+        "codigo": "7676834",
+        "nombre": "TULUA",
+        "mesas": 513
+      },
+      {
+        "codigo": "7676845",
+        "nombre": "ULLOA",
+        "mesas": 18
+      },
+      {
+        "codigo": "7676863",
+        "nombre": "VERSALLES",
+        "mesas": 32
+      },
+      {
+        "codigo": "7676869",
+        "nombre": "VIJES",
+        "mesas": 37
+      },
+      {
+        "codigo": "7676890",
+        "nombre": "YOTOCO",
+        "mesas": 51
+      },
+      {
+        "codigo": "7676892",
+        "nombre": "YUMBO",
+        "mesas": 334
+      },
+      {
+        "codigo": "7676895",
+        "nombre": "ZARZAL",
+        "mesas": 120
+      }
+    ]
+  },
+  {
+    "codigo": "81",
+    "nombre": "ARAUCA",
+    "mesas": 662,
+    "municipios": [
+      {
+        "codigo": "8181001",
+        "nombre": "ARAUCA",
+        "mesas": 242
+      },
+      {
+        "codigo": "8181065",
+        "nombre": "ARAUQUITA",
+        "mesas": 112
+      },
+      {
+        "codigo": "8181220",
+        "nombre": "CRAVO NORTE",
+        "mesas": 11
+      },
+      {
+        "codigo": "8181300",
+        "nombre": "FORTUL",
+        "mesas": 42
+      },
+      {
+        "codigo": "8181591",
+        "nombre": "PUERTO RONDON",
+        "mesas": 12
+      },
+      {
+        "codigo": "8181736",
+        "nombre": "SARAVENA",
+        "mesas": 123
+      },
+      {
+        "codigo": "8181794",
+        "nombre": "TAME",
+        "mesas": 120
+      }
+    ]
+  },
+  {
+    "codigo": "85",
+    "nombre": "CASANARE",
+    "mesas": 1020,
+    "municipios": [
+      {
+        "codigo": "8505628",
+        "nombre": "SABANALARGA",
+        "mesas": 10
+      },
+      {
+        "codigo": "8513873",
+        "nombre": "VILLANUEVA",
+        "mesas": 85
+      },
+      {
+        "codigo": "8585001",
+        "nombre": "YOPAL",
+        "mesas": 401
+      },
+      {
+        "codigo": "8585010",
+        "nombre": "AGUAZUL",
+        "mesas": 88
+      },
+      {
+        "codigo": "8585015",
+        "nombre": "CHAMEZA",
+        "mesas": 6
+      },
+      {
+        "codigo": "8585125",
+        "nombre": "HATO COROZAL",
+        "mesas": 33
+      },
+      {
+        "codigo": "8585136",
+        "nombre": "LA SALINA",
+        "mesas": 3
+      },
+      {
+        "codigo": "8585139",
+        "nombre": "MANI",
+        "mesas": 40
+      },
+      {
+        "codigo": "8585162",
+        "nombre": "MONTERREY",
+        "mesas": 39
+      },
+      {
+        "codigo": "8585225",
+        "nombre": "NUNCHIA",
+        "mesas": 27
+      },
+      {
+        "codigo": "8585230",
+        "nombre": "OROCUE",
+        "mesas": 29
+      },
+      {
+        "codigo": "8585250",
+        "nombre": "PAZ DE ARIPORO (MORENO)",
+        "mesas": 86
+      },
+      {
+        "codigo": "8585263",
+        "nombre": "PORE",
+        "mesas": 26
+      },
+      {
+        "codigo": "8585279",
+        "nombre": "RECETOR",
+        "mesas": 5
+      },
+      {
+        "codigo": "8585315",
+        "nombre": "SACAMA",
+        "mesas": 6
+      },
+      {
+        "codigo": "8585325",
+        "nombre": "SAN LUIS DE PALENQUE",
+        "mesas": 24
+      },
+      {
+        "codigo": "8585400",
+        "nombre": "TAMARA",
+        "mesas": 18
+      },
+      {
+        "codigo": "8585410",
+        "nombre": "TAURAMENA",
+        "mesas": 60
+      },
+      {
+        "codigo": "8585430",
+        "nombre": "TRINIDAD",
+        "mesas": 34
+      }
+    ]
+  },
+  {
+    "codigo": "86",
+    "nombre": "PUTUMAYO",
+    "mesas": 809,
+    "municipios": [
+      {
+        "codigo": "8605652",
+        "nombre": "SAN FRANCISCO",
+        "mesas": 15
+      },
+      {
+        "codigo": "8652203",
+        "nombre": "COLON",
+        "mesas": 14
+      },
+      {
+        "codigo": "8654680",
+        "nombre": "SANTIAGO",
+        "mesas": 19
+      },
+      {
+        "codigo": "8686001",
+        "nombre": "MOCOA",
+        "mesas": 134
+      },
+      {
+        "codigo": "8686320",
+        "nombre": "ORITO",
+        "mesas": 98
+      },
+      {
+        "codigo": "8686568",
+        "nombre": "PUERTO ASIS",
+        "mesas": 160
+      },
+      {
+        "codigo": "8686569",
+        "nombre": "PUERTO CAICEDO",
+        "mesas": 34
+      },
+      {
+        "codigo": "8686571",
+        "nombre": "PUERTO GUZMAN",
+        "mesas": 44
+      },
+      {
+        "codigo": "8686573",
+        "nombre": "PUERTO LEGUIZAMO",
+        "mesas": 50
+      },
+      {
+        "codigo": "8686749",
+        "nombre": "SIBUNDOY",
+        "mesas": 33
+      },
+      {
+        "codigo": "8686757",
+        "nombre": "SAN MIGUEL (LA DORADA)",
+        "mesas": 51
+      },
+      {
+        "codigo": "8686865",
+        "nombre": "VALLE DEL GUAMUEZ (LA HORMIGA)",
+        "mesas": 93
+      },
+      {
+        "codigo": "8686885",
+        "nombre": "VILLAGARZON",
+        "mesas": 64
+      }
+    ]
+  },
+  {
+    "codigo": "88",
+    "nombre": "ARCHIPIELAGO DE SAN ANDRES, PROVIDENCIA Y SANTA CATALINA",
+    "mesas": 156,
+    "municipios": [
+      {
+        "codigo": "8852565",
+        "nombre": "PROVIDENCIA",
+        "mesas": 14
+      },
+      {
+        "codigo": "8868669",
+        "nombre": "SAN ANDRES",
+        "mesas": 142
+      }
+    ]
+  },
+  {
+    "codigo": "91",
+    "nombre": "AMAZONAS",
+    "mesas": 176,
+    "municipios": [
+      {
+        "codigo": "9115401",
+        "nombre": "LA VICTORIA",
+        "mesas": 1
+      },
+      {
+        "codigo": "9154553",
+        "nombre": "PUERTO SANTANDER",
+        "mesas": 2
+      },
+      {
+        "codigo": "9191001",
+        "nombre": "LETICIA",
+        "mesas": 134
+      },
+      {
+        "codigo": "9191263",
+        "nombre": "EL ENCANTO",
+        "mesas": 3
+      },
+      {
+        "codigo": "9191405",
+        "nombre": "LA CHORRERA",
+        "mesas": 4
+      },
+      {
+        "codigo": "9191407",
+        "nombre": "LA PEDRERA",
+        "mesas": 4
+      },
+      {
+        "codigo": "9191460",
+        "nombre": "MIRITI - PARANA",
+        "mesas": 3
+      },
+      {
+        "codigo": "9191530",
+        "nombre": "PUERTO ALEGRIA",
+        "mesas": 1
+      },
+      {
+        "codigo": "9191536",
+        "nombre": "PUERTO ARICA",
+        "mesas": 2
+      },
+      {
+        "codigo": "9191540",
+        "nombre": "PUERTO NARIÑO",
+        "mesas": 17
+      },
+      {
+        "codigo": "9191798",
+        "nombre": "TARAPACA",
+        "mesas": 5
+      }
+    ]
+  },
+  {
+    "codigo": "94",
+    "nombre": "GUAINIA",
+    "mesas": 117,
+    "municipios": [
+      {
+        "codigo": "9408573",
+        "nombre": "PUERTO COLOMBIA",
+        "mesas": 5
+      },
+      {
+        "codigo": "9494001",
+        "nombre": "INIRIDA",
+        "mesas": 84
+      },
+      {
+        "codigo": "9494343",
+        "nombre": "BARRANCOMINAS",
+        "mesas": 18
+      },
+      {
+        "codigo": "9494883",
+        "nombre": "SAN FELIPE",
+        "mesas": 3
+      },
+      {
+        "codigo": "9494885",
+        "nombre": "LA GUADALUPE",
+        "mesas": 1
+      },
+      {
+        "codigo": "9494886",
+        "nombre": "CACAHUAL",
+        "mesas": 1
+      },
+      {
+        "codigo": "9494887",
+        "nombre": "PANA PANA (CAMPO ALEGRE)",
+        "mesas": 4
+      },
+      {
+        "codigo": "9494888",
+        "nombre": "MORICHAL (MORICHAL NUEVO)",
+        "mesas": 1
+      }
+    ]
+  },
+  {
+    "codigo": "95",
+    "nombre": "GUAVIARE",
+    "mesas": 221,
+    "municipios": [
+      {
+        "codigo": "9513140",
+        "nombre": "CALAMAR",
+        "mesas": 23
+      },
+      {
+        "codigo": "9515455",
+        "nombre": "MIRAFLORES",
+        "mesas": 15
+      },
+      {
+        "codigo": "9595001",
+        "nombre": "SAN JOSE DEL GUAVIARE",
+        "mesas": 150
+      },
+      {
+        "codigo": "9595025",
+        "nombre": "EL RETORNO",
+        "mesas": 33
+      }
+    ]
+  },
+  {
+    "codigo": "97",
+    "nombre": "VAUPES",
+    "mesas": 80,
+    "municipios": [
+      {
+        "codigo": "9797001",
+        "nombre": "MITU",
+        "mesas": 64
+      },
+      {
+        "codigo": "9797161",
+        "nombre": "CARURU",
+        "mesas": 6
+      },
+      {
+        "codigo": "9797666",
+        "nombre": "TARAIRA",
+        "mesas": 6
+      },
+      {
+        "codigo": "9797889",
+        "nombre": "YAVARATE",
+        "mesas": 4
+      }
+    ]
+  },
+  {
+    "codigo": "99",
+    "nombre": "VICHADA",
+    "mesas": 197,
+    "municipios": [
+      {
+        "codigo": "9999001",
+        "nombre": "PUERTO CARREÑO",
+        "mesas": 66
+      },
+      {
+        "codigo": "9999524",
+        "nombre": "LA PRIMAVERA",
+        "mesas": 26
+      },
+      {
+        "codigo": "9999624",
+        "nombre": "SANTA ROSALIA",
+        "mesas": 12
+      },
+      {
+        "codigo": "9999773",
+        "nombre": "CUMARIBO",
+        "mesas": 93
+      }
+    ]
+  }
+]

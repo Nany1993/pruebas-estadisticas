@@ -1,0 +1,195 @@
+- generic [ref=f16e2]:
+  - complementary [ref=f16e3]:
+    - generic [ref=f16e4]:
+      - button "🇨🇴 Mapa Nacional" [ref=f16e5] [cursor=pointer]:
+        - generic [ref=f16e6]: 🇨🇴
+        - generic [ref=f16e7]: Mapa Nacional
+      - button "🗺️ Mapa Departamental" [ref=f16e8] [cursor=pointer]:
+        - generic [ref=f16e9]: 🗺️
+        - generic [ref=f16e10]: Mapa Departamental
+      - button "📍 Mapa Municipal" [active] [ref=f16e11] [cursor=pointer]:
+        - generic [ref=f16e12]: 📍
+        - generic [ref=f16e13]: Mapa Municipal
+    - generic [ref=f16e14]:
+      - generic [ref=f16e15]:
+        - generic [ref=f16e16]: "118.368"
+        - text: Mesas totales
+      - generic [ref=f16e17]:
+        - generic [ref=f16e18]: "1122"
+        - text: Municipios
+    - generic [ref=f16e39]:
+      - generic [ref=f16e40]:
+        - generic [ref=f16e41]: "1862"
+        - text: Mesas totales
+      - generic [ref=f16e42]:
+        - generic [ref=f16e43]: "13"
+        - text: Zonas
+    - generic [ref=f16e44]:
+      - generic [ref=f16e45]:
+        - generic [ref=f16e46]: Departamento
+        - combobox "Departamento" [ref=f16e47]:
+          - option "AMAZONAS"
+          - option "ANTIOQUIA"
+          - option "ARAUCA"
+          - option "Archipielago de San Andres, Providencia y Santa Catalina"
+          - option "ATLANTICO"
+          - option "Bogota, D.C."
+          - option "BOLIVAR"
+          - option "BOYACA"
+          - option "CALDAS"
+          - option "CAQUETA"
+          - option "CASANARE"
+          - option "CAUCA"
+          - option "CESAR"
+          - option "CHOCO"
+          - option "CORDOBA"
+          - option "CUNDINAMARCA"
+          - option "GUAINIA"
+          - option "GUAVIARE"
+          - option "HUILA"
+          - option "LA GUAJIRA"
+          - option "MAGDALENA"
+          - option "META"
+          - option "NARIÑO"
+          - option "Norte de Santander" [selected]
+          - option "PUTUMAYO"
+          - option "QUINDIO"
+          - option "RISARALDA"
+          - option "SANTANDER"
+          - option "SUCRE"
+          - option "TOLIMA"
+          - option "Valle del Cauca"
+          - option "VAUPES"
+          - option "VICHADA"
+      - generic [ref=f16e48]:
+        - generic [ref=f16e49]: Municipio
+        - combobox "Municipio" [ref=f16e50]:
+          - option "CUCUTA (1862 mesas)" [selected]
+          - option "VILLA DEL ROSARIO (316 mesas)"
+          - option "OCAÑA (269 mesas)"
+          - option "LOS PATIOS (246 mesas)"
+          - option "PAMPLONA (145 mesas)"
+          - option "TIBU (138 mesas)"
+          - option "ABREGO (87 mesas)"
+          - option "EL ZULIA (77 mesas)"
+          - option "SARDINATA (72 mesas)"
+          - option "PUERTO SANTANDER (62 mesas)"
+          - option "CONVENCION (55 mesas)"
+          - option "EL TARRA (51 mesas)"
+          - option "CHINACOTA (48 mesas)"
+          - option "EL CARMEN (45 mesas)"
+          - option "TOLEDO (43 mesas)"
+          - option "TEORAMA (40 mesas)"
+          - option "LA ESPERANZA (36 mesas)"
+          - option "SALAZAR (34 mesas)"
+          - option "SAN CALIXTO (33 mesas)"
+          - option "SAN CAYETANO (31 mesas)"
+          - option "CHITAGA (30 mesas)"
+          - option "RAGONVALIA (30 mesas)"
+          - option "BOCHALEMA (28 mesas)"
+          - option "CACHIRA (28 mesas)"
+          - option "HACARI (27 mesas)"
+          - option "ARBOLEDAS (26 mesas)"
+          - option "CUCUTILLA (22 mesas)"
+          - option "DURANIA (22 mesas)"
+          - option "LA PLAYA (22 mesas)"
+          - option "GRAMALOTE (18 mesas)"
+          - option "LABATECA (17 mesas)"
+          - option "HERRAN (16 mesas)"
+          - option "SANTIAGO (16 mesas)"
+          - option "SILOS (16 mesas)"
+          - option "BUCARASICA (15 mesas)"
+          - option "PAMPLONITA (13 mesas)"
+          - option "VILLA CARO (13 mesas)"
+          - option "LOURDES (11 mesas)"
+          - option "MUTISCUA (10 mesas)"
+          - option "CACOTA (9 mesas)"
+    - generic [ref=f16e51]:
+      - heading "CUCUTA" [level=3] [ref=f16e53]
+      - generic [ref=f16e54]:
+        - generic [ref=f16e56] [cursor=pointer]:
+          - generic [ref=f16e57]: ▶
+          - generic [ref=f16e58]: Zona 01
+          - generic [ref=f16e59]: 5 puestos
+          - generic [ref=f16e60]: "143"
+        - generic [ref=f16e62] [cursor=pointer]:
+          - generic [ref=f16e63]: ▶
+          - generic [ref=f16e64]: Zona 02
+          - generic [ref=f16e65]: 5 puestos
+          - generic [ref=f16e66]: "188"
+        - generic [ref=f16e68] [cursor=pointer]:
+          - generic [ref=f16e69]: ▶
+          - generic [ref=f16e70]: Zona 03
+          - generic [ref=f16e71]: 6 puestos
+          - generic [ref=f16e72]: "156"
+        - generic [ref=f16e74] [cursor=pointer]:
+          - generic [ref=f16e75]: ▶
+          - generic [ref=f16e76]: Zona 04
+          - generic [ref=f16e77]: 9 puestos
+          - generic [ref=f16e78]: "184"
+        - generic [ref=f16e80] [cursor=pointer]:
+          - generic [ref=f16e81]: ▶
+          - generic [ref=f16e82]: Zona 05
+          - generic [ref=f16e83]: 10 puestos
+          - generic [ref=f16e84]: "231"
+        - generic [ref=f16e86] [cursor=pointer]:
+          - generic [ref=f16e87]: ▶
+          - generic [ref=f16e88]: Zona 06
+          - generic [ref=f16e89]: 10 puestos
+          - generic [ref=f16e90]: "171"
+        - generic [ref=f16e92] [cursor=pointer]:
+          - generic [ref=f16e93]: ▶
+          - generic [ref=f16e94]: Zona 07
+          - generic [ref=f16e95]: 10 puestos
+          - generic [ref=f16e96]: "219"
+        - generic [ref=f16e98] [cursor=pointer]:
+          - generic [ref=f16e99]: ▶
+          - generic [ref=f16e100]: Zona 08
+          - generic [ref=f16e101]: 9 puestos
+          - generic [ref=f16e102]: "236"
+        - generic [ref=f16e104] [cursor=pointer]:
+          - generic [ref=f16e105]: ▶
+          - generic [ref=f16e106]: Zona 09
+          - generic [ref=f16e107]: 7 puestos
+          - generic [ref=f16e108]: "157"
+        - generic [ref=f16e110] [cursor=pointer]:
+          - generic [ref=f16e111]: ▶
+          - generic [ref=f16e112]: Zona 10
+          - generic [ref=f16e113]: 5 puestos
+          - generic [ref=f16e114]: "113"
+        - generic [ref=f16e116] [cursor=pointer]:
+          - generic [ref=f16e117]: ▶
+          - generic [ref=f16e118]: Zona 90
+          - generic [ref=f16e119]: 1 puestos
+          - generic [ref=f16e120]: "18"
+        - generic [ref=f16e122] [cursor=pointer]:
+          - generic [ref=f16e123]: ▶
+          - generic [ref=f16e124]: Zona 98
+          - generic [ref=f16e125]: 2 puestos
+          - generic [ref=f16e126]: "2"
+        - generic [ref=f16e128] [cursor=pointer]:
+          - generic [ref=f16e129]: ▶
+          - generic [ref=f16e130]: Zona 99
+          - generic [ref=f16e131]: 11 puestos
+          - generic [ref=f16e132]: "44"
+    - generic [ref=f16e19]: "Fuente: DANE / Registraduría Nacional"
+  - main [ref=f16e20]:
+    - generic [ref=f16e21]:
+      - generic:
+        - generic [ref=f16e22]:
+          - button "Zoom in" [ref=f16e23] [cursor=pointer]: +
+          - button "Zoom out" [ref=f16e24] [cursor=pointer]: −
+        - generic [ref=f16e25]:
+          - link "Leaflet" [ref=f16e26] [cursor=pointer]:
+            - /url: https://leafletjs.com
+          - text: "| ©"
+          - link "OSM" [ref=f16e31] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+          - text: ©
+          - link "CARTO" [ref=f16e32] [cursor=pointer]:
+            - /url: https://carto.com/
+    - generic [ref=f16e33]:
+      - generic [ref=f16e34]: Mesas
+      - generic [ref=f16e36]:
+        - generic [ref=f16e37]: "0"
+        - generic [ref=f16e38]: "1862"

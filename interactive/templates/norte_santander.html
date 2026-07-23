@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Norte de Santander — Mesas de Votación</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<style>
+  #ns-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 24px 4px;
+  }
+  #ns-header h1 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: -0.02em;
+  }
+  .ns-back {
+    font-size: 13px;
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    transition: background 0.2s;
+  }
+  .ns-back:hover {
+    background: var(--surface-hover);
+  }
+  .ns-subtitle {
+    padding: 0 24px 16px;
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  .detail-list-item .dl-zona-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+  }
+</style>
+</head>
+<body>
+
+<div id="app">
+  <aside id="panel">
+    <div>
+      <div id="ns-header">
+        <a href="/" class="ns-back">&larr; Colombia</a>
+        <h1>Norte de Santander</h1>
+      </div>
+      <p class="ns-subtitle">40 municipios &middot; <span id="ns-total-mesas">—</span> mesas</p>
+
+      <div class="panel-stats" id="stats-bar">
+        <div class="stat">
+          <span class="stat-value" id="ns-mun-count">—</span>
+          <span class="stat-label">Municipios</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="ns-mesas-count">—</span>
+          <span class="stat-label">Mesas</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="ns-zonas-count">—</span>
+          <span class="stat-label">Zonas</span>
+        </div>
+      </div>
+
+      <div class="panel-controls">
+        <div class="control-group">
+          <label for="ns-mun-select">Ir a municipio</label>
+          <select id="ns-mun-select">
+            <option value="">Seleccionar municipio...</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="ns-search">Buscar municipio</label>
+          <div class="search-wrap">
+            <input type="text" id="ns-search" placeholder="Ej: Cúcuta, Ocaña, Pamplona..." autocomplete="off">
+            <div id="ns-search-results" class="search-results"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ns-detail" class="detail-card hidden">
+        <button class="detail-close" id="ns-detail-close">&times;</button>
+        <h3 id="ns-detail-name"></h3>
+        <div class="detail-stats">
+          <div class="detail-stat">
+            <span class="detail-stat-value" id="ns-detail-mesas">0</span>
+            <span class="detail-stat-label">mesas totales</span>
+          </div>
+          <div class="detail-stat">
+            <span class="detail-stat-value" id="ns-detail-zonas">0</span>
+            <span class="detail-stat-label">zonas</span>
+          </div>
+        </div>
+        <div id="ns-detail-zonas-list" class="detail-list"></div>
+      </div>
+    </div>
+
+    <div class="panel-footer">
+      <span>Norte de Santander &middot; Fuente: DANE / Registraduría</span>
+    </div>
+  </aside>
+
+  <main id="map-container">
+    <div id="map"></div>
+    <div id="legend" class="legend">
+      <div class="legend-title">Mesas por municipio</div>
+      <div class="legend-scale" id="legend-scale"></div>
+      <div class="legend-labels">
+        <span id="legend-min">0</span>
+        <span id="legend-max">—</span>
+      </div>
+    </div>
+  </main>
+
+  <button id="panel-toggle" class="panel-toggle" aria-label="Toggle panel">
+    <span></span><span></span><span></span>
+  </button>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ url_for('static', filename='js/norte_santander.js') }}"></script>
+</body>
+</html>

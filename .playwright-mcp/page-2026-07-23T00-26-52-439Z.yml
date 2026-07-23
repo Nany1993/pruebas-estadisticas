@@ -1,0 +1,40 @@
+- generic [ref=f10e2]:
+  - complementary [ref=f10e3]:
+    - generic [ref=f10e4]:
+      - button "🇨🇴 Mapa Nacional" [ref=f10e5] [cursor=pointer]:
+        - generic [ref=f10e6]: 🇨🇴
+        - generic [ref=f10e7]: Mapa Nacional
+      - button "🗺️ Mapa Departamental" [ref=f10e8] [cursor=pointer]:
+        - generic [ref=f10e9]: 🗺️
+        - generic [ref=f10e10]: Mapa Departamental
+      - button "📍 Mapa Municipal" [ref=f10e11] [cursor=pointer]:
+        - generic [ref=f10e12]: 📍
+        - generic [ref=f10e13]: Mapa Municipal
+    - generic [ref=f10e14]:
+      - generic [ref=f10e15]:
+        - generic [ref=f10e16]: —
+        - text: Mesas totales
+      - generic [ref=f10e17]:
+        - generic [ref=f10e18]: —
+        - text: Municipios
+    - generic [ref=f10e19]: "Fuente: DANE / Registraduría Nacional"
+  - main [ref=f10e20]:
+    - generic [ref=f10e21]:
+      - generic:
+        - generic [ref=f10e22]:
+          - button "Zoom in" [ref=f10e23] [cursor=pointer]: +
+          - button "Zoom out" [ref=f10e24] [cursor=pointer]: −
+        - generic [ref=f10e25]:
+          - link "Leaflet" [ref=f10e26] [cursor=pointer]:
+            - /url: https://leafletjs.com
+          - text: "| ©"
+          - link "OSM" [ref=f10e31] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+          - text: ©
+          - link "CARTO" [ref=f10e32] [cursor=pointer]:
+            - /url: https://carto.com/
+    - generic [ref=f10e33]:
+      - generic [ref=f10e34]: Mesas
+      - generic [ref=f10e36]:
+        - generic [ref=f10e37]: "0"
+        - generic [ref=f10e38]: —

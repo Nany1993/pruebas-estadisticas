@@ -1,0 +1,2875 @@
+{
+  "codigo": "25",
+  "nombre": "Norte de Santander",
+  "mesas": 4079,
+  "municipios": [
+    {
+      "codigo": "25100",
+      "nombre": "VILLA DEL ROSARIO",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 11,
+          "puestos": [
+            {
+              "nombre": "JUAN FRIO",
+              "mesas": 7
+            },
+            {
+              "nombre": "LA UCHEMA",
+              "mesas": 2
+            },
+            {
+              "nombre": "PALOGORDO",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 176,
+          "puestos": [
+            {
+              "nombre": "ESCUELA POLICARPA SALAVARIETA",
+              "mesas": 29
+            },
+            {
+              "nombre": "COLEGIO GENERAL SANTANDER",
+              "mesas": 42
+            },
+            {
+              "nombre": "ESC. FCO. DE PAULA SANTANDER",
+              "mesas": 21
+            },
+            {
+              "nombre": "ESCUELA SAN MARTIN",
+              "mesas": 27
+            },
+            {
+              "nombre": "GIMNACIO CAMPESTRE",
+              "mesas": 6
+            },
+            {
+              "nombre": "ESCUELA VEINTE DE JULIO",
+              "mesas": 10
+            },
+            {
+              "nombre": "INSTITUCION EDUCATIVA SAN ANTONIO",
+              "mesas": 6
+            },
+            {
+              "nombre": "COLEGIO MANUEL ANTONIO RUEDA",
+              "mesas": 35
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 129,
+          "puestos": [
+            {
+              "nombre": "COLEGIO SAN PEDRO LA PALMITA",
+              "mesas": 26
+            },
+            {
+              "nombre": "COLEGIO LUIS GABRIEL CASTRO",
+              "mesas": 29
+            },
+            {
+              "nombre": "MEGA COLEGIO  LA FRONTERA",
+              "mesas": 33
+            },
+            {
+              "nombre": "COLEGIO PBRO ALVARO SUAREZ",
+              "mesas": 12
+            },
+            {
+              "nombre": "COLEGIO MONTEVIDEO II",
+              "mesas": 11
+            },
+            {
+              "nombre": "POLIDEPORTIVO",
+              "mesas": 7
+            },
+            {
+              "nombre": "CTRO DE INTEGRACION CIUD",
+              "mesas": 11
+            }
+          ]
+        }
+      ],
+      "mesas": 316
+    },
+    {
+      "codigo": "25007",
+      "nombre": "ARBOLEDAS",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 12,
+          "puestos": [
+            {
+              "nombre": "BARRIENTOS",
+              "mesas": 1
+            },
+            {
+              "nombre": "CASTRO",
+              "mesas": 3
+            },
+            {
+              "nombre": "CINERA",
+              "mesas": 1
+            },
+            {
+              "nombre": "GUZAMAN",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA UVITA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LOS MOLINOS",
+              "mesas": 1
+            },
+            {
+              "nombre": "UVITO",
+              "mesas": 1
+            },
+            {
+              "nombre": "VILLA SUCRE",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 14,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 14
+            }
+          ]
+        }
+      ],
+      "mesas": 26
+    },
+    {
+      "codigo": "25010",
+      "nombre": "BOCHALEMA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 10,
+          "puestos": [
+            {
+              "nombre": "ESPEJUELOS (NEBRASKA)",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA DONJUANA",
+              "mesas": 7
+            },
+            {
+              "nombre": "MONTERREDONDO",
+              "mesas": 1
+            },
+            {
+              "nombre": "PORTACHUELO",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 18,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 18
+            }
+          ]
+        }
+      ],
+      "mesas": 28
+    },
+    {
+      "codigo": "25013",
+      "nombre": "BUCARASICA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 10,
+          "puestos": [
+            {
+              "nombre": "AGUABLANCA",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA CURVA",
+              "mesas": 3
+            },
+            {
+              "nombre": "LA SANJUANA",
+              "mesas": 4
+            },
+            {
+              "nombre": "LAS CUADRAS",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 5,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 5
+            }
+          ]
+        }
+      ],
+      "mesas": 15
+    },
+    {
+      "codigo": "25016",
+      "nombre": "CACOTA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 1,
+          "puestos": [
+            {
+              "nombre": "TARGUALA",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 8,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 8
+            }
+          ]
+        }
+      ],
+      "mesas": 9
+    },
+    {
+      "codigo": "25019",
+      "nombre": "CACHIRA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 19,
+          "puestos": [
+            {
+              "nombre": "LA CARRERA",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL MANZANO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA VEGA",
+              "mesas": 6
+            },
+            {
+              "nombre": "FILO DE SAN CAYETANO",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL LUCERO",
+              "mesas": 1
+            },
+            {
+              "nombre": "MIRAFLORES",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA UNION",
+              "mesas": 1
+            },
+            {
+              "nombre": "PRIMAVERA",
+              "mesas": 2
+            },
+            {
+              "nombre": "RAMIREZ",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JOSE DE LA MONTAÑA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LAGUNA DE ORIENTE",
+              "mesas": 1
+            },
+            {
+              "nombre": "LOS MANGOS",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 9,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 9
+            }
+          ]
+        }
+      ],
+      "mesas": 28
+    },
+    {
+      "codigo": "25022",
+      "nombre": "CONVENCION",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 26,
+          "puestos": [
+            {
+              "nombre": "CARTAGENITA",
+              "mesas": 4
+            },
+            {
+              "nombre": "GUAMAL",
+              "mesas": 2
+            },
+            {
+              "nombre": "HONDURAS",
+              "mesas": 3
+            },
+            {
+              "nombre": "LA LIBERTAD",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA TRINIDAD",
+              "mesas": 2
+            },
+            {
+              "nombre": "LAS MERCEDES",
+              "mesas": 2
+            },
+            {
+              "nombre": "LOS BALCONES",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL HOYO",
+              "mesas": 1
+            },
+            {
+              "nombre": "MESA RICA",
+              "mesas": 1
+            },
+            {
+              "nombre": "MIRAFLORES",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JOSE DE LAS PITAS",
+              "mesas": 2
+            },
+            {
+              "nombre": "SOLEDAD",
+              "mesas": 2
+            },
+            {
+              "nombre": "SAPHADANA",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 29,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 29
+            }
+          ]
+        }
+      ],
+      "mesas": 55
+    },
+    {
+      "codigo": "25025",
+      "nombre": "CUCUTILLA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 3,
+          "puestos": [
+            {
+              "nombre": "PUENTE JULIO ARBOLEDA",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JOSE DE LA MONTAÑA",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 19,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 19
+            }
+          ]
+        }
+      ],
+      "mesas": 22
+    },
+    {
+      "codigo": "25031",
+      "nombre": "CHITAGA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 10,
+          "puestos": [
+            {
+              "nombre": "CORNEJO",
+              "mesas": 1
+            },
+            {
+              "nombre": "CHUCARIMA",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL ALISAL",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL PORVENIR",
+              "mesas": 1
+            },
+            {
+              "nombre": "LLANO GRANDE",
+              "mesas": 2
+            },
+            {
+              "nombre": "PRESIDENTE",
+              "mesas": 1
+            },
+            {
+              "nombre": "TANE",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 20,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 20
+            }
+          ]
+        }
+      ],
+      "mesas": 30
+    },
+    {
+      "codigo": "25034",
+      "nombre": "DURANIA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 3,
+          "puestos": [
+            {
+              "nombre": "HATOVIEJO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA CUCHILLA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA TRINIDAD",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 19,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 19
+            }
+          ]
+        }
+      ],
+      "mesas": 22
+    },
+    {
+      "codigo": "25036",
+      "nombre": "EL TARRA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 15,
+          "puestos": [
+            {
+              "nombre": "LAS INDIAS",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL PASO",
+              "mesas": 2
+            },
+            {
+              "nombre": "FILO EL GRINGO",
+              "mesas": 4
+            },
+            {
+              "nombre": "NUEVA GRANADA (BELLAVISTA)",
+              "mesas": 2
+            },
+            {
+              "nombre": "IE ORU BAJO (COLEGIO)",
+              "mesas": 2
+            },
+            {
+              "nombre": "PALMAS DE VINO",
+              "mesas": 1
+            },
+            {
+              "nombre": "PLAYA COTIZA",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 36,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 36
+            }
+          ]
+        }
+      ],
+      "mesas": 51
+    },
+    {
+      "codigo": "25037",
+      "nombre": "EL CARMEN",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 35,
+          "puestos": [
+            {
+              "nombre": "BELLALUZ",
+              "mesas": 1
+            },
+            {
+              "nombre": "BOBALI",
+              "mesas": 1
+            },
+            {
+              "nombre": "ASTILLERO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA BOGOTANA",
+              "mesas": 1
+            },
+            {
+              "nombre": "CULEBRITA",
+              "mesas": 1
+            },
+            {
+              "nombre": "IKIAKARORA",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL COBRE",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL ZUL",
+              "mesas": 1
+            },
+            {
+              "nombre": "GUAMALITO",
+              "mesas": 10
+            },
+            {
+              "nombre": "LA ESTRELLA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA OSA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA QUIEBRA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA PELOTA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LAS AGUILAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "PAJITAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "LAS VEGAS DE MOTILONIA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LAS VEGAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "MARACAIBO",
+              "mesas": 1
+            },
+            {
+              "nombre": "QUEBRADA ARRIBA",
+              "mesas": 2
+            },
+            {
+              "nombre": "QUEBRADA HONDA",
+              "mesas": 1
+            },
+            {
+              "nombre": "SANTA INES",
+              "mesas": 3
+            },
+            {
+              "nombre": "SANTO DOMINGO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA OSA PARTE BAJA",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 10,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 10
+            }
+          ]
+        }
+      ],
+      "mesas": 45
+    },
+    {
+      "codigo": "25040",
+      "nombre": "GRAMALOTE",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 4,
+          "puestos": [
+            {
+              "nombre": "EL ROSARIO",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL ZUMBADOR",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN ISIDRO",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 14,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 14
+            }
+          ]
+        }
+      ],
+      "mesas": 18
+    },
+    {
+      "codigo": "25043",
+      "nombre": "HACARI",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 13,
+          "puestos": [
+            {
+              "nombre": "MARACAIBO",
+              "mesas": 2
+            },
+            {
+              "nombre": "ASTILLEROS",
+              "mesas": 2
+            },
+            {
+              "nombre": "AGUA BLANCA",
+              "mesas": 2
+            },
+            {
+              "nombre": "MARTINEZ",
+              "mesas": 1
+            },
+            {
+              "nombre": "BUENOS AIRES",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN MIGUEL",
+              "mesas": 2
+            },
+            {
+              "nombre": "SAN JOSE DEL TARRA",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 14,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 14
+            }
+          ]
+        }
+      ],
+      "mesas": 27
+    },
+    {
+      "codigo": "25046",
+      "nombre": "HERRAN",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 3,
+          "puestos": [
+            {
+              "nombre": "HONDA SUR",
+              "mesas": 1
+            },
+            {
+              "nombre": "SIBERIA",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 13,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 13
+            }
+          ]
+        }
+      ],
+      "mesas": 16
+    },
+    {
+      "codigo": "25049",
+      "nombre": "LABATECA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 2,
+          "puestos": [
+            {
+              "nombre": "SANTA MARIA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA CUCHILLA",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 15,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 15
+            }
+          ]
+        }
+      ],
+      "mesas": 17
+    },
+    {
+      "codigo": "25051",
+      "nombre": "LA ESPERANZA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 27,
+          "puestos": [
+            {
+              "nombre": "CAMPO ALEGRE",
+              "mesas": 1
+            },
+            {
+              "nombre": "PUEBLO NUEVO",
+              "mesas": 6
+            },
+            {
+              "nombre": "TROPEZON",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA RAYA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LEON XIII",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA PEDREGOZA",
+              "mesas": 6
+            },
+            {
+              "nombre": "LOS CEDROS",
+              "mesas": 2
+            },
+            {
+              "nombre": "LOS PLANES",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA QUIEBRA",
+              "mesas": 1
+            },
+            {
+              "nombre": "JURISDICCIONES DE SAN PEDRO",
+              "mesas": 2
+            },
+            {
+              "nombre": "VIJAGUAL",
+              "mesas": 1
+            },
+            {
+              "nombre": "VILLA MARIA",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 9,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 9
+            }
+          ]
+        }
+      ],
+      "mesas": 36
+    },
+    {
+      "codigo": "25052",
+      "nombre": "LA PLAYA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 10,
+          "puestos": [
+            {
+              "nombre": "ASPASICA",
+              "mesas": 5
+            },
+            {
+              "nombre": "CURASICA",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL CINCHO  LA VEGA DE SAN ANTONIO",
+              "mesas": 3
+            },
+            {
+              "nombre": "MACIEGAS",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 12,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 12
+            }
+          ]
+        }
+      ],
+      "mesas": 22
+    },
+    {
+      "codigo": "25055",
+      "nombre": "LOURDES",
+      "zonas": [
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 11,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 11
+            }
+          ]
+        }
+      ],
+      "mesas": 11
+    },
+    {
+      "codigo": "25058",
+      "nombre": "MUTISCUA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 2,
+          "puestos": [
+            {
+              "nombre": "LA LAGUNA",
+              "mesas": 1
+            },
+            {
+              "nombre": "SUCRE",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 8,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 8
+            }
+          ]
+        }
+      ],
+      "mesas": 10
+    },
+    {
+      "codigo": "25067",
+      "nombre": "PAMPLONITA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 3,
+          "puestos": [
+            {
+              "nombre": "EL DIAMANTE",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 10,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 10
+            }
+          ]
+        }
+      ],
+      "mesas": 13
+    },
+    {
+      "codigo": "25070",
+      "nombre": "RAGONVALIA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 3,
+          "puestos": [
+            {
+              "nombre": "CALICHES",
+              "mesas": 1
+            },
+            {
+              "nombre": "CTRO EDUC. RURAL VEREDA SAN MIGUEL",
+              "mesas": 1
+            },
+            {
+              "nombre": "CENTRO EDUCATIVO RURAL BUENOS AIRES",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 27,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 27
+            }
+          ]
+        }
+      ],
+      "mesas": 30
+    },
+    {
+      "codigo": "25073",
+      "nombre": "SALAZAR",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 15,
+          "puestos": [
+            {
+              "nombre": "EL CARMEN DE NAZARETH",
+              "mesas": 5
+            },
+            {
+              "nombre": "ALTO DE ANGULO",
+              "mesas": 1
+            },
+            {
+              "nombre": "CAMPO NUEVO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA LAGUNA",
+              "mesas": 3
+            },
+            {
+              "nombre": "EL ZULIA",
+              "mesas": 2
+            },
+            {
+              "nombre": "MONTECRISTO",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN ANTONIO",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JOSE DE AVILA",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 19,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 19
+            }
+          ]
+        }
+      ],
+      "mesas": 34
+    },
+    {
+      "codigo": "25076",
+      "nombre": "SAN CALIXTO",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 24,
+          "puestos": [
+            {
+              "nombre": "ALGARROBOS",
+              "mesas": 1
+            },
+            {
+              "nombre": "PALMARITO",
+              "mesas": 1
+            },
+            {
+              "nombre": "CASAS VIEJAS",
+              "mesas": 3
+            },
+            {
+              "nombre": "BANDERAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "GUADUALES",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL ESPEJO",
+              "mesas": 2
+            },
+            {
+              "nombre": "MESALLANA",
+              "mesas": 2
+            },
+            {
+              "nombre": "QUEBRADA GRANDE",
+              "mesas": 1
+            },
+            {
+              "nombre": "PUENTE REAL",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JERONIMO",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL CARACOL",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA CRISTALINA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA QUINA",
+              "mesas": 3
+            },
+            {
+              "nombre": "MEDIAGUITA",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JAVIER",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JUAN",
+              "mesas": 1
+            },
+            {
+              "nombre": "SANTA CATALINA",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 9,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 9
+            }
+          ]
+        }
+      ],
+      "mesas": 33
+    },
+    {
+      "codigo": "25079",
+      "nombre": "SAN CAYETANO",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 12,
+          "puestos": [
+            {
+              "nombre": "AYACUCHO",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN ISIDRO",
+              "mesas": 3
+            },
+            {
+              "nombre": "CORNEJO",
+              "mesas": 7
+            },
+            {
+              "nombre": "URIMACO",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 19,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 19
+            }
+          ]
+        }
+      ],
+      "mesas": 31
+    },
+    {
+      "codigo": "25082",
+      "nombre": "SANTIAGO",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 2,
+          "puestos": [
+            {
+              "nombre": "LA CACAHUALA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LOS NARANJOS",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 14,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 14
+            }
+          ]
+        }
+      ],
+      "mesas": 16
+    },
+    {
+      "codigo": "25085",
+      "nombre": "SARDINATA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 35,
+          "puestos": [
+            {
+              "nombre": "CASCAJAL",
+              "mesas": 1
+            },
+            {
+              "nombre": "CAMPO RICO",
+              "mesas": 1
+            },
+            {
+              "nombre": "BALSAMINA",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL CARMEN",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA VICTORIA",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA CRISTALINA",
+              "mesas": 1
+            },
+            {
+              "nombre": "PARAMILLO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LAS MERCEDES",
+              "mesas": 10
+            },
+            {
+              "nombre": "LUIS VERO",
+              "mesas": 2
+            },
+            {
+              "nombre": "SAN MARTIN DE LOBA",
+              "mesas": 3
+            },
+            {
+              "nombre": "SAN ROQUE",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL VESUBIO",
+              "mesas": 1
+            },
+            {
+              "nombre": "ENCERRADEROS",
+              "mesas": 1
+            },
+            {
+              "nombre": "FATIMA",
+              "mesas": 1
+            },
+            {
+              "nombre": "GUAMO SAN MIGUEL",
+              "mesas": 1
+            },
+            {
+              "nombre": "JORDANCITO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA ESMERALDA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LAS MESAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "RIO NUEVO",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN ISIDRO",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN LUIS",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 37,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 37
+            }
+          ]
+        }
+      ],
+      "mesas": 72
+    },
+    {
+      "codigo": "25088",
+      "nombre": "SILOS",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 8,
+          "puestos": [
+            {
+              "nombre": "BABEGA",
+              "mesas": 3
+            },
+            {
+              "nombre": "BELEN",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA LAGUNA",
+              "mesas": 2
+            },
+            {
+              "nombre": "LOS RINCON",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 8,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 8
+            }
+          ]
+        }
+      ],
+      "mesas": 16
+    },
+    {
+      "codigo": "25091",
+      "nombre": "TEORAMA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 29,
+          "puestos": [
+            {
+              "nombre": "FRONTERAS DE TEORAMA",
+              "mesas": 2
+            },
+            {
+              "nombre": "SAN PABLO",
+              "mesas": 12
+            },
+            {
+              "nombre": "EL ASERRIO",
+              "mesas": 4
+            },
+            {
+              "nombre": "JURIDICCIONES",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL JUNCAL",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA CECILIA",
+              "mesas": 3
+            },
+            {
+              "nombre": "RAMIREZ",
+              "mesas": 1
+            },
+            {
+              "nombre": "RIO DE ORO",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JUANCITO",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 11,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 11
+            }
+          ]
+        }
+      ],
+      "mesas": 40
+    },
+    {
+      "codigo": "25094",
+      "nombre": "TOLEDO",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 19,
+          "puestos": [
+            {
+              "nombre": "SAN BERNARDO BATA",
+              "mesas": 6
+            },
+            {
+              "nombre": "GIBRALTAR (RIO COBARIA)",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA LOMA",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN ALBERTO",
+              "mesas": 1
+            },
+            {
+              "nombre": "MARGUA",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAMORE",
+              "mesas": 4
+            },
+            {
+              "nombre": "LA UNION",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA MESA",
+              "mesas": 1
+            },
+            {
+              "nombre": "ROMAN",
+              "mesas": 1
+            },
+            {
+              "nombre": "INST. ETNOEDUCATIVA U WA LZKETA -SEGOVIA",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 24,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 24
+            }
+          ]
+        }
+      ],
+      "mesas": 43
+    },
+    {
+      "codigo": "25097",
+      "nombre": "VILLA CARO",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 2,
+          "puestos": [
+            {
+              "nombre": "ALTO EL POZO",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 11,
+          "puestos": [
+            {
+              "nombre": "PUESTO CABECERA MUNICIPAL",
+              "mesas": 11
+            }
+          ]
+        }
+      ],
+      "mesas": 13
+    },
+    {
+      "codigo": "25028",
+      "nombre": "CHINACOTA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 6,
+          "puestos": [
+            {
+              "nombre": "NUEVA DONJUANA",
+              "mesas": 4
+            },
+            {
+              "nombre": "PUESTO DE VOTACION VEREDA ISCALA",
+              "mesas": 1
+            },
+            {
+              "nombre": "VEREDA OROZCO",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "00",
+          "nombre": "Zona 00",
+          "mesas": 42,
+          "puestos": [
+            {
+              "nombre": "COLEGIO SAN LUIS GONZAGA",
+              "mesas": 38
+            },
+            {
+              "nombre": "ESCUELA MARIANO OSPINA RODRIGUEZ",
+              "mesas": 4
+            }
+          ]
+        }
+      ],
+      "mesas": 48
+    },
+    {
+      "codigo": "25001",
+      "nombre": "CUCUTA",
+      "zonas": [
+        {
+          "codigo": "10",
+          "nombre": "Zona 10",
+          "mesas": 113,
+          "puestos": [
+            {
+              "nombre": "SANTO ANGEL SEDE JOSE EUSEBIO",
+              "mesas": 20
+            },
+            {
+              "nombre": "COL LUIS CARLOS GALAN SARMIENT",
+              "mesas": 34
+            },
+            {
+              "nombre": "ESC FRANCISCO DE PAULA ANDRADE No 9",
+              "mesas": 26
+            },
+            {
+              "nombre": "ALEJANDRO GUTIERREZ SD SAN JUAN BOSCO",
+              "mesas": 13
+            },
+            {
+              "nombre": "IE NUESTRA SEÑORA DEL ROSARIO",
+              "mesas": 20
+            }
+          ]
+        },
+        {
+          "codigo": "90",
+          "nombre": "Zona 90",
+          "mesas": 18,
+          "puestos": [
+            {
+              "nombre": "NORMAL MARIA AUXILIADORA",
+              "mesas": 18
+            }
+          ]
+        },
+        {
+          "codigo": "98",
+          "nombre": "Zona 98",
+          "mesas": 2,
+          "puestos": [
+            {
+              "nombre": "CARCEL",
+              "mesas": 1
+            },
+            {
+              "nombre": "CARCEL DE MUJERES",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 44,
+          "puestos": [
+            {
+              "nombre": "PUERTO VILLAMIZAR",
+              "mesas": 1
+            },
+            {
+              "nombre": "BANCO DE ARENA",
+              "mesas": 2
+            },
+            {
+              "nombre": "PALMARITO",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA BUENA ESPERANZA",
+              "mesas": 12
+            },
+            {
+              "nombre": "LIMONCITO",
+              "mesas": 2
+            },
+            {
+              "nombre": "AGUACLARA",
+              "mesas": 11
+            },
+            {
+              "nombre": "GUARAMITO",
+              "mesas": 3
+            },
+            {
+              "nombre": "RICAURTE",
+              "mesas": 2
+            },
+            {
+              "nombre": "SAN FAUSTINO",
+              "mesas": 4
+            },
+            {
+              "nombre": "EL CARMEN DE TONCHALA",
+              "mesas": 2
+            },
+            {
+              "nombre": "SAN PEDRO",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 143,
+          "puestos": [
+            {
+              "nombre": "COL SAN JOSE SEDE MERCEDES ABREGO",
+              "mesas": 31
+            },
+            {
+              "nombre": "COL SAGRADO SEDE ANTONIA SANTO",
+              "mesas": 30
+            },
+            {
+              "nombre": "COL SAGRADO CORAZON DE JESUS",
+              "mesas": 48
+            },
+            {
+              "nombre": "COLEGIO ANTONIO NARIÑO",
+              "mesas": 20
+            },
+            {
+              "nombre": "IE COL SAN JOSE DE CUCUTA",
+              "mesas": 14
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 188,
+          "puestos": [
+            {
+              "nombre": "SALESIANO",
+              "mesas": 38
+            },
+            {
+              "nombre": "MERCEDES ABREGO SEDE JARDIN NACIONAL",
+              "mesas": 36
+            },
+            {
+              "nombre": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+              "mesas": 40
+            },
+            {
+              "nombre": "COLEGIO LA SALLE",
+              "mesas": 45
+            },
+            {
+              "nombre": "GIMNASIO DOMINGO SAVIO",
+              "mesas": 29
+            }
+          ]
+        },
+        {
+          "codigo": "03",
+          "nombre": "Zona 03",
+          "mesas": 156,
+          "puestos": [
+            {
+              "nombre": "COL PABLO CORREA SEDE CLUB DE",
+              "mesas": 37
+            },
+            {
+              "nombre": "COL.FRANCISCO JOSE CALDAS",
+              "mesas": 43
+            },
+            {
+              "nombre": "CLUB DE LEONES SEDE I.E.BOCONO",
+              "mesas": 19
+            },
+            {
+              "nombre": "IE MISAEL PASTRANA BORRERO",
+              "mesas": 36
+            },
+            {
+              "nombre": "FCO JOSE DE CALDAS SEDE SAN PEDRO CLAVER",
+              "mesas": 16
+            },
+            {
+              "nombre": "IE PABLO CORREA LEON",
+              "mesas": 5
+            }
+          ]
+        },
+        {
+          "codigo": "04",
+          "nombre": "Zona 04",
+          "mesas": 184,
+          "puestos": [
+            {
+              "nombre": "ESC.MARCO FIDEL SUAREZ",
+              "mesas": 17
+            },
+            {
+              "nombre": "IE PABLO CORREA SD MARIA AUXILIADORA",
+              "mesas": 27
+            },
+            {
+              "nombre": "COLEGIO SIMON BOLIVAR",
+              "mesas": 31
+            },
+            {
+              "nombre": "COLEGIO PADRE LUIS VARIARA",
+              "mesas": 36
+            },
+            {
+              "nombre": "COL BAS CLUB DE LEONES No 29",
+              "mesas": 14
+            },
+            {
+              "nombre": "I.E.MON.JAIME PRIETO AMAYA",
+              "mesas": 8
+            },
+            {
+              "nombre": "COL.CARLOS PEREZ ESCALANTE",
+              "mesas": 22
+            },
+            {
+              "nombre": "CENTRO INT. CIUDADANA PRADOS DEL ESTE",
+              "mesas": 25
+            },
+            {
+              "nombre": "IE SAN JUAN BOSCO - CLUB DE LEONES",
+              "mesas": 4
+            }
+          ]
+        },
+        {
+          "codigo": "05",
+          "nombre": "Zona 05",
+          "mesas": 231,
+          "puestos": [
+            {
+              "nombre": "COL. GREMIOS UNIDOS SD SIMON BOLIVAR",
+              "mesas": 33
+            },
+            {
+              "nombre": "GUAIMARAL S.HERMOGENES MAZA",
+              "mesas": 37
+            },
+            {
+              "nombre": "INEM",
+              "mesas": 37
+            },
+            {
+              "nombre": "COL ANDRES BELLO",
+              "mesas": 29
+            },
+            {
+              "nombre": "COL ORIENTAL No. 26",
+              "mesas": 32
+            },
+            {
+              "nombre": "INEM sede MIGUEL MULLER",
+              "mesas": 17
+            },
+            {
+              "nombre": "COL.BASICO GUAIMARAL NRO 25",
+              "mesas": 16
+            },
+            {
+              "nombre": "CENTRO INTEGRACION CIUDADANA EL BOSQUE",
+              "mesas": 9
+            },
+            {
+              "nombre": "INSTITUTO TECNICO MERCEDES ABREGO",
+              "mesas": 7
+            },
+            {
+              "nombre": "COL. MPAL MARIA CONCEPCION LOPERENA",
+              "mesas": 14
+            }
+          ]
+        },
+        {
+          "codigo": "06",
+          "nombre": "Zona 06",
+          "mesas": 171,
+          "puestos": [
+            {
+              "nombre": "COL ANDRES BELLO SEDE LAURA VI",
+              "mesas": 12
+            },
+            {
+              "nombre": "COL MUNICIPAL AEROPUERTO",
+              "mesas": 43
+            },
+            {
+              "nombre": "COL EUSTORGIO COLMENARES BAUTI",
+              "mesas": 27
+            },
+            {
+              "nombre": "ESCUELA EL CERRITO",
+              "mesas": 4
+            },
+            {
+              "nombre": "INST EDUCATIVA SAN JOSE",
+              "mesas": 29
+            },
+            {
+              "nombre": "COL TOLEDO PLATA",
+              "mesas": 31
+            },
+            {
+              "nombre": "COL MPALSEDE MARIA OFELIA VILLAMIZAR",
+              "mesas": 11
+            },
+            {
+              "nombre": "CENTRO INTEGRACION CIUDADANA METROPOLI",
+              "mesas": 7
+            },
+            {
+              "nombre": "IE ANCIZAR OCAMPO - COL. ANDRES BELLO",
+              "mesas": 4
+            },
+            {
+              "nombre": "IE VIRGILIO BARCO-COL MPAL AEROPUERTO",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "07",
+          "nombre": "Zona 07",
+          "mesas": 219,
+          "puestos": [
+            {
+              "nombre": "ESC. URBANA JOSE CELESTINO MUTIS No 31",
+              "mesas": 29
+            },
+            {
+              "nombre": "COL SAN BARTOLOME",
+              "mesas": 29
+            },
+            {
+              "nombre": "COL INTEGRADO JUAN ATALAYA",
+              "mesas": 38
+            },
+            {
+              "nombre": "COL MARIANO OSPINA RODRIGUEZ",
+              "mesas": 39
+            },
+            {
+              "nombre": "COL BUENOS AIRES",
+              "mesas": 22
+            },
+            {
+              "nombre": "COL BASICO CAMILO DAZA",
+              "mesas": 16
+            },
+            {
+              "nombre": "COL.CONCEJO DE CUCUTA",
+              "mesas": 15
+            },
+            {
+              "nombre": "ESC. COMUNEROS # 33 - COL. SAN BARTOLOME",
+              "mesas": 14
+            },
+            {
+              "nombre": "COL. SANTOS APOSTOLES SD EL ROSAL",
+              "mesas": 7
+            },
+            {
+              "nombre": "IE MARIANO OSPINA R. SD MONS. LUIS PEREZ",
+              "mesas": 10
+            }
+          ]
+        },
+        {
+          "codigo": "08",
+          "nombre": "Zona 08",
+          "mesas": 236,
+          "puestos": [
+            {
+              "nombre": "ESC.No38 TEODORO GUTIERREZ C.",
+              "mesas": 28
+            },
+            {
+              "nombre": "I.E. PADRE MANUEL BRICEÑO JAUREGUI",
+              "mesas": 45
+            },
+            {
+              "nombre": "COL RAFAEL URIBE URIBE",
+              "mesas": 39
+            },
+            {
+              "nombre": "INST TECN CARLOS RAMIREZ PARIS",
+              "mesas": 44
+            },
+            {
+              "nombre": "COL HERMANO RODULFO ELOY",
+              "mesas": 29
+            },
+            {
+              "nombre": "CARLOS RAMIREZ sede NTRA SRA DE MONGUI",
+              "mesas": 24
+            },
+            {
+              "nombre": "I.E.EL RODEO",
+              "mesas": 16
+            },
+            {
+              "nombre": "I.E. PEDRO CUADRO HERRERA",
+              "mesas": 4
+            },
+            {
+              "nombre": "IE RAFAEL URIBE URIBE SD CARLOS RAMIREZ",
+              "mesas": 7
+            }
+          ]
+        },
+        {
+          "codigo": "09",
+          "nombre": "Zona 09",
+          "mesas": 157,
+          "puestos": [
+            {
+              "nombre": "COL NTRA SRA DE BELEN 23 VARON",
+              "mesas": 40
+            },
+            {
+              "nombre": "COL JULIO PEREZ FERRERO",
+              "mesas": 34
+            },
+            {
+              "nombre": "IE MANUEL FERNANDEZ DE NOVOA",
+              "mesas": 27
+            },
+            {
+              "nombre": "COL NTRA SRA DE BELEN LA DIVINA PASTORA",
+              "mesas": 20
+            },
+            {
+              "nombre": "COL GARCIA HERREROS sede ESC 28 FEBRERO",
+              "mesas": 22
+            },
+            {
+              "nombre": "COL.BASICO LOS ALPES",
+              "mesas": 9
+            },
+            {
+              "nombre": "ESC. URB. VARONES No 28 ATANASIO GIR.",
+              "mesas": 5
+            }
+          ]
+        }
+      ],
+      "mesas": 1862
+    },
+    {
+      "codigo": "25004",
+      "nombre": "ABREGO",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 27,
+          "puestos": [
+            {
+              "nombre": "CASITAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "CAPITANLARGO",
+              "mesas": 3
+            },
+            {
+              "nombre": "LA ARENOSA",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL TARRA VIEJO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA MARIA",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN JOSE",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN VICENTE",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL GUAMAL",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL LLANON",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL TARRA",
+              "mesas": 2
+            },
+            {
+              "nombre": "EL TABACO",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL HIGUERON",
+              "mesas": 1
+            },
+            {
+              "nombre": "EL LORO",
+              "mesas": 1
+            },
+            {
+              "nombre": "GAIRA",
+              "mesas": 1
+            },
+            {
+              "nombre": "HOYO PILON",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA SIERRA",
+              "mesas": 2
+            },
+            {
+              "nombre": "LOS INDIOS",
+              "mesas": 1
+            },
+            {
+              "nombre": "CANOAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "MONTECRISTO",
+              "mesas": 1
+            },
+            {
+              "nombre": "PLAYONCITOS",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 31,
+          "puestos": [
+            {
+              "nombre": "COLEGIO SANTA BARBARA",
+              "mesas": 20
+            },
+            {
+              "nombre": "ESCUELA BOLIVAR",
+              "mesas": 11
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 29,
+          "puestos": [
+            {
+              "nombre": "ESCUELA SAN ANTONIO",
+              "mesas": 13
+            },
+            {
+              "nombre": "ESCUELA LA PIÑUELA",
+              "mesas": 14
+            },
+            {
+              "nombre": "MEGACOLEGIO CARLOS JULIO TORRADO P.",
+              "mesas": 2
+            }
+          ]
+        }
+      ],
+      "mesas": 87
+    },
+    {
+      "codigo": "25038",
+      "nombre": "EL ZULIA",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 19,
+          "puestos": [
+            {
+              "nombre": "PAN DE AZUCAR",
+              "mesas": 1
+            },
+            {
+              "nombre": "ASTILLEROS",
+              "mesas": 10
+            },
+            {
+              "nombre": "CAMPO ALICIA",
+              "mesas": 2
+            },
+            {
+              "nombre": "ENCERRADEROS",
+              "mesas": 1
+            },
+            {
+              "nombre": "SAN MIGUEL",
+              "mesas": 2
+            },
+            {
+              "nombre": "SANTA ROSA",
+              "mesas": 2
+            },
+            {
+              "nombre": "CAMILANDIA",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 35,
+          "puestos": [
+            {
+              "nombre": "I.E. COLEGIO MARCO FIDEL SUAREZ",
+              "mesas": 19
+            },
+            {
+              "nombre": "CTRO DE INTEG. CIU. ALTOS DE SAN ANTONIO",
+              "mesas": 14
+            },
+            {
+              "nombre": "LA MILAGROSA",
+              "mesas": 2
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 23,
+          "puestos": [
+            {
+              "nombre": "COL FCO DE PAULA STANDER SD ALF. LOPEZ",
+              "mesas": 13
+            },
+            {
+              "nombre": "POLIDEPORT. MULTIFUNCIONAL LA ALEJANDRA",
+              "mesas": 10
+            }
+          ]
+        }
+      ],
+      "mesas": 77
+    },
+    {
+      "codigo": "25054",
+      "nombre": "LOS PATIOS",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 6,
+          "puestos": [
+            {
+              "nombre": "LA GARITA",
+              "mesas": 5
+            },
+            {
+              "nombre": "MUTIS",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 123,
+          "puestos": [
+            {
+              "nombre": "COMFANORTE",
+              "mesas": 29
+            },
+            {
+              "nombre": "COLEGIO BAS. LA SABANA",
+              "mesas": 19
+            },
+            {
+              "nombre": "COLEGIO FE Y ALEGRIA",
+              "mesas": 19
+            },
+            {
+              "nombre": "COL PATIO CENTRO No.2",
+              "mesas": 19
+            },
+            {
+              "nombre": "HOGAR INFANTIL EL MANANTIAL",
+              "mesas": 13
+            },
+            {
+              "nombre": "ESCUELA DOCE DE OCTUBRE",
+              "mesas": 3
+            },
+            {
+              "nombre": "ESTABLECIMIENTO EDUCATIVO  JIAN PIAGET",
+              "mesas": 3
+            },
+            {
+              "nombre": "SALON COMUNAL SANTA CLARA",
+              "mesas": 3
+            },
+            {
+              "nombre": "COL.BASICO PATIOS CENTRO No 1",
+              "mesas": 15
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 117,
+          "puestos": [
+            {
+              "nombre": "COLEGIO 11 DE NOVIEMBRE",
+              "mesas": 29
+            },
+            {
+              "nombre": "ESCUELA  PISARREAL",
+              "mesas": 26
+            },
+            {
+              "nombre": "INST. TECNICO MUNICIPAL",
+              "mesas": 26
+            },
+            {
+              "nombre": "COLEGIO LLANITOS",
+              "mesas": 11
+            },
+            {
+              "nombre": "COLEGIO SAN TARCISIO",
+              "mesas": 8
+            },
+            {
+              "nombre": "ESCUELA BUENA ESPERANZA",
+              "mesas": 6
+            },
+            {
+              "nombre": "ESCUELA 11 DE NOVIEMBRE",
+              "mesas": 9
+            },
+            {
+              "nombre": "CENTRO DE EXPRESION CULTURAL",
+              "mesas": 2
+            }
+          ]
+        }
+      ],
+      "mesas": 246
+    },
+    {
+      "codigo": "25061",
+      "nombre": "OCAÑA",
+      "zonas": [
+        {
+          "codigo": "90",
+          "nombre": "Zona 90",
+          "mesas": 20,
+          "puestos": [
+            {
+              "nombre": "COL NAL JOSE EUSEBIO CARO",
+              "mesas": 20
+            }
+          ]
+        },
+        {
+          "codigo": "98",
+          "nombre": "Zona 98",
+          "mesas": 1,
+          "puestos": [
+            {
+              "nombre": "CARCEL",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 32,
+          "puestos": [
+            {
+              "nombre": "AGUAS CLARAS",
+              "mesas": 4
+            },
+            {
+              "nombre": "AGUA DE LA VIRGEN",
+              "mesas": 3
+            },
+            {
+              "nombre": "BUENAVISTA",
+              "mesas": 3
+            },
+            {
+              "nombre": "OTARE",
+              "mesas": 2
+            },
+            {
+              "nombre": "CERRO DE LAS FLORES",
+              "mesas": 1
+            },
+            {
+              "nombre": "ESPIRITUSANTO",
+              "mesas": 1
+            },
+            {
+              "nombre": "ALTO DE LOS PATIOS",
+              "mesas": 1
+            },
+            {
+              "nombre": "PALOGRANDE",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA ERMITA",
+              "mesas": 2
+            },
+            {
+              "nombre": "LA FLORESTA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LAS CHIRCAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "LAS LISCAS",
+              "mesas": 1
+            },
+            {
+              "nombre": "LLANO DE LOS TRIGOS",
+              "mesas": 1
+            },
+            {
+              "nombre": "MARIQUITA",
+              "mesas": 1
+            },
+            {
+              "nombre": "PORTACHUELO",
+              "mesas": 1
+            },
+            {
+              "nombre": "PUEBLO NUEVO",
+              "mesas": 2
+            },
+            {
+              "nombre": "QUEBRADA DE LA ESPERANZA",
+              "mesas": 2
+            },
+            {
+              "nombre": "VENADILLO",
+              "mesas": 1
+            },
+            {
+              "nombre": "LOMA LARGA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA PACHA",
+              "mesas": 1
+            },
+            {
+              "nombre": "IE COL.EDMUNDO VELASQUEZ-SD S. ANT DEL S",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 102,
+          "puestos": [
+            {
+              "nombre": "SEDE LLANADAS No 2",
+              "mesas": 17
+            },
+            {
+              "nombre": "SEDE SIMON BOLIVAR No 1",
+              "mesas": 11
+            },
+            {
+              "nombre": "POLIDEPORTIVO CRISTO REY",
+              "mesas": 17
+            },
+            {
+              "nombre": "COMPLEJO HISTORICO",
+              "mesas": 4
+            },
+            {
+              "nombre": "CONCENTRACION ARGELINO DURAN",
+              "mesas": 21
+            },
+            {
+              "nombre": "SEDE DAVID HADDAD SALCEDO",
+              "mesas": 13
+            },
+            {
+              "nombre": "ESCUELA ADOLFO MILANES",
+              "mesas": 13
+            },
+            {
+              "nombre": "SEDE CUESTA BLANCA",
+              "mesas": 3
+            },
+            {
+              "nombre": "SEDE KENNEDY",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 114,
+          "puestos": [
+            {
+              "nombre": "ESCUELA MARABEL",
+              "mesas": 11
+            },
+            {
+              "nombre": "CANCHA JUAN XXIII",
+              "mesas": 15
+            },
+            {
+              "nombre": "INSTITUTO TECNICO INDUSTRIAL",
+              "mesas": 24
+            },
+            {
+              "nombre": "ESCUELA SANTA CLARA",
+              "mesas": 8
+            },
+            {
+              "nombre": "CANCHA MARABEL",
+              "mesas": 15
+            },
+            {
+              "nombre": "COLEGIO ALFONSO LOPEZ",
+              "mesas": 10
+            },
+            {
+              "nombre": "COLEGIO LA SALLE",
+              "mesas": 13
+            },
+            {
+              "nombre": "SEDE JOSE ANTONIO GALAN",
+              "mesas": 12
+            },
+            {
+              "nombre": "IE FRANCISCO FERNANDEZ DE CONTRERAS",
+              "mesas": 4
+            },
+            {
+              "nombre": "IE AGUSTINA FERRO- SEDE EL CARMEN",
+              "mesas": 2
+            }
+          ]
+        }
+      ],
+      "mesas": 269
+    },
+    {
+      "codigo": "25064",
+      "nombre": "PAMPLONA",
+      "zonas": [
+        {
+          "codigo": "98",
+          "nombre": "Zona 98",
+          "mesas": 1,
+          "puestos": [
+            {
+              "nombre": "CARCEL",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 2,
+          "puestos": [
+            {
+              "nombre": "LAUREANO GOMEZ",
+              "mesas": 1
+            },
+            {
+              "nombre": "NEGAVITA",
+              "mesas": 1
+            }
+          ]
+        },
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 80,
+          "puestos": [
+            {
+              "nombre": "LA CASONA-UNIVERSIDAD PAMPLON",
+              "mesas": 21
+            },
+            {
+              "nombre": "I. S. E. R.",
+              "mesas": 20
+            },
+            {
+              "nombre": "SEDE GABRIELA MISTRAL COL.PRO",
+              "mesas": 16
+            },
+            {
+              "nombre": "EL ROSARIO UNIPAMPLONA",
+              "mesas": 23
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 62,
+          "puestos": [
+            {
+              "nombre": "COLEGIO CRISTO REY",
+              "mesas": 9
+            },
+            {
+              "nombre": "CONCENTRACION BASICA GALAN",
+              "mesas": 19
+            },
+            {
+              "nombre": "COLEGIO JOSE RAFAEL FARIA BERMUDEZ",
+              "mesas": 6
+            },
+            {
+              "nombre": "COLEGIO BRIGHTON SD AFANADOR Y CADENA",
+              "mesas": 4
+            },
+            {
+              "nombre": "COLEGIO PROVINCIAL SAN JOSE",
+              "mesas": 24
+            }
+          ]
+        }
+      ],
+      "mesas": 145
+    },
+    {
+      "codigo": "25069",
+      "nombre": "PUERTO SANTANDER",
+      "zonas": [
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 32,
+          "puestos": [
+            {
+              "nombre": "IE PUERTO SANTANDER",
+              "mesas": 17
+            },
+            {
+              "nombre": "ESCUELA URBANA INTEGRADA SEDE No 3",
+              "mesas": 15
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 30,
+          "puestos": [
+            {
+              "nombre": "ESCUELA MONSEÑOR LEONARDO GOMEZ SERNA",
+              "mesas": 16
+            },
+            {
+              "nombre": "CANCHA 23 DE ABRIL",
+              "mesas": 14
+            }
+          ]
+        }
+      ],
+      "mesas": 62
+    },
+    {
+      "codigo": "25093",
+      "nombre": "TIBU",
+      "zonas": [
+        {
+          "codigo": "99",
+          "nombre": "Zona 99",
+          "mesas": 65,
+          "puestos": [
+            {
+              "nombre": "AEROPUERTO LA PISTA",
+              "mesas": 2
+            },
+            {
+              "nombre": "BARCO LA SILLA",
+              "mesas": 1
+            },
+            {
+              "nombre": "CAMPO GILES",
+              "mesas": 3
+            },
+            {
+              "nombre": "LA ANGALIA",
+              "mesas": 1
+            },
+            {
+              "nombre": "LA GABARRA",
+              "mesas": 16
+            },
+            {
+              "nombre": "LA LLANA O LA FINARIA",
+              "mesas": 3
+            },
+            {
+              "nombre": "PACELLI",
+              "mesas": 6
+            },
+            {
+              "nombre": "PETROLEA",
+              "mesas": 3
+            },
+            {
+              "nombre": "REYES (CAMPO DOS)",
+              "mesas": 16
+            },
+            {
+              "nombre": "RIO DE ORO",
+              "mesas": 2
+            },
+            {
+              "nombre": "TRES BOCAS",
+              "mesas": 6
+            },
+            {
+              "nombre": "VERSALLES",
+              "mesas": 3
+            },
+            {
+              "nombre": "VETAS DE ORIENTE",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "01",
+          "nombre": "Zona 01",
+          "mesas": 44,
+          "puestos": [
+            {
+              "nombre": "COL. INTEG FRANCISCO JOSE DE CALDAS",
+              "mesas": 29
+            },
+            {
+              "nombre": "ESCUELA SEDE INTEGRAL KENNEDY",
+              "mesas": 6
+            },
+            {
+              "nombre": "ESC. URBANA INTEGRADA MARCO FIDEL SUAREZ",
+              "mesas": 6
+            },
+            {
+              "nombre": "ESCUELA URBANA LA UNION",
+              "mesas": 3
+            }
+          ]
+        },
+        {
+          "codigo": "02",
+          "nombre": "Zona 02",
+          "mesas": 29,
+          "puestos": [
+            {
+              "nombre": "INSTITUTO DIVERSIFICADO DOMINGO SAVIO",
+              "mesas": 16
+            },
+            {
+              "nombre": "CENTRO CULTURAL TIBU",
+              "mesas": 13
+            }
+          ]
+        }
+      ],
+      "mesas": 138
+    }
+  ]
+}

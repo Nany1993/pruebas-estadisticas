@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa Electoral de Colombia — Mesas de Votación</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=5">
+</head>
+<body>
+
+<div id="app">
+  <!-- Sidebar Panel -->
+  <aside id="panel">
+    <!-- Tab Bar -->
+    <div class="tab-bar">
+      <button class="tab-btn active" data-tab="nacional">
+        <span class="tab-icon">🇨🇴</span>
+        <span>Mapa Nacional</span>
+      </button>
+      <button class="tab-btn" data-tab="departamental">
+        <span class="tab-icon">🗺️</span>
+        <span>Mapa Departamental</span>
+      </button>
+      <button class="tab-btn" data-tab="municipal">
+        <span class="tab-icon">📍</span>
+        <span>Mapa Municipal</span>
+      </button>
+    </div>
+
+    <!-- National Stats Bar -->
+    <div class="panel-stats" id="stats-bar">
+      <div class="stat">
+        <span class="stat-value" id="total-mesas">—</span>
+        <span class="stat-label">Mesas totales</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="total-municipios">—</span>
+        <span class="stat-label">Municipios</span>
+      </div>
+    </div>
+
+    <!-- Department Stats Cards (shown when dept selected) -->
+    <div class="stats-cards" id="stats-cards">
+      <div class="stat-card">
+        <span class="stat-card-value" id="sc-mesas">0</span>
+        <span class="stat-card-label">Mesas totales</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-card-value" id="sc-municipios">0</span>
+        <span class="stat-card-label">Municipios</span>
+      </div>
+    </div>
+
+    <!-- Dept filter (only for departamental tab) -->
+    <div class="panel-controls" id="dept-filter-wrap">
+      <div class="control-group">
+        <label for="dept-filter-select">Departamento</label>
+        <select id="dept-filter-select"></select>
+      </div>
+    </div>
+
+    <!-- Municipio filter (only for municipal tab) -->
+    <div class="panel-controls" id="muni-filter-wrap">
+      <div class="control-group">
+        <label for="muni-dept-select">Departamento</label>
+        <select id="muni-dept-select"></select>
+      </div>
+      <div class="control-group">
+        <label for="muni-mun-select">Municipio</label>
+        <select id="muni-mun-select"></select>
+      </div>
+    </div>
+
+    <!-- Drilldown Tree (shown when dept selected) -->
+    <div class="drilldown-section" id="drilldown">
+      <div class="drilldown-header">
+        <h3 id="drilldown-title"></h3>
+        <button class="drilldown-back" id="drilldown-back">Volver al mapa nacional</button>
+      </div>
+      <div class="drilldown-tree" id="drilldown-tree"></div>
+    </div>
+
+    <!-- Panel Footer -->
+    <div class="panel-footer">
+      <span>Fuente: DANE / Registraduría Nacional</span>
+    </div>
+  </aside>
+
+  <!-- Map -->
+  <main id="map-container">
+    <div id="map"></div>
+
+    <!-- Legend -->
+    <div id="legend" class="legend">
+      <div class="legend-title">Mesas</div>
+      <div class="legend-scale" id="legend-scale"></div>
+      <div class="legend-labels">
+        <span id="legend-min">0</span>
+        <span id="legend-max">—</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile toggle -->
+  <button id="panel-toggle" class="panel-toggle" aria-label="Toggle panel">
+    <span></span><span></span><span></span>
+  </button>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}?v=12"></script>
+</body>
+</html>

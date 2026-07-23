@@ -1,0 +1,5 @@
+[   12488ms] TypeError: state.currentLayer.eachFeature is not a function
+    at getMaxForView (http://localhost:5000/static/js/main.js:55:24)
+    at updateLegend (http://localhost:5000/static/js/main.js:142:17)
+    at renderLayer (http://localhost:5000/static/js/main.js:137:5)
+    at async HTMLDocument.init (http://localhost:5000/static/js/main.js:478:5)
